@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de reclamos sin abogado</title>
+<meta name="claude:search" content="Mapa conceptual interactivo del método para resolver reclamos de dinero contra empresas en Argentina sin abogado. Cada tema del mapa se toca y abre una ficha con pasos, plazos, pruebas y errores. Fondo oscuro ciruela, con nodos conectados y una barra de progreso de temas aprendidos. Es una guía de estudio y un resumen visual del manual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--bg2:#24152b;--bg3:#2f1d37;--ink:#fff;--soft:#d9cfe2;--mute:#a998b8;--rose:#ff8fa3;--dusk:#8f7aa8;--line:#4a3556}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rose)}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-weight:300;font-size:clamp(32px,5vw,52px)}
+h2{font-weight:300;font-size:clamp(30px,4.4vw,48px)}
+h3{font-weight:600;font-size:19px;margin:34px 0 10px}
+p{max-width:70ch}
+.band{padding-block:clamp(24px,3.5vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{padding-bottom:8px}
+.lede{color:var(--soft);margin:14px 0 0;font-size:17px}
+.prog{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px;color:var(--soft);font-size:15px}
+.bar{flex:1 1 200px;max-width:360px;height:8px;background:var(--bg3);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--rose);width:0;transition:width .4s}
+button{font:inherit;color:inherit;cursor:pointer}
+.ghost{background:none;border:1px solid var(--line);border-radius:22px;min-height:44px;padding:0 16px;color:var(--soft)}
+.ghost:hover{border-color:var(--dusk)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+
+/* mapa */
+#map{position:relative}
+#wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#wires path{fill:none;stroke:var(--dusk);stroke-width:1.5;opacity:.7}
+.hub{position:relative;z-index:1;display:block;max-width:560px;margin:0 auto 56px;text-align:center;text-decoration:none;color:var(--ink);background:var(--rose);color:#2a0f1c;border-radius:20px;padding:22px 24px}
+.hub b{display:block;font:600 clamp(24px,3vw,32px)/1.1 "Inter Tight",sans-serif}
+.hub span{display:block;margin-top:6px;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.col{position:relative;z-index:1}
+.head{display:block;text-decoration:none;color:var(--ink);border:1.5px solid var(--dusk);border-radius:16px;padding:14px 18px;background:var(--bg2)}
+.head b{font:600 21px/1.2 "Inter Tight",sans-serif}
+.head span{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.kids{list-style:none;margin:0 0 0 22px;padding:10px 0 0;border-left:1.5px solid var(--line)}
+.kids li{position:relative;padding:6px 0 6px 18px}
+.kids li::before{content:"";position:absolute;left:0;top:50%;width:14px;border-top:1.5px solid var(--line)}
+.node{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 12px;align-items:center;text-decoration:none;color:var(--ink);background:var(--bg2);border-radius:14px;padding:12px 14px;min-height:44px;transition:background .15s}
+.node:hover{background:var(--bg3)}
+.node .n{grid-row:span 2;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--bg3);color:var(--rose);font:600 14px Inter,sans-serif}
+.node b{font-weight:600;font-size:16px}
+.node small{grid-column:2;color:var(--mute);font-size:13.5px;line-height:1.35}
+.node .ok{grid-row:1/span 2;grid-column:3;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line)}
+.node.done .ok{background:var(--rose);border-color:var(--rose);box-shadow:inset 0 0 0 4px var(--bg2)}
+.legend{color:var(--mute);font-size:14px;margin-top:26px}
+
+/* detalle */
+#detail{display:none}
+body.reading #detail{display:block}
+body.reading #mapview{display:none}
+.topic{display:none}
+.topic.on{display:block}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:15px;color:var(--mute);margin-bottom:22px}
+.crumbs a{color:var(--soft)}
+.tag{display:inline-block;color:var(--rose);font-size:15px;margin-bottom:10px}
+.figs{display:flex;flex-wrap:wrap;gap:18px 44px;margin:26px 0 8px}
+.fig b{display:block;font:300 clamp(40px,6vw,64px)/1 "Inter Tight",sans-serif;color:var(--rose)}
+.fig span{display:block;color:var(--soft);font-size:15px;max-width:22ch;margin-top:6px}
+.lad{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:20px 0 6px}
+.lad span{background:var(--bg3);border-radius:22px;padding:8px 14px;font-size:15px}
+.lad span.w{background:none;border:1px dashed var(--dusk);color:var(--soft)}
+.lad span.g{background:var(--rose);color:#2a0f1c;font-weight:600}
+.lad em{font-style:normal;color:var(--dusk)}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0;max-width:820px}
+ol.steps li{counter-increment:s;position:relative;padding:4px 0 18px 52px;border-left:1.5px solid var(--line);margin-left:16px}
+ol.steps li:last-child{border-left-color:transparent}
+ol.steps li::before{content:counter(s);position:absolute;left:-17px;top:0;width:32px;height:32px;border-radius:50%;background:var(--bg3);color:var(--rose);display:grid;place-items:center;font-weight:600;font-size:15px}
+ol.steps li b{color:var(--ink)}
+ul.dots{padding-left:20px;max-width:820px}
+ul.dots li{margin:6px 0}
+ul.dots li::marker{color:var(--rose)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:8px}
+.card{background:var(--bg2);border-radius:14px;padding:16px 18px}
+.card b{display:block;margin-bottom:4px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.card .k{display:block;margin-top:8px;color:var(--rose);font-size:14px}
+.warn{background:var(--bg3);border-radius:14px;padding:14px 18px;max-width:820px;margin:16px 0;color:var(--soft)}
+.warn b{color:var(--rose)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:600}
+.pill{display:inline-block;border-radius:12px;padding:2px 10px;font-size:13.5px;white-space:nowrap}
+.l4{background:var(--rose);color:#2a0f1c}.l3{background:#c76a85;color:#fff}.l2{background:var(--dusk);color:#fff}.l1{background:var(--bg3);color:var(--soft)}
+
+/* escalera grande */
+.stairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:10px;margin:30px 0 10px;max-width:1000px}
+.st{background:var(--bg2);border-radius:14px 14px 0 0;padding:16px;border-top:3px solid var(--dusk)}
+.st:nth-child(1){min-height:130px}.st:nth-child(2){min-height:190px}.st:nth-child(3){min-height:250px}.st:nth-child(4){min-height:310px;border-top-color:var(--rose)}
+.st i{font-style:normal;color:var(--rose);font:300 34px/1 "Inter Tight",sans-serif}
+.st b{display:block;margin:8px 0 4px}
+.st p{margin:0;color:var(--soft);font-size:14.5px}
+.st .out{display:block;margin-top:10px;font-size:14px;color:var(--rose)}
+.st .out.no{color:var(--mute)}
+
+/* plazos */
+.tl{max-width:900px;margin-top:20px}
+.tl div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 16px;align-items:center;margin:12px 0}
+.tl b{font-weight:600}
+.tl i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--dusk),var(--rose))}
+.tl small{grid-column:2;color:var(--soft);font-size:14.5px}
+
+/* checklist */
+.todo{list-style:none;padding:0;max-width:820px}
+.todo li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;margin:12px 0}
+.todo li::before{content:"";width:20px;height:20px;border:1.5px solid var(--dusk);border-radius:6px;margin-top:2px}
+.foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:44px;padding-top:24px;border-top:1px solid var(--line)}
+.foot .next{margin-left:auto;text-decoration:none;color:var(--ink);background:var(--bg2);border-radius:14px;padding:12px 18px;min-height:44px}
+.foot .next small{display:block;color:var(--mute);font-size:13.5px}
+.learn[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#2a0f1c}
+.rel{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.rel a{text-decoration:none;background:var(--bg2);border-radius:20px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+.src{color:var(--mute);font-size:14.5px;margin-top:24px}
+
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}.hub{margin-bottom:24px}}
+@media(max-width:700px){.stairs{grid-template-columns:minmax(0,1fr)}.st,.st:nth-child(n){min-height:0;border-radius:14px}.tl div{grid-template-columns:minmax(0,1fr)}.tl small{grid-column:1}.foot .next{margin-left:0}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<!-- ================= MAPA ================= -->
+<div id="mapview">
+<header class="band"><div class="wrap">
+  <h1>Mapa de reclamos sin abogado</h1>
+  <p class="lede">Todo el método en un solo mapa. Tocá un tema para ver el detalle y marcalo cuando lo hayas entendido. Es la versión visual del manual: el texto completo sigue en <code>manual-reclamos-sin-abogado.md</code>.</p>
+  <div class="prog"><div class="bar"><i id="pbar"></i></div><span id="ptxt">0 de 17 temas aprendidos</span></div>
+</div></header>
+
+<section class="band"><div class="wrap" id="map">
+  <svg id="wires" aria-hidden="true"></svg>
+  <a class="hub" href="#modelo" id="hub"><b>Reclamar sin abogado</b><span>El cliente reclama a su nombre; nosotros hacemos todo el trabajo que lo hace abandonar. Cobramos el 25 % solo si recupera.</span></a>
+  <div class="cols">
+    <div class="col">
+      <a class="head" href="#modelo"><b>El método</b><span>Cómo se gana cualquier reclamo</span></a>
+      <ul class="kids">
+        <li><a class="node" href="#modelo" data-t="modelo"><span class="n">1</span><b>Autogestión asistida</b><small>Quién hace qué y dónde está el límite</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#escalera" data-t="escalera"><span class="n">2</span><b>La escalera de reclamo</b><small>Pruebas → empresa → plazo → organismo</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#reglas" data-t="reglas"><span class="n">3</span><b>Las cinco reglas</b><small>Por escrito, con número, pedido concreto, norma y plazos</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#pruebas" data-t="pruebas"><span class="n">4</span><b>Pruebas y ficha del caso</b><small>Qué pedirle a cada cliente y cómo guardarlo</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#plazos" data-t="plazos"><span class="n">5</span><b>Plazos del cliente</b><small>De 10 días a 2 años: los que no se pueden pasar</small><span class="ok"></span></a></li>
+      </ul>
+    </div>
+    <div class="col">
+      <a class="head" href="#ranking" data-t="ranking"><b>Los nichos</b><span>Tocá para ver el ranking completo</span></a>
+      <ul class="kids">
+        <li><a class="node" href="#ranking" data-t="ranking"><span class="n">★</span><b>Ranking: por dónde arrancar</b><small>Seguridad de cobro, volumen y dónde se resuelve</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#arca" data-t="arca"><span class="n">1</span><b>Percepciones de ARCA</b><small>El 30 % de compras en dólares · desde el 1/1/2027</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#bancos" data-t="bancos"><span class="n">2</span><b>Bancos y tarjetas</b><small>Banco, 10 días hábiles, después BCRA</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#luz" data-t="luz"><span class="n">3</span><b>Luz y gas</b><small>Artefactos dañados y cortes · nicho de verano</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#compras" data-t="compras"><span class="n">4</span><b>Compras online y garantías</b><small>Arrepentimiento, bajas y garantías · Ventanilla Única</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#prepagas" data-t="prepagas"><span class="n">5</span><b>Prepagas y obras sociales</b><small>Superintendencia: 5 días hábiles para cumplir</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#vuelos" data-t="vuelos"><span class="n">6</span><b>Vuelos</b><small>ANAC en Argentina · hasta 600 euros con Europa</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#telefonia" data-t="telefonia"><span class="n">7</span><b>Telefonía, internet y TV</b><small>Mucho volumen, montos chicos · ENACOM</small><span class="ok"></span></a></li>
+      </ul>
+    </div>
+    <div class="col">
+      <a class="head" href="#practica"><b>El plan</b><span>De aprender a cobrar</span></a>
+      <ul class="kids">
+        <li><a class="node" href="#practica" data-t="practica"><span class="n">1</span><b>Practicar con casos reales</b><small>El orden de trabajo, con fechas</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#skills" data-t="skills"><span class="n">2</span><b>Las primeras skills</b><small>Cada nicho que funciona tres veces</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#verificar" data-t="verificar"><span class="n">3</span><b>Pendientes de verificar</b><small>Lo que hay que confirmar antes del primer caso</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#fuentes" data-t="fuentes"><span class="n">4</span><b>Fuentes</b><small>Dónde leer cada dato en el original</small><span class="ok"></span></a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="legend">El círculo de la derecha se llena cuando marcás un tema como aprendido. Se guarda solo en este navegador.</p>
+</div></section>
+</div>
+
+<!-- ================= DETALLE ================= -->
+<main id="detail" class="band"><div class="wrap">
+<nav class="crumbs"><a href="#mapa">← Volver al mapa</a><span id="crumb"></span></nav>
+
+<!-- MODELO -->
+<article class="topic" id="t-modelo" data-g="El método">
+<span class="tag">El método · 1</span>
+<h2>Autogestión asistida: el cliente reclama, nosotros hacemos el trabajo</h2>
+<p class="lede">La mayoría de los reclamos de plata contra empresas en Argentina se resuelven sin abogado, porque las vías administrativas (el reclamo a la empresa, los entes reguladores y defensa del consumidor) están pensadas para que el consumidor reclame solo. El negocio se apoya en esa regla.</p>
+<div class="figs"><div class="fig"><b>25 %</b><span>de lo recuperado, solo si se recupera algo</span></div><div class="fig"><b>0</b><span>escritos judiciales, audiencias en nombre del cliente o claves pedidas</span></div></div>
+<h3>Las cuatro reglas del modelo</h3>
+<div class="cards">
+  <div class="card"><b>El titular es siempre el cliente</b><p>El reclamo sale con su nombre, su DNI y su usuario en cada plataforma. No representamos a nadie.</p></div>
+  <div class="card"><b>Nosotros preparamos todo</b><p>Identificamos qué le deben, juntamos las pruebas, redactamos el texto, le decimos dónde y cuándo presentarlo, controlamos los plazos y preparamos el paso siguiente si la empresa no responde.</p></div>
+  <div class="card"><b>Información, no patrocinio</b><p>Explicamos qué dice la norma y cómo funciona cada vía, como lo hacen las guías oficiales. No firmamos escritos judiciales ni vamos a audiencias en nombre del cliente.</p></div>
+  <div class="card"><b>El límite es la vía judicial</b><p>Si un caso solo se resuelve en un juicio, se le explica al cliente y se cierra, o se le sugiere buscar patrocinio gratuito. El negocio vive de los casos que se ganan antes.</p></div>
+</div>
+<p>Con la práctica, cada nicho se convierte en una skill.</p>
+</article>
+
+<!-- ESCALERA -->
+<article class="topic" id="t-escalera" data-g="El método">
+<span class="tag">El método · 2</span>
+<h2>La escalera de reclamo: cada escalón deja constancia y suma presión</h2>
+<p class="lede">Casi todos los reclamos de dinero se ganan subiendo la misma escalera en orden, sin saltar escalones: los organismos rechazan los casos que no pasaron antes por la empresa. El orden es igual en casi todos los rubros; solo cambian el plazo y el organismo.</p>
+<div class="stairs">
+  <div class="st"><i>1</i><b>Pruebas</b><p>Facturas, capturas, fechas y números.</p></div>
+  <div class="st"><i>2</i><b>Reclamo escrito</b><p>A la empresa, con número de reclamo.</p><span class="out">Si paga → cobro</span></div>
+  <div class="st"><i>3</i><b>Esperar el plazo</b><p>El que fija la norma de cada rubro.</p></div>
+  <div class="st"><i>4</i><b>Organismo</b><p>Ente regulador o defensa del consumidor.</p><span class="out">Acuerdo → cobro: pago, reintegro o bonificación</span><span class="out no">Sin acuerdo → se cierra o vía judicial (fuera del negocio)</span></div>
+</div>
+<div class="warn"><b>Dónde se cobra:</b> la mayoría de las empresas pagan en el escalón 2, o en el 4 cuando un organismo les pide explicaciones.</div>
+<h3>La escalera en cada nicho</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Nicho</th><th>Escalón 2: a quién</th><th>Escalón 3: plazo</th><th>Escalón 4: organismo</th></tr></thead>
+<tbody>
+<tr><td><a href="#arca">ARCA</a></td><td colspan="3">No hay escalera: es un trámite directo en la web de ARCA con la clave fiscal del cliente</td></tr>
+<tr><td><a href="#bancos">Bancos</a></td><td>Banco</td><td>10 días hábiles</td><td>BCRA (y defensa del consumidor)</td></tr>
+<tr><td><a href="#luz">Luz</a></td><td>Distribuidora</td><td>10 días hábiles (Edenor)</td><td>Ente regulador</td></tr>
+<tr><td><a href="#compras">Compras</a></td><td>Vendedor</td><td>Sin respuesta o rechazo</td><td>Ventanilla Única Federal</td></tr>
+<tr><td><a href="#prepagas">Prepagas</a></td><td>Prepaga u obra social</td><td>Rechazo o sin respuesta</td><td>Superintendencia de Servicios de Salud</td></tr>
+<tr><td><a href="#vuelos">Vuelos</a></td><td>Aerolínea</td><td>30 días hábiles (Argentina, a verificar) o 1 mes (Europa)</td><td>ANAC o AESA</td></tr>
+<tr><td><a href="#telefonia">Telefonía</a></td><td>Empresa</td><td>3 días hábiles (a verificar)</td><td>ENACOM</td></tr>
+</tbody></table></div>
+</article>
+
+<!-- REGLAS -->
+<article class="topic" id="t-reglas" data-g="El método">
+<span class="tag">El método · 3</span>
+<h2>Las cinco reglas que valen para cualquier rubro</h2>
+<ol class="steps" style="margin-top:28px">
+<li><b>Todo por escrito.</b> Una llamada no deja prueba. Si el único canal es el teléfono, se anota el número de reclamo, la fecha, la hora y el nombre de quien atendió, y se confirma después por escrito.</li>
+<li><b>Siempre con número de reclamo.</b> Sin ese número, ningún organismo toma el caso.</li>
+<li><b>Pedir algo concreto.</b> No "quiero una solución", sino "solicito el reintegro de $X correspondiente a..." o "solicito la bonificación de los días sin servicio".</li>
+<li><b>Citar la norma.</b> Nombrar la ley o la resolución que obliga a la empresa cambia el tono de la respuesta.</li>
+<li><b>Respetar los plazos.</b> Se espera el plazo que la empresa tiene para responder, y no se deja pasar el plazo que tiene el cliente para reclamar (ver <a href="#plazos">plazos del cliente</a>).</li>
+</ol>
+</article>
+
+<!-- PRUEBAS -->
+<article class="topic" id="t-pruebas" data-g="El método">
+<span class="tag">El método · 4</span>
+<h2>Un caso bien documentado se gana en el primer escalón</h2>
+<p class="lede">Uno mal documentado se pierde aunque la persona tenga razón. Esta lista se le pide a cada cliente antes de redactar nada.</p>
+<h3>La ficha base de cada caso</h3>
+<div class="cards">
+  <div class="card"><b>Datos del titular</b><p>Nombre, DNI, CUIT o CUIL, mail y teléfono. El reclamo siempre lo hace el titular del servicio, la cuenta o la compra.</p></div>
+  <div class="card"><b>Relación con la empresa</b><p>Número de cliente, de cuenta, de póliza o de reserva.</p></div>
+  <div class="card"><b>Qué pasó, en orden</b><p>Fechas, horas y montos. Claude arma una cronología a partir de lo que cuente el cliente.</p></div>
+  <div class="card"><b>Qué se pide</b><p>Un monto o una acción concreta.</p></div>
+  <div class="card"><b>Comprobantes</b><p>Facturas, resúmenes, pasajes, recibos.</p></div>
+  <div class="card"><b>Comunicaciones</b><p>Mails, chats, capturas y números de reclamo previos.</p></div>
+</div>
+<h3>Reglas de calidad de las pruebas</h3>
+<ol class="steps">
+<li><b>Capturas completas:</b> con fecha, hora y la dirección de la página o el remitente visible.</li>
+<li><b>Originales guardados:</b> los PDF y los mails originales, no solo fotos de pantalla.</li>
+<li><b>Una carpeta por caso,</b> con los archivos nombrados por fecha: <code>2026-12-05 factura.pdf</code>, <code>2026-12-10 reclamo empresa.pdf</code>.</li>
+<li><b>Nada de datos de más:</b> no pedir ni guardar contraseñas, claves fiscales ni códigos de seguridad. Nunca.</li>
+</ol>
+<p>Las pruebas específicas de cada rubro están en la ficha de cada nicho.</p>
+</article>
+
+<!-- PLAZOS -->
+<article class="topic" id="t-plazos" data-g="El método">
+<span class="tag">El método · 5</span>
+<h2>Los plazos del cliente que no se pueden dejar pasar</h2>
+<p class="lede">Si el cliente pierde su plazo, pierde el caso aunque tenga razón. Las barras muestran cuánto tiempo hay, en escala proporcional.</p>
+<div class="tl">
+  <div><b>10 días corridos</b><i style="width:14%"></i><small>Arrepentirse de una compra online o telefónica</small></div>
+  <div><b>30 días</b><i style="width:30%"></i><small>Impugnar un consumo de tarjeta, desde que llega el resumen</small></div>
+  <div><b>3 meses</b><i style="width:48%"></i><small>Garantía legal de productos usados, desde la entrega</small></div>
+  <div><b>6 meses</b><i style="width:60%"></i><small>Garantía legal de productos nuevos, desde la entrega</small></div>
+  <div><b>1 año</b><i style="width:78%"></i><small>Presentarse ante AESA (vuelos con España), desde el reclamo a la aerolínea</small></div>
+  <div><b>2 años</b><i style="width:100%"></i><small>Daños en vuelos internacionales (Convenio de Montreal)</small></div>
+</div>
+<div class="warn"><b>Desde el 1 de enero de 2027:</b> se pueden pedir las percepciones de ARCA de 2026. Es la fecha de arranque del negocio (ver <a href="#arca">ARCA</a>).</div>
+</article>
+
+<!-- RANKING -->
+<article class="topic" id="t-ranking" data-g="Los nichos">
+<span class="tag">Los nichos</span>
+<h2>Arrancar por ARCA, seguir con bancos y luz</h2>
+<p class="lede">ARCA es plata segura, la paga el Estado, no requiere abogado y la ventana para pedir lo de 2026 se abre el 1 de enero de 2027. Segundo, los reclamos bancarios ante el BCRA; tercero, los daños a artefactos por cortes de luz, que aumentan en verano. Todos los nichos se resuelven sin abogado, los vuelos también.</p>
+<div class="scroll" style="margin-top:24px"><table class="stack">
+<thead><tr><th>#</th><th>Nicho</th><th>Qué se recupera</th><th>Seguridad de cobro</th><th>Cuánta gente lo tiene</th><th>Dónde se resuelve</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><a href="#arca">Percepciones de ARCA</a></td><td>El 30 % retenido en compras en dólares pagadas en pesos</td><td><span class="pill l4">Muy alta</span> es un derecho, no una negociación</td><td><span class="pill l4">Muchísima</span> quien compró en el exterior o en plataformas extranjeras y no está inscripto en Ganancias ni Bienes Personales</td><td>Web de ARCA, con la clave fiscal del cliente</td></tr>
+<tr><td>2</td><td><a href="#bancos">Bancos y tarjetas</a></td><td>Cargos desconocidos, comisiones o seguros no pedidos, errores en resúmenes</td><td><span class="pill l3">Alta</span> en cargos mal cobrados; media en estafas</td><td><span class="pill l3">Alta</span></td><td>Banco y después BCRA</td></tr>
+<tr><td>3</td><td><a href="#luz">Luz</a></td><td>Reparación o reposición de artefactos dañados; bonificaciones por cortes largos</td><td><span class="pill l2">Media a alta</span> con buen informe técnico</td><td><span class="pill l3">Alta</span> en verano y en el AMBA</td><td>Distribuidora y después ente regulador</td></tr>
+<tr><td>4</td><td><a href="#compras">Compras online y garantías</a></td><td>Devoluciones, reembolsos, reparaciones o cambio del producto</td><td><span class="pill l2">Media a alta</span></td><td><span class="pill l3">Alta</span></td><td>Vendedor y después Ventanilla Única Federal</td></tr>
+<tr><td>5</td><td><a href="#prepagas">Prepagas y obras sociales</a></td><td>Reintegros, coberturas rechazadas, aumentos mal aplicados</td><td><span class="pill l2">Media a alta</span></td><td><span class="pill l1">Media</span></td><td>Prepaga y después Superintendencia de Servicios de Salud</td></tr>
+<tr><td>6</td><td><a href="#vuelos">Vuelos</a></td><td>Reembolsos y gastos (Argentina); hasta 600 euros (vuelos con Europa)</td><td><span class="pill l3">Alta</span> en vuelos con Europa</td><td><span class="pill l1">Media</span></td><td>Aerolínea y después ANAC o el organismo europeo</td></tr>
+<tr><td>7</td><td><a href="#telefonia">Telefonía, internet y TV</a></td><td>Bonificación de días sin servicio, cobros indebidos</td><td><span class="pill l1">Media</span> la compensación no tiene monto fijo</td><td><span class="pill l4">Muy alta</span></td><td>Empresa y después ENACOM</td></tr>
+</tbody></table></div>
+<div class="warn"><b>Cómo combinarlos:</b> ARCA abre la puerta. Es rápido de explicar ("¿compraste en dólares en 2026? te pueden devolver el 30 %") y en la misma charla aparecen otros reclamos de la persona: el banco, la luz, la prepaga.</div>
+</article>
+
+<!-- ARCA -->
+<article class="topic" id="t-arca" data-g="Los nichos">
+<span class="tag">Nicho 1 · el de arranque</span>
+<h2>Devolución de percepciones de ARCA</h2>
+<p class="lede">Quien pagó en pesos compras en dólares durante 2026 y no está inscripto en Ganancias ni en Bienes Personales puede pedir que ARCA le devuelva la percepción del 30 % (<a href="https://www.infobae.com/economia/2026/12/10/compras-con-tarjeta-en-el-exterior-como-es-el-tramite-para-pedir-a-arca-la-devolucion-del-30-retenido/">Infobae</a>, <a href="https://www.mdzol.com/sociedad/2026/12/10/arca-como-recuperar-el-30-de-las-compras-en-dolares-hechas-en-2026-2001304.html">MDZ</a>).</p>
+<div class="figs"><div class="fig"><b>30 %</b><span>de cada compra en dólares pagada en pesos</span></div><div class="fig"><b>1/1/2027</b><span>se abre la ventana para pedir lo de 2026</span></div></div>
+<div class="lad"><span>Resúmenes 2026</span><em>→</em><span>Mis Retenciones</span><em>→</em><span>Devolución de Percepciones</span><em>→</em><span class="g">Acreditación en el CBU</span></div>
+<h3>Quién puede pedirla</h3>
+<div class="cards">
+  <div class="card"><b>Sí</b><p>Monotributistas, jubilados, estudiantes o cualquier persona sin inscripción en Ganancias ni Bienes Personales que haya pagado en pesos con tarjeta de crédito, débito o prepaga: compras en el exterior, plataformas extranjeras (Amazon, Shein, Temu, servicios digitales) o extracciones de efectivo en el exterior.</p></div>
+  <div class="card"><b>Con otra vía</b><p>Los empleados en relación de dependencia a los que se les retiene Ganancias no piden la devolución: informan las percepciones en el SIRADIG para que el empleador las compute. Según <a href="https://www.ellitoral.com.ar/nacional/2026-1-5-12-48-0-asi-es-el-tramite-para-pedir-la-devolucion-de-percepciones-de-arca-por-gastos-en-dolares">El Litoral</a>, las percepciones a cuenta de Bienes Personales (código 219) sí se pueden pedir.</p></div>
+  <div class="card"><b>No</b><p>Quien pagó la tarjeta con dólares propios, porque no se le cobró la percepción.</p></div>
+</div>
+<h3>Paso a paso</h3>
+<ol class="steps">
+<li><b>Juntar los resúmenes de tarjeta de 2026</b> del cliente, donde figura cada percepción.</li>
+<li><b>Ver las percepciones en ARCA.</b> Con su clave fiscal, el cliente entra a "Mis Retenciones" (o "Nuestra Parte") y descarga las percepciones registradas (<a href="https://www.mdzol.com/economia/2026/12/2/compras-en-dolares-como-ver-que-percepciones-de-2026-figuran-en-arca-1999395.html">MDZ, consulta de percepciones</a>).</li>
+<li><b>Cruzar ARCA con los resúmenes.</b> Cada percepción tiene que coincidir con el resumen. Claude arma la planilla de control mes por mes.</li>
+<li><b>Cargar la solicitud.</b> En "Devolución de Percepciones", opción "Nuevo", se elige el período (por ejemplo, 202601 para enero de 2026) y se confirman las percepciones.</li>
+<li><b>Informar el CBU</b> de una cuenta a nombre del cliente.</li>
+<li><b>Guardar las constancias</b> y los resúmenes: ARCA puede pedirlos después.</li>
+<li><b>Seguir la solicitud</b> hasta que se acredite la plata, y responder si ARCA pide documentación.</li>
+</ol>
+<h3>Errores que hacen perder la devolución</h3>
+<ul class="dots"><li>Pedirla estando inscripto en Ganancias o en Bienes Personales.</li><li>Pedir percepciones que no figuran en ARCA o que no coinciden con los resúmenes.</li><li>Usar un CBU que no es del titular.</li></ul>
+<h3>Cómo trabajamos en este nicho</h3>
+<ul class="dots">
+<li><b>La clave fiscal es del cliente y no se la pedimos.</b> Hacemos la gestión con él en una videollamada o lo guiamos paso a paso: él ingresa, nosotros le decimos qué tocar y controlamos los números.</li>
+<li><b>El valor que damos:</b> saber si le corresponde, encontrar cada percepción, armar el control y que no se equivoque en un trámite que a mucha gente le da miedo.</li>
+</ul>
+<div class="warn"><b>Verificar el 1 de enero de 2027:</b> que el servicio esté habilitado con los mismos pasos, el plazo de acreditación y si hay topes o controles nuevos.</div>
+</article>
+
+<!-- BANCOS -->
+<article class="topic" id="t-bancos" data-g="Los nichos">
+<span class="tag">Nicho 2</span>
+<h2>Bancos y tarjetas: el banco tiene 10 días hábiles, después decide el BCRA</h2>
+<p class="lede">Si el banco no responde o responde mal, el cliente reclama gratis ante el BCRA, que actúa como segunda instancia (<a href="https://www.bcra.gob.ar/archivos/Pdfs/texord/t-pusf.pdf">BCRA, protección de usuarios</a>, <a href="https://www2.bcra.gob.ar/bcrayvos/Como-hacer-un-reclamo-ante-el-Banco-Central.asp">cómo reclamar ante el BCRA</a>).</p>
+<div class="figs"><div class="fig"><b>10 días</b><span>hábiles tiene el banco para resolver</span></div><div class="fig"><b>30 días</b><span>tiene el cliente para impugnar un consumo de tarjeta</span></div></div>
+<div class="lad"><span>Reclamo al banco</span><em>→</em><span class="w">10 días hábiles</span><em>→</em><span>BCRA</span><em>→</em><span class="g">Devolución</span></div>
+<h3>Casos que se ganan con más frecuencia</h3>
+<div class="cards">
+  <div class="card"><b>Seguros, paquetes o servicios no contratados</b><p>Se pide la baja y la devolución de lo cobrado.</p><span class="k">Clave: el banco tiene que mostrar el consentimiento; si no puede, devuelve.</span></div>
+  <div class="card"><b>Comisiones o cargos que no corresponden</b><p>Se pide la devolución del cargo.</p><span class="k">Clave: comparar con el contrato y con las comisiones informadas.</span></div>
+  <div class="card"><b>Consumos de tarjeta desconocidos</b><p>Se pide la anulación del cargo.</p><span class="k">Clave: impugnar el resumen dentro de los 30 días de recibido (Ley 25.065, art. 26).</span></div>
+  <div class="card"><b>Baja que no se procesa y sigue cobrando</b><p>Se pide la devolución de lo cobrado después del pedido de baja.</p><span class="k">Clave: la fecha del pedido de baja.</span></div>
+  <div class="card"><b>Transferencias por estafas o accesos no autorizados</b><p>Se pide la devolución de lo sustraído.</p><span class="k">Caso difícil: no hay norma que obligue al banco a devolver siempre; se gana si el banco falló en su seguridad.</span></div>
+</div>
+<h3>Paso a paso</h3>
+<ol class="steps">
+<li><b>Reclamo al banco por escrito</b> (home banking, formulario web o sucursal), pidiendo algo concreto y guardando el número de reclamo.</li>
+<li><b>Esperar 10 días hábiles.</b></li>
+<li><b>Reclamo al BCRA</b> por el formulario web de Reclamos de Usuarios de Servicios Financieros, adjuntando el reclamo al banco, su número y la respuesta, si la hubo. Para fraudes hay un <a href="https://www.bcra.gob.ar/realizar-un-reclamo-ante-el-banco-central-por-fraude-o-estafa/">canal específico</a>.</li>
+<li><b>En paralelo, si conviene:</b> reclamo en defensa del consumidor, que también puede intervenir después de los 10 días (<a href="https://www.argentina.gob.ar/economia/inclusion-financiera/como-y-donde-realizar-un-reclamo">argentina.gob.ar</a>).</li>
+</ol>
+<h3>Pruebas típicas</h3>
+<ul class="dots"><li>Resúmenes de cuenta y de tarjeta donde aparece el cargo.</li><li>Capturas del home banking y de los mails del banco.</li><li>En estafas: la denuncia policial, la hora en que el cliente avisó al banco y cómo ocurrió.</li></ul>
+<h3>Errores frecuentes</h3>
+<ul class="dots"><li>Dejar pasar los 30 días para impugnar un consumo de tarjeta.</li><li>Ir al BCRA sin haber reclamado antes al banco.</li><li>Aceptar por teléfono un "ya lo resolvemos" sin número de reclamo.</li></ul>
+<p>Un caso completo de este nicho, paso a paso, está en <code>simulacion-caso.md</code> (seguro bancario y BCRA).</p>
+</article>
+
+<!-- LUZ -->
+<article class="topic" id="t-luz" data-g="Los nichos">
+<span class="tag">Nicho 3 · de temporada</span>
+<h2>Luz y gas: la distribuidora repara o paga, si el artefacto se conserva</h2>
+<p class="lede">Los daños a electrodomésticos por cortes o variaciones de tensión los repara o los paga la distribuidora, si el reclamo se hace bien. Los cortes se multiplican en verano (<a href="https://www.iprofesional.com/actualidad/423759-cortes-del-luz-como-reclamar-por-electrodomesticos-danados-edesur-edenor">iProfesional</a>, <a href="https://www.xataka.com.ar/energia/asi-se-puede-reclamar-resarcimiento-danos-artefactos-electricos-corte-luz-buenos-aires">Xataka</a>).</p>
+<div class="figs"><div class="fig"><b>10 días</b><span>hábiles para responder (compromiso de Edenor en el AMBA)</span></div><div class="fig"><b>15 h</b><span>de corte seguido, o 4 cortes en un mes, dan bonificación según guías del ENRE</span></div></div>
+<div class="lad"><span>Conservar el artefacto</span><em>→</em><span>Reclamo a la distribuidora</span><em>→</em><span class="w">10 días hábiles</span><em>→</em><span>Ente regulador</span><em>→</em><span class="g">Reparación o pago</span></div>
+<h3>Casos típicos</h3>
+<ul class="dots"><li>Heladera, aire acondicionado, televisor o computadora dañados después de un corte o una baja de tensión.</li><li>Cortes prolongados o repetidos: las guías del ENRE hablan de 15 horas seguidas o más, o de 4 o más cortes en un mismo mes, con bonificación en la factura (el monto exacto está sin verificar).</li><li>Facturas con consumos estimados o cobros que no corresponden.</li></ul>
+<h3>Paso a paso para daños a artefactos</h3>
+<ol class="steps">
+<li><b>No tirar ni mandar a arreglar el artefacto.</b> La empresa puede pedir verlo; Edenor exige que quede en la casa hasta que se resuelva el caso.</li>
+<li><b>Reclamo a la distribuidora</b> por el canal de daños: en Edenor, el formulario web de "Reclamo por daños" o el 0800-666-1000; en Edesur, el 0810-333-0419. Lo hace el titular del servicio, con la cuenta sin deuda.</li>
+<li><b>Informe de un servicio técnico</b> que diga qué componentes se dañaron y cuánto cuesta repararlos. Si no tiene arreglo, presupuesto de un artefacto similar.</li>
+<li><b>Esperar la respuesta</b> (10 días hábiles en Edenor).</li>
+<li><b>Si no paga o rechaza:</b> reclamo ante el ente regulador con el número de reclamo.</li>
+</ol>
+<div class="warn"><b>Confirmar antes del primer caso:</b> una fuente indica que en mayo de 2026 el ENRE y el ENARGAS se fusionaron en el Ente Nacional Regulador del Gas y la Electricidad (<a href="https://reclamosonline.com.ar/servicios-basicos/reclamo-corte-de-luz-resarcimiento/">Reclamos Online</a>). Hay que confirmar el canal vigente.</div>
+<h3>Pruebas típicas</h3>
+<ul class="dots"><li>Última factura paga y número de cliente.</li><li>Fecha y hora del corte, y si fue en todo el barrio (capturas de noticias o del mapa de cortes).</li><li>Factura de compra del artefacto, si la hay, y fotos.</li><li>Informe técnico y presupuesto.</li></ul>
+<h3>Fuera del AMBA</h3>
+<p>En el resto del país el servicio lo prestan distribuidoras provinciales o cooperativas, con su propio ente regulador provincial. El método es el mismo; cambian el canal y el organismo. Cada provincia nueva se documenta en el manual cuando aparezca el primer caso.</p>
+</article>
+
+<!-- COMPRAS -->
+<article class="topic" id="t-compras" data-g="Los nichos">
+<span class="tag">Nicho 4</span>
+<h2>Compras online: tres derechos y la Ventanilla Única Federal</h2>
+<p class="lede">Desde la disolución del COPREC en febrero de 2025, los reclamos de consumo se cargan en la Ventanilla Única Federal, que los deriva a la oficina de defensa del consumidor que corresponde según dónde se compró (<a href="https://www.0221.com.ar/nacional/el-gobierno-disuelve-el-coprec-y-transfiere-los-reclamos-consumo-la-ventanilla-unica-federal-n104694">0221</a>, <a href="https://www.lanacion.com.ar/economia/el-gobierno-disolvio-el-coprec-el-servicio-que-intervenia-en-los-conflictos-entre-consumidores-y-nid03022025/">La Nación</a>). El consumidor no necesita abogado.</p>
+<div class="lad"><span>Reclamo al vendedor</span><em>→</em><span class="w">Sin respuesta</span><em>→</em><span>Ventanilla Única Federal</span><em>→</em><span>Conciliación</span><em>→</em><span class="g">Devolución, cambio o reparación</span></div>
+<h3>Los tres derechos que más se usan</h3>
+<div class="cards">
+  <div class="card"><b>Arrepentimiento</b><p>Devolver una compra online o telefónica sin dar explicaciones y recuperar el dinero. Ley 24.240 y Código Civil y Comercial; botón de arrepentimiento (<a href="https://www.iprofesional.com/legales/436661-entradas-y-servicios-empresas-deben-implementar-el-boton-de-arrepentimiento-y-de-baja">iProfesional</a>).</p><span class="k">10 días corridos desde la entrega o la compra</span></div>
+  <div class="card"><b>Baja de servicios</b><p>Dar de baja por el mismo medio por el que se contrató; después de la baja no pueden seguir cobrando. Ley 24.240, art. 10 ter (<a href="https://abogados.com.ar/disposicion-32026-derecho-de-arrepentimiento/38519">abogados.com.ar</a>).</p><span class="k">Inmediato</span></div>
+  <div class="card"><b>Garantía legal</b><p>Reparación, cambio o devolución de un producto con fallas. Ley 24.240, art. 11.</p><span class="k">6 meses para nuevos y 3 para usados, desde la entrega</span></div>
+</div>
+<h3>Casos típicos</h3>
+<ul class="dots"><li>Compra pagada que nunca llegó o llegó distinta.</li><li>Arrepentimiento dentro de los 10 días que el vendedor no acepta.</li><li>Producto con falla dentro de la garantía que el vendedor o el fabricante no reparan.</li><li>Suscripciones que siguen cobrando después de la baja.</li></ul>
+<h3>Paso a paso</h3>
+<ol class="steps">
+<li><b>Reclamo escrito al vendedor</b> (mail, formulario o el sistema de reclamos de la plataforma), pidiendo algo concreto: devolución del dinero, cambio o reparación.</li>
+<li><b>En compras con tarjeta:</b> si el vendedor no responde, pedir al banco el desconocimiento del cargo dentro de los 30 días del resumen (ver <a href="#bancos">bancos</a>).</li>
+<li><b>Reclamo en la Ventanilla Única Federal,</b> con el reclamo previo adjunto. El organismo cita a la empresa a una conciliación, en general virtual.</li>
+<li><b>Audiencia de conciliación:</b> el cliente asiste, en general por videollamada. Nosotros le preparamos qué decir, qué pedir y cuál es el mínimo aceptable.</li>
+</ol>
+<h3>Pruebas típicas</h3>
+<ul class="dots"><li>Factura o comprobante de compra y medio de pago.</li><li>Capturas de la publicación, el seguimiento del envío y los mensajes con el vendedor.</li><li>Fotos o videos de la falla y, si existe, informe del servicio técnico.</li></ul>
+</article>
+
+<!-- PREPAGAS -->
+<article class="topic" id="t-prepagas" data-g="Los nichos">
+<span class="tag">Nicho 5</span>
+<h2>Prepagas y obras sociales: 5 días hábiles improrrogables</h2>
+<p class="lede">Con la reforma de 2026, cuando la Superintendencia de Servicios de Salud recibe un reclamo, la prepaga u obra social tiene 5 días hábiles improrrogables para cumplir o demostrar que ya cumplió (<a href="https://www.iprofesional.com/impuestos/456109-duro-reves-prepagas-plan-oficial-respuesta-expres-usuario">iProfesional, julio de 2026</a>). Es una vía rápida y gratuita.</p>
+<div class="figs"><div class="fig"><b>5 días</b><span>hábiles para cumplir tras el reclamo ante la Superintendencia</span></div><div class="fig"><b>10 días</b><span>hábiles desde la negativa para presentarlo, según una guía (a verificar con la reforma)</span></div></div>
+<div class="lad"><span>Reclamo a la prepaga</span><em>→</em><span class="w">Rechazo o silencio</span><em>→</em><span>Superintendencia (TAD)</span><em>→</em><span class="g">Cumplimiento en 5 días</span></div>
+<h3>Casos típicos</h3>
+<ul class="dots"><li>Reintegros que no se pagan o se pagan de menos.</li><li>Prestaciones, medicamentos o estudios rechazados que están en el Programa Médico Obligatorio o en el plan.</li><li>Aumentos de cuota por encima de lo autorizado o mal aplicados.</li><li>Demoras en autorizaciones.</li></ul>
+<h3>Paso a paso</h3>
+<ol class="steps">
+<li><b>Reclamo escrito a la prepaga u obra social,</b> con el pedido concreto y la documentación.</li>
+<li><b>Si no resuelve o rechaza:</b> reclamo ante la Superintendencia por Trámites a Distancia (TAD), buscando "Superintendencia de Servicios de Salud", con la clave fiscal del titular (<a href="https://www.argentina.gob.ar/servicio/denuncia-por-problematicas-de-cobertura-prestacional">argentina.gob.ar</a>). Una guía indica 10 días hábiles desde la negativa para presentarlo (<a href="https://www.iprofesional.com/legales/400609-superintendencia-de-salud-como-hacer-un-reclamo">iProfesional</a>); hay que verificarlo con la reforma.</li>
+<li><b>Seguimiento:</b> la entidad tiene 5 días hábiles para cumplir.</li>
+</ol>
+<h3>Pruebas típicas</h3>
+<ul class="dots"><li>Credencial, plan contratado y últimas facturas de cuota.</li><li>Prescripción médica, facturas de lo pagado y el pedido de reintegro.</li><li>La negativa por escrito o la constancia de que no respondieron.</li></ul>
+<div class="warn"><b>Límite de este nicho:</b> los casos urgentes de salud (tratamientos que no pueden esperar) suelen necesitar un amparo judicial con abogado. Esos casos no se toman: se orienta a la persona a buscar patrocinio, porque la demora le puede hacer daño.</div>
+</article>
+
+<!-- VUELOS -->
+<article class="topic" id="t-vuelos" data-g="Los nichos">
+<span class="tag">Nicho 6 · no es el de arranque</span>
+<h2>Vuelos: conciliación de la ANAC o hasta 600 euros con Europa</h2>
+<p class="lede">Dos vías sin abogado: la conciliación virtual y gratuita de la ANAC para vuelos con Argentina, vigente desde el 15 de agosto de 2026, y los organismos europeos para los vuelos que cubre el reglamento 261/2004.</p>
+<div class="figs"><div class="fig"><b>600 €</b><span>máximo por pasajero con el reglamento europeo</span></div><div class="fig"><b>30 días</b><span>hábiles dura como máximo la conciliación de la ANAC</span></div></div>
+<h3>Qué se puede recuperar</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Situación</th><th>Vuelo con Argentina (Decreto 809/2024)</th><th>Vuelo con reglamento europeo</th></tr></thead>
+<tbody>
+<tr><td>Cancelación</td><td>Reubicación o reembolso; no hay compensación fija</td><td>Reembolso en 7 días o vuelo alternativo, más hasta 600 euros si avisaron con menos de 14 días</td></tr>
+<tr><td>Demora larga</td><td>Comidas (más de 4 horas), alojamiento y traslados (más de 8 horas)</td><td>Asistencia y, en demoras grandes al llegar, la misma compensación</td></tr>
+<tr><td>Gastos extra causados por el problema</td><td>Se reclaman con comprobantes (Convenio de Montreal, 2 años)</td><td>Se reclaman con comprobantes</td></tr>
+</tbody></table></div>
+<p>El reglamento europeo cubre los vuelos que salen de la Unión Europea con cualquier aerolínea y los que llegan a la Unión con una aerolínea europea. No se paga si hubo circunstancias extraordinarias, que la aerolínea tiene que probar (<a href="https://www.derechoenzapatillas.com/2026/plus-ultra-vuelo-cancelado-reembolso-600-euros/">caso Plus Ultra</a>).</p>
+<h3>Vuelos con Argentina</h3>
+<div class="lad"><span>Reclamo a la aerolínea</span><em>→</em><span class="w">30 días hábiles (a verificar)</span><em>→</em><span>Conciliación ANAC</span><em>→</em><span class="g">Reembolso y gastos</span></div>
+<ol class="steps">
+<li><b>Reclamo escrito a la aerolínea</b> por su canal no presencial, con el pedido concreto (reembolso, gastos) y los comprobantes. Una guía indica que la aerolínea tiene 30 días hábiles para responder (a verificar).</li>
+<li><b>Conciliación de la ANAC:</b> el cliente inicia el caso en la <a href="https://www.argentina.gob.ar/anac/servicio-de-conciliacion-para-pasajeros-usuarios-del-transporte-aereo">web de la ANAC</a>. Dura hasta 30 días hábiles, con un máximo de dos audiencias virtuales, y los honorarios del conciliador los paga la aerolínea (<a href="https://www.argentina.gob.ar/normativa/nacional/norma-424439/texto">Resolución ANAC 188/2026</a>).</li>
+</ol>
+<h3>Vuelos con reglamento europeo</h3>
+<div class="lad"><span>Reclamo a la aerolínea</span><em>→</em><span class="w">1 mes</span><em>→</em><span>AESA (España)</span><em>→</em><span class="w">unos 90 días</span><em>→</em><span class="g">Hasta 600 euros</span></div>
+<ol class="steps">
+<li><b>Reclamo escrito a la aerolínea</b> pidiendo la compensación del artículo 7 y el reembolso o los gastos que correspondan. Si se compró por agencia, algunas aerolíneas piden que pase por la agencia.</li>
+<li><b>Esperar un mes</b> sin respuesta o con una respuesta insatisfactoria.</li>
+<li><b>Reclamo ante el organismo del país europeo:</b> en España, AESA, gratis y obligatorio para la aerolínea. Hay un año desde el reclamo a la aerolínea para presentarlo, y AESA resuelve en unos 90 días.</li>
+<li><b>Seguir el pago:</b> la aerolínea tiene un mes para cumplir lo que resuelve AESA.</li>
+</ol>
+<h3>Pruebas típicas</h3>
+<ul class="dots"><li>Pasaje, tarjeta de embarque y código de reserva.</li><li>Avisos de la aerolínea (mails, SMS) con fecha y hora.</li><li>Hora real de llegada (capturas de sitios de seguimiento de vuelos).</li><li>Comprobantes de gastos: comida, hotel, traslados, pasajes nuevos.</li></ul>
+<h3>Ojo con</h3>
+<ul class="dots"><li>Aceptar un voucher cuando corresponde dinero.</li><li>Aerolíneas en concurso o crisis: el caso se gana, pero el cobro puede tardar mucho.</li></ul>
+</article>
+
+<!-- TELEFONIA -->
+<article class="topic" id="t-telefonia" data-g="Los nichos">
+<span class="tag">Nicho 7 · para sumar volumen</span>
+<h2>Telefonía, internet y TV: muchos casos, montos chicos</h2>
+<p class="lede">La norma da derecho a una compensación por días sin servicio, pero el ENACOM no fijó un monto, así que se negocia una bonificación o la devolución de cobros indebidos (<a href="https://mariovadillo.com.ar/reclamar-enacom-telefonia-internet/">guía de reclamos ante ENACOM</a>). Sirve para sumar volumen o como reclamo adicional de un cliente que ya tenemos.</p>
+<div class="figs"><div class="fig"><b>3 días</b><span>hábiles para la empresa en interrupciones, según las guías (a verificar)</span></div><div class="fig"><b>0800 333 3344</b><span>ENACOM, gratuito</span></div></div>
+<div class="lad"><span>Reclamo a la empresa</span><em>→</em><span class="w">Plazo de la empresa</span><em>→</em><span>ENACOM (TAD o 0800)</span><em>→</em><span class="g">Bonificación o devolución</span></div>
+<h3>Casos típicos</h3>
+<ul class="dots"><li>Días u horas sin servicio: bonificación proporcional en la factura.</li><li>Cobros de servicios no contratados o de una baja ya pedida.</li><li>Aumentos no informados o promociones que no se respetaron.</li><li>Velocidad de internet muy inferior a la contratada.</li></ul>
+<h3>Paso a paso</h3>
+<ol class="steps">
+<li><b>Reclamo a la empresa</b> por un canal que deje registro (web, app, chat) y pedir el número de reclamo: sin él, ENACOM no avanza.</li>
+<li><b>Esperar el plazo de la empresa.</b> Para interrupciones o degradación del servicio, las guías mencionan 3 días hábiles (a verificar en la norma vigente).</li>
+<li><b>Reclamo ante ENACOM</b> por Trámites a Distancia (TAD), con la clave fiscal del cliente, o por teléfono al 0800 333 3344. Es gratuito (<a href="https://www.enacom.gob.ar/tramites/reclamos-problemas-inconvenientes-tecnicos-servicio-internet-enacom_t60">ENACOM, reclamos de internet</a>).</li>
+<li><b>Pedir siempre algo concreto:</b> "bonificación de X días sin servicio" o "devolución de $X cobrados después de la baja".</li>
+</ol>
+<h3>Pruebas típicas</h3>
+<ul class="dots"><li>Facturas de los meses afectados.</li><li>Capturas de pruebas de velocidad con fecha y hora, o registro de los días sin servicio.</li><li>Números de reclamo y fechas de cada contacto.</li></ul>
+</article>
+
+<!-- PRACTICA -->
+<article class="topic" id="t-practica" data-g="El plan">
+<span class="tag">El plan · 1</span>
+<h2>Primero casos reales, después redes</h2>
+<p class="lede">Este método pasa a ser conocimiento real recién cuando se prueba con casos: resolver primero casos propios y de gente cercana, corregir el manual con cada uno y, cuando un nicho funcione tres veces seguidas, convertirlo en una skill.</p>
+<div class="lad"><span>Casos cercanos</span><em>→</em><span>Corregir el manual</span><em>→</em><span>3 casos por nicho</span><em>→</em><span>Skill</span><em>→</em><span class="g">Redes e Instagram</span></div>
+<h3>Orden de trabajo</h3>
+<ul class="todo">
+<li><span><b>Antes del 1 de enero de 2027:</b> juntar 3 a 5 personas cercanas que hayan comprado en dólares en 2026 y no estén inscriptas en Ganancias. Revisar sus resúmenes y sus percepciones en ARCA.</span></li>
+<li><span><b>Desde el 1 de enero de 2027:</b> verificar que el servicio de devolución esté habilitado con los mismos pasos y hacer las primeras solicitudes acompañando a cada persona.</span></li>
+<li><span><b>En paralelo:</b> buscar en tu propio entorno un caso de banco, uno de luz y uno de compras online, y recorrer la escalera completa.</span></li>
+<li><span><b>Después de cada caso:</b> anotar en el manual qué funcionó, qué respondió la empresa, cuánto tardó y qué se cobró.</span></li>
+<li><span><b>Con tres casos resueltos en un nicho:</b> crear su skill.</span></li>
+<li><span><b>Cuando haya varios nichos funcionando:</b> recién ahí, pasar al contenido para redes.</span></li>
+</ul>
+</article>
+
+<!-- SKILLS -->
+<article class="topic" id="t-skills" data-g="El plan">
+<span class="tag">El plan · 2</span>
+<h2>Las primeras cinco skills</h2>
+<p class="lede">Cada nicho que funcione tres veces se convierte en una skill de Claude, para resolver los casos siguientes más rápido y sin olvidar pasos.</p>
+<div class="cards">
+  <div class="card"><b>diagnostico-reclamo</b><p>Escucha el problema del cliente, identifica el nicho, la norma, el plazo y si hay caso. Es la puerta de entrada de todos los nichos.</p></div>
+  <div class="card"><b>percepciones-arca</b><p>Revisa resúmenes y percepciones, arma el control mes por mes y guía la carga en ARCA.</p></div>
+  <div class="card"><b>reclamo-bancario</b><p>Redacta el reclamo al banco y, si hace falta, el del BCRA.</p></div>
+  <div class="card"><b>reclamo-consumo</b><p>Redacta el reclamo al vendedor y el de la Ventanilla Única Federal, y prepara la audiencia.</p></div>
+  <div class="card"><b>seguimiento-casos</b><p>Lleva la planilla de casos, avisa los plazos y propone el siguiente escalón.</p></div>
+</div>
+</article>
+
+<!-- VERIFICAR -->
+<article class="topic" id="t-verificar" data-g="El plan">
+<span class="tag">El plan · 3</span>
+<h2>Cuatro datos para confirmar antes de usarlos con un cliente</h2>
+<ul class="todo" style="margin-top:26px">
+<li><span>Los pasos y el plazo de acreditación de la devolución de <a href="#arca">ARCA</a> en 2027.</span></li>
+<li><span>El organismo vigente para <a href="#luz">luz y gas</a> (ENRE o el nuevo ente unificado) y las bonificaciones por cortes.</span></li>
+<li><span>El plazo actual de las empresas de <a href="#telefonia">telecomunicaciones</a> y de las <a href="#vuelos">aerolíneas</a> para responder reclamos.</span></li>
+<li><span>El plazo para presentar reclamos ante la Superintendencia de Servicios de Salud tras la reforma de 2026 (<a href="#prepagas">prepagas</a>).</span></li>
+</ul>
+</article>
+
+<!-- FUENTES -->
+<article class="topic" id="t-fuentes" data-g="El plan">
+<span class="tag">El plan · 4</span>
+<h2>Fuentes</h2>
+<p class="lede">Consultadas el 21 de diciembre de 2026, en su mayoría a través de resultados de búsqueda. Antes de usar un dato con un cliente, conviene leerlo en la fuente oficial.</p>
+<div class="cards">
+  <div class="card"><b>ARCA</b><p><a href="https://www.infobae.com/economia/2026/12/10/compras-con-tarjeta-en-el-exterior-como-es-el-tramite-para-pedir-a-arca-la-devolucion-del-30-retenido/">Infobae: el trámite para pedir la devolución del 30 %</a><br><a href="https://www.mdzol.com/sociedad/2026/12/10/arca-como-recuperar-el-30-de-las-compras-en-dolares-hechas-en-2026-2001304.html">MDZ: cómo recuperar el 30 %</a><br><a href="https://www.mdzol.com/economia/2026/12/2/compras-en-dolares-como-ver-que-percepciones-de-2026-figuran-en-arca-1999395.html">MDZ: consultar las percepciones</a><br><a href="https://www.ellitoral.com.ar/nacional/2026-1-5-12-48-0-asi-es-el-tramite-para-pedir-la-devolucion-de-percepciones-de-arca-por-gastos-en-dolares">El Litoral: el trámite</a></p></div>
+  <div class="card"><b>Bancos y tarjetas</b><p><a href="https://www.bcra.gob.ar/archivos/Pdfs/texord/t-pusf.pdf">BCRA: protección de usuarios, texto ordenado</a><br><a href="https://www2.bcra.gob.ar/bcrayvos/Como-hacer-un-reclamo-ante-el-Banco-Central.asp">BCRA: cómo hacer un reclamo</a><br><a href="https://www.bcra.gob.ar/realizar-un-reclamo-ante-el-banco-central-por-fraude-o-estafa/">BCRA: reclamo por fraude o estafa</a><br><a href="https://www.argentina.gob.ar/economia/inclusion-financiera/como-y-donde-realizar-un-reclamo">argentina.gob.ar: cómo y dónde reclamar</a></p></div>
+  <div class="card"><b>Telefonía e internet</b><p><a href="https://www.enacom.gob.ar/tramites/reclamos-problemas-inconvenientes-tecnicos-servicio-internet-enacom_t60">ENACOM: reclamos de internet</a><br><a href="https://mariovadillo.com.ar/reclamar-enacom-telefonia-internet/">Guía de terceros: cómo reclamar ante ENACOM</a></p></div>
+  <div class="card"><b>Luz y gas</b><p><a href="https://www.iprofesional.com/actualidad/423759-cortes-del-luz-como-reclamar-por-electrodomesticos-danados-edesur-edenor">iProfesional: artefactos dañados</a><br><a href="https://www.xataka.com.ar/energia/asi-se-puede-reclamar-resarcimiento-danos-artefactos-electricos-corte-luz-buenos-aires">Xataka: resarcimiento por daños</a><br><a href="https://reclamosonline.com.ar/servicios-basicos/reclamo-corte-de-luz-resarcimiento/">Reclamos Online: cortes y reintegros</a></p></div>
+  <div class="card"><b>Consumo</b><p><a href="https://www.0221.com.ar/nacional/el-gobierno-disuelve-el-coprec-y-transfiere-los-reclamos-consumo-la-ventanilla-unica-federal-n104694">0221: COPREC y Ventanilla Única Federal</a><br><a href="https://www.lanacion.com.ar/economia/el-gobierno-disolvio-el-coprec-el-servicio-que-intervenia-en-los-conflictos-entre-consumidores-y-nid03022025/">La Nación: se disolvió el COPREC</a><br><a href="https://www.iprofesional.com/legales/436661-entradas-y-servicios-empresas-deben-implementar-el-boton-de-arrepentimiento-y-de-baja">iProfesional: botón de arrepentimiento y de baja</a><br><a href="https://abogados.com.ar/disposicion-32026-derecho-de-arrepentimiento/38519">abogados.com.ar: Disposición 3/2026</a></p></div>
+  <div class="card"><b>Salud</b><p><a href="https://www.iprofesional.com/impuestos/456109-duro-reves-prepagas-plan-oficial-respuesta-expres-usuario">iProfesional: reforma de la Superintendencia</a><br><a href="https://www.iprofesional.com/legales/400609-superintendencia-de-salud-como-hacer-un-reclamo">iProfesional: cómo reclamar ante la Superintendencia</a><br><a href="https://www.argentina.gob.ar/servicio/denuncia-por-problematicas-de-cobertura-prestacional">argentina.gob.ar: denuncia por cobertura</a></p></div>
+  <div class="card"><b>Vuelos</b><p><a href="https://www.argentina.gob.ar/anac/servicio-de-conciliacion-para-pasajeros-usuarios-del-transporte-aereo">ANAC: servicio de conciliación</a><br><a href="https://www.argentina.gob.ar/normativa/nacional/norma-424439/texto">Resolución ANAC 188/2026</a><br><a href="https://www.derechoenzapatillas.com/2026/plus-ultra-vuelo-cancelado-reembolso-600-euros/">Derecho en Zapatillas: caso Plus Ultra</a></p></div>
+</div>
+<p class="src">Normas citadas sin enlace: Ley 24.240 de Defensa del Consumidor (arts. 10 ter y 11), Ley 25.065 de Tarjetas de Crédito (art. 26), Decreto 809/2024, Reglamento (CE) 261/2004 y Convenio de Montreal de 1999.</p>
+</article>
+
+<div class="foot">
+  <button class="ghost learn" id="learn" aria-pressed="false">Marcar como aprendido</button>
+  <a class="next" id="next" href="#mapa"><small>Siguiente tema</small><span id="nextname"></span></a>
+</div>
+</div></main>
+
+<script>
+{
+const order=['modelo','escalera','reglas','pruebas','plazos','ranking','arca','bancos','luz','compras','prepagas','vuelos','telefonia','practica','skills','verificar','fuentes'];
+const KEY='mapa-reclamos-aprendidos';
+let done=new Set();
+try{done=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...done]))}catch(e){}};
+const $=s=>document.querySelector(s);
+const title=t=>{const n=document.querySelector('.node[data-t="'+t+'"] b');return n?n.textContent:t};
+
+function paint(){
+  document.querySelectorAll('.node[data-t]').forEach(n=>n.classList.toggle('done',done.has(n.dataset.t)));
+  $('#pbar').style.width=(done.size/order.length*100)+'%';
+  $('#ptxt').textContent=done.size+' de '+order.length+' temas aprendidos';
+}
+
+let cur=null;
+function route(){
+  const h=location.hash.slice(1);
+  document.querySelectorAll('.topic').forEach(a=>a.classList.remove('on'));
+  if(!order.includes(h)){cur=null;document.body.classList.remove('reading');paint();wires();return}
+  cur=h;
+  const art=$('#t-'+h);art.classList.add('on');
+  document.body.classList.add('reading');
+  $('#crumb').textContent=art.dataset.g+' › '+title(h);
+  const lb=$('#learn');lb.setAttribute('aria-pressed',done.has(h));lb.textContent=done.has(h)?'Aprendido ✓':'Marcar como aprendido';
+  const i=order.indexOf(h),nx=order[i+1];
+  $('#next').href=nx?'#'+nx:'#mapa';
+  $('#nextname').textContent=nx?title(nx):'Volver al mapa';
+  document.title=title(h)+' · Mapa de reclamos';
+  scrollTo(0,0);
+}
+$('#learn').addEventListener('click',()=>{if(!cur)return;done.has(cur)?done.delete(cur):done.add(cur);save();paint();route()});
+addEventListener('hashchange',route);
+
+const svg=$('#wires'),map=$('#map');
+function wires(){
+  if(document.body.classList.contains('reading'))return;
+  const heads=[...map.querySelectorAll('.head')],hub=$('#hub');
+  const m=map.getBoundingClientRect(),h=hub.getBoundingClientRect();
+  const r=heads.map(x=>x.getBoundingClientRect());
+  if(!r.length||Math.abs(r[0].top-r[r.length-1].top)>4){svg.innerHTML='';return}
+  const x0=h.left+h.width/2-m.left,y0=h.bottom-m.top;
+  svg.innerHTML=r.map(b=>{const x=b.left+b.width/2-m.left,y=b.top-m.top,my=(y0+y)/2;return'<path d="M'+x0+' '+y0+' C'+x0+' '+my+' '+x+' '+my+' '+x+' '+y+'"/>'}).join('');
+}
+const ro=new ResizeObserver(wires);ro.observe(map);
+route();
+}
+</script>
+</body>
+</html>

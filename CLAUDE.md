@@ -15,6 +15,7 @@ Negocio en Argentina para ayudar a personas a recuperar plata de reclamos tedios
 ## Archivos
 
 - `manual-reclamos-sin-abogado.md`: documento principal y fuente de verdad del método.
+- `mapa-reclamos.html`: versión visual del manual (mapa conceptual con fichas por tema). También publicado como artifact: https://claude.ai/artifact/F5c6vvUFG3GLBHwYuubqUU. **Si cambia el manual, actualizar también el mapa** (y republicar el artifact) para que digan lo mismo.
 - `simulacion-caso.md`: caso ficticio (Laura, seguro bancario, BCRA) para entender el flujo.
 - `guia-de-negocio.md`: primera versión del plan. **Ojo:** todavía habla de abogado asociado; esa parte está descartada. Lo útil: captación, Instagram, métricas, plan de 90 días.
 
