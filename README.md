@@ -1,0 +1,32 @@
+# BussinessReclamos
+
+Negocio de recuperación de reclamos de dinero contra empresas en Argentina, sin abogado y a comisión: el cliente reclama a su nombre, nosotros preparamos todo y cobramos el 25 % solo si recupera.
+
+## Documentos
+
+| Archivo | Qué contiene |
+| --- | --- |
+| [manual-reclamos-sin-abogado.md](manual-reclamos-sin-abogado.md) | **El documento principal.** La escalera de reclamo, el ranking de nichos y el paso a paso de cada uno (ARCA, bancos, luz, compras, prepagas, vuelos, telefonía), con pruebas, plazos y fuentes. |
+| [simulacion-caso.md](simulacion-caso.md) | Un caso ficticio completo, de la consulta por WhatsApp al cobro de la comisión: seguro bancario no contratado, reclamo al banco y al BCRA. |
+| [guia-de-negocio.md](guia-de-negocio.md) | La primera versión del plan: modelo de ingresos, captación (boca a boca e Instagram), skills, métricas y plan de 90 días. Todavía plantea un abogado asociado, idea que después se descartó. |
+| [CLAUDE.md](CLAUDE.md) | Contexto y decisiones del proyecto para que Claude retome el trabajo en cualquier PC. |
+
+## Cómo usarlo desde otra PC
+
+**La primera vez** hay que clonar el repo (descargarlo entero). En PowerShell, dentro de la carpeta donde lo quieras:
+
+```powershell
+git clone https://github.com/faculogio-oss/BussinessReclamos.git
+```
+
+Después abrí la carpeta `BussinessReclamos` en Claude Code y trabajá normalmente.
+
+**Las veces siguientes**, para bajar los últimos cambios, alcanza con pedirle a Claude "hacé git pull" o correr:
+
+```powershell
+git pull
+```
+
+**Para subir lo que cambiaste** pedile a Claude "subí los cambios al repo" (hace commit y push).
+
+Regla práctica: antes de empezar a trabajar en una PC, `git pull`; al terminar, subir los cambios. Así las dos PCs quedan iguales.

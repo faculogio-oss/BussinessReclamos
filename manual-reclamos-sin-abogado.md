@@ -1,0 +1,387 @@
+# Manual de reclamos sin abogado en Argentina
+
+21 de diciembre de 2026
+
+> Documento original: https://claude.ai/artifact/8s6cLfi2Q3PLyADnHS7XuF
+
+## Cómo se resuelve un reclamo sin abogado
+
+La mayoría de los reclamos de plata contra empresas en Argentina se resuelven sin abogado porque las vías administrativas (el reclamo a la empresa, los entes reguladores y las oficinas de defensa del consumidor) están pensadas para que el propio consumidor reclame. El negocio se apoya en esa regla: **la persona reclama en su propio nombre y nosotros hacemos todo el trabajo que la hace abandonar.**
+
+A este modelo lo llamamos *autogestión asistida*:
+
+- **El titular es siempre el cliente.** El reclamo sale con su nombre, su DNI y su usuario en cada plataforma. No representamos a nadie.
+- **Nosotros preparamos todo.** Identificamos qué le deben, juntamos las pruebas, redactamos el texto, le decimos dónde y cuándo presentarlo, controlamos los plazos y preparamos el paso siguiente si la empresa no responde.
+- **Información, no patrocinio.** Explicamos qué dice la norma y cómo funciona cada vía, como lo hacen las guías oficiales. No firmamos escritos judiciales ni vamos a audiencias en nombre del cliente.
+- **El límite es la vía judicial.** Si un caso solo se resuelve en un juicio, se le explica al cliente y se cierra (o se le sugiere buscar patrocinio gratuito). El negocio vive de los casos que se ganan antes.
+
+Este manual reúne, nicho por nicho, lo necesario para resolver esos casos: qué se puede recuperar, dónde se reclama, en qué plazos, qué pruebas hacen falta y qué errores hacen perder el caso. Con la práctica, cada nicho se convierte en una skill.
+
+## La escalera de reclamo
+
+Casi todos los reclamos de dinero se ganan subiendo la misma escalera en orden, sin saltar escalones: los organismos rechazan los casos que no pasaron antes por la empresa.
+
+*Diagrama (en el documento original): "Cada escalón deja constancia y suma presión". El orden es el mismo en casi todos los rubros; solo cambian el plazo y el organismo.*
+
+```
+1. Pruebas          · facturas, capturas, fechas y números
+2. Reclamo escrito  · a la empresa, con número de reclamo      → paga → Cobro
+3. Esperar el plazo · el que fija la norma de cada rubro
+4. Organismo        · ente regulador o defensa del consumidor
+                       acuerdo     → Cobro: pago, reintegro o bonificación
+                       sin acuerdo → Se cierra o vía judicial
+```
+
+La mayoría de las empresas pagan en el escalón 2 o en el 4, cuando un organismo les pide explicaciones; la vía judicial queda fuera de este negocio.
+
+### Las cinco reglas que valen para cualquier rubro
+
+1. **Todo por escrito.** Una llamada no deja prueba. Si el único canal es el teléfono, se anota el número de reclamo, la fecha, la hora y el nombre de quien atendió, y se confirma después por escrito.
+2. **Siempre con número de reclamo.** Sin ese número, ningún organismo toma el caso.
+3. **Pedir algo concreto.** No "quiero una solución", sino "solicito el reintegro de $X correspondiente a..." o "solicito la bonificación de los días sin servicio".
+4. **Citar la norma.** Nombrar la ley o la resolución que obliga a la empresa cambia el tono de la respuesta.
+5. **Respetar los plazos.** Se espera el plazo que la empresa tiene para responder, y no se deja pasar el plazo que tiene el cliente para reclamar.
+
+## Ranking de nichos para arrancar sin abogado
+
+El mejor nicho para arrancar es la **devolución de percepciones de ARCA por compras en dólares**: es plata segura, la paga el Estado, no requiere abogado y la ventana para pedir lo de 2026 se abre el 1 de enero de 2027. El segundo son los **reclamos bancarios ante el BCRA**, y el tercero los **daños a artefactos por cortes de luz**, que aumentan en verano.
+
+Todos los nichos de esta tabla se pueden resolver sin abogado. Los vuelos también: la conciliación de la ANAC y los organismos europeos no lo exigen.
+
+| Prioridad | Nicho | Qué se recupera | Seguridad de cobro | Cuánta gente lo tiene | Dónde se resuelve |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Percepciones de ARCA | El 30 % retenido en compras en dólares pagadas en pesos | Muy alta: es un derecho, no una negociación | Muchísima: quien compró en el exterior o en plataformas extranjeras y no está inscripto en Ganancias ni Bienes Personales | Web de ARCA, con la clave fiscal del cliente |
+| 2 | Bancos y tarjetas | Cargos desconocidos, comisiones o seguros no pedidos, errores en resúmenes | Alta en cargos mal cobrados; media en estafas | Alta | Banco y después BCRA |
+| 3 | Luz (daños y cortes) | Reparación o reposición de artefactos dañados; bonificaciones por cortes largos | Media a alta, con buen informe técnico | Alta en verano y en el AMBA | Distribuidora y después ente regulador |
+| 4 | Compras online y garantías | Devoluciones, reembolsos, reparaciones o cambio del producto | Media a alta | Alta | Vendedor y después Ventanilla Única Federal de defensa del consumidor |
+| 5 | Prepagas y obras sociales | Reintegros, coberturas rechazadas, aumentos mal aplicados | Media a alta | Media | Prepaga y después Superintendencia de Servicios de Salud |
+| 6 | Vuelos | Reembolsos y gastos (Argentina); hasta 600 euros (vuelos con Europa) | Alta en vuelos con Europa | Media | Aerolínea y después ANAC o el organismo europeo |
+| 7 | Telefonía, internet y TV | Bonificación de días sin servicio, cobros indebidos | Media: la compensación no tiene monto fijo | Muy alta | Empresa y después ENACOM |
+
+**Cómo combinarlos.** Las percepciones de ARCA abren la puerta: son rápidas de explicar ("¿compraste en dólares en 2026? te pueden devolver el 30 %") y en la misma charla aparecen otros reclamos de la persona (el banco, la luz, la prepaga).
+
+## Devolución de percepciones de ARCA
+
+Quien pagó en pesos compras en dólares durante 2026 y no está inscripto en Ganancias ni en Bienes Personales puede pedir que ARCA le devuelva la percepción del 30 %, a partir del 1 de enero de 2027 ([Infobae](https://www.infobae.com/economia/2026/12/10/compras-con-tarjeta-en-el-exterior-como-es-el-tramite-para-pedir-a-arca-la-devolucion-del-30-retenido/), [MDZ](https://www.mdzol.com/sociedad/2026/12/10/arca-como-recuperar-el-30-de-las-compras-en-dolares-hechas-en-2026-2001304.html)).
+
+### Quién puede pedirla
+
+- **Sí:** monotributistas, jubilados, estudiantes o cualquier persona sin inscripción en Ganancias ni en Bienes Personales que haya pagado en pesos con tarjeta de crédito, débito o prepaga: compras en el exterior, plataformas extranjeras (Amazon, Shein, Temu, servicios digitales) o extracciones de efectivo en el exterior.
+- **Con otra vía:** los empleados en relación de dependencia a los que se les retiene Ganancias no piden la devolución: informan las percepciones en el SIRADIG para que el empleador las compute. Según [El Litoral](https://www.ellitoral.com.ar/nacional/2026-1-5-12-48-0-asi-es-el-tramite-para-pedir-la-devolucion-de-percepciones-de-arca-por-gastos-en-dolares), las percepciones a cuenta de Bienes Personales (código 219) sí se pueden pedir.
+- **No:** quien pagó la tarjeta con dólares propios, porque no se le cobró la percepción.
+
+### Paso a paso
+
+1. **Juntar los resúmenes de tarjeta de 2026** del cliente, donde figura cada percepción.
+2. **Ver las percepciones en ARCA.** Con su clave fiscal, el cliente entra al servicio "Mis Retenciones" (o "Nuestra Parte") y descarga las percepciones registradas ([MDZ, consulta de percepciones](https://www.mdzol.com/economia/2026/12/2/compras-en-dolares-como-ver-que-percepciones-de-2026-figuran-en-arca-1999395.html)).
+3. **Cruzar ARCA con los resúmenes.** Cada percepción tiene que coincidir con el resumen. Claude arma la planilla de control mes por mes.
+4. **Cargar la solicitud.** En el servicio "Devolución de Percepciones", opción "Nuevo", se elige el período (por ejemplo, 202601 para enero de 2026) y se confirman las percepciones.
+5. **Informar el CBU** de una cuenta a nombre del cliente.
+6. **Guardar las constancias** y los resúmenes: ARCA puede pedirlos después.
+7. **Seguir la solicitud** hasta que se acredite la plata, y responder si ARCA pide documentación.
+
+### Errores que hacen perder la devolución
+
+- Pedirla estando inscripto en Ganancias o en Bienes Personales.
+- Pedir percepciones que no figuran en ARCA o que no coinciden con los resúmenes.
+- Usar un CBU que no es del titular.
+
+### Cómo trabajamos en este nicho
+
+- **La clave fiscal es del cliente y no se la pedimos.** Hacemos la gestión con él en una videollamada o lo guiamos paso a paso: él ingresa, nosotros le decimos qué tocar y controlamos los números.
+- **El valor que damos:** saber si le corresponde, encontrar cada percepción, armar el control y que no se equivoque en un trámite que a mucha gente le da miedo.
+- **Pendiente de verificar el 1 de enero de 2027:** que el servicio esté habilitado con los mismos pasos, el plazo de acreditación y si hay topes o controles nuevos.
+
+## Bancos y tarjetas
+
+El banco tiene **10 días hábiles** para resolver un reclamo; si no responde o responde mal, el cliente reclama gratis ante el BCRA, que actúa como segunda instancia ([BCRA, protección de usuarios](https://www.bcra.gob.ar/archivos/Pdfs/texord/t-pusf.pdf), [cómo reclamar ante el BCRA](https://www2.bcra.gob.ar/bcrayvos/Como-hacer-un-reclamo-ante-el-Banco-Central.asp)).
+
+### Casos que se ganan con más frecuencia
+
+| Caso | Qué se pide | Clave del caso |
+| --- | --- | --- |
+| Seguros, paquetes o servicios que el cliente no contrató | Baja y devolución de lo cobrado | El banco tiene que mostrar el consentimiento; si no puede, devuelve |
+| Comisiones o cargos que no corresponden | Devolución del cargo | Comparar con el contrato y con las comisiones informadas |
+| Consumos de tarjeta desconocidos | Anulación del cargo | Impugnar el resumen dentro de los 30 días de recibido (Ley 25.065, art. 26) |
+| Baja de cuenta o tarjeta que no se procesa y sigue cobrando | Devolución de lo cobrado después del pedido de baja | La fecha del pedido de baja |
+| Transferencias por estafas o accesos no autorizados | Devolución de lo sustraído | Caso difícil: no hay una norma que obligue al banco a devolver siempre; se gana si el banco falló en su seguridad |
+
+### Paso a paso
+
+1. **Reclamo al banco por escrito** (home banking, formulario web o sucursal), pidiendo algo concreto y guardando el número de reclamo.
+2. **Esperar 10 días hábiles.**
+3. **Reclamo al BCRA** por el formulario web de Reclamos de Usuarios de Servicios Financieros, adjuntando el reclamo al banco, su número y la respuesta (si la hubo). Para fraudes hay un [canal específico](https://www.bcra.gob.ar/realizar-un-reclamo-ante-el-banco-central-por-fraude-o-estafa/).
+4. **En paralelo, si conviene:** reclamo en defensa del consumidor, que también puede intervenir después de los 10 días ([argentina.gob.ar](https://www.argentina.gob.ar/economia/inclusion-financiera/como-y-donde-realizar-un-reclamo)).
+
+### Pruebas típicas
+
+- Resúmenes de cuenta y de tarjeta donde aparece el cargo.
+- Capturas del home banking y de los mails del banco.
+- En estafas: la denuncia policial, la hora en que el cliente avisó al banco y cómo ocurrió.
+
+### Errores frecuentes
+
+- Dejar pasar los 30 días para impugnar un consumo de tarjeta.
+- Ir al BCRA sin haber reclamado antes al banco.
+- Aceptar por teléfono un "ya lo resolvemos" sin número de reclamo.
+
+## Telefonía, internet y TV
+
+Es el nicho con más casos y montos más chicos: la norma da derecho a una compensación por días sin servicio, pero el ENACOM no fijó un monto, así que se negocia una bonificación o la devolución de cobros indebidos ([guía de reclamos ante ENACOM](https://mariovadillo.com.ar/reclamar-enacom-telefonia-internet/)). Sirve para sumar volumen o como reclamo adicional de un cliente que ya tenemos.
+
+### Casos típicos
+
+- Días u horas sin servicio: bonificación proporcional en la factura.
+- Cobros de servicios no contratados o de una baja ya pedida.
+- Aumentos no informados o promociones que no se respetaron.
+- Velocidad de internet muy inferior a la contratada.
+
+### Paso a paso
+
+1. **Reclamo a la empresa** por un canal que deje registro (web, app, chat) y **pedir el número de reclamo**: sin él, ENACOM no avanza.
+2. **Esperar el plazo de la empresa.** Para interrupciones o degradación del servicio, las guías mencionan 3 días hábiles (a verificar en la norma vigente).
+3. **Reclamo ante ENACOM** por Trámites a Distancia (TAD), con la clave fiscal del cliente, o por teléfono al 0800 333 3344. Es gratuito ([ENACOM, reclamos de internet](https://www.enacom.gob.ar/tramites/reclamos-problemas-inconvenientes-tecnicos-servicio-internet-enacom_t60)).
+4. **Pedir siempre algo concreto:** "bonificación de X días sin servicio" o "devolución de $X cobrados después de la baja".
+
+### Pruebas típicas
+
+- Facturas de los meses afectados.
+- Capturas de pruebas de velocidad con fecha y hora, o registro de los días sin servicio.
+- Números de reclamo y fechas de cada contacto.
+
+## Luz y gas
+
+Los daños a electrodomésticos por cortes o variaciones de tensión los repara o los paga la distribuidora, si el reclamo se hace bien y el artefacto se conserva; en el AMBA, Edenor se compromete a responder en 10 días hábiles ([iProfesional](https://www.iprofesional.com/actualidad/423759-cortes-del-luz-como-reclamar-por-electrodomesticos-danados-edesur-edenor), [Xataka](https://www.xataka.com.ar/energia/asi-se-puede-reclamar-resarcimiento-danos-artefactos-electricos-corte-luz-buenos-aires)). Es un nicho de temporada: los cortes se multiplican en verano.
+
+### Casos típicos
+
+- Heladera, aire acondicionado, televisor o computadora dañados después de un corte o una baja de tensión.
+- Cortes prolongados o repetidos: las guías del ENRE hablan de cortes de 15 horas seguidas o más, o de 4 o más cortes en un mismo mes, con bonificación en la factura (el monto exacto está sin verificar).
+- Facturas con consumos estimados o cobros que no corresponden.
+
+### Paso a paso (daños a artefactos)
+
+1. **No tirar ni mandar a arreglar el artefacto.** La empresa puede pedir verlo; Edenor exige que quede en la casa hasta que se resuelva el caso.
+2. **Reclamo a la distribuidora** por el canal de daños: en Edenor, el formulario web de "Reclamo por daños" o el 0800-666-1000; en Edesur, el 0810-333-0419. Lo hace el titular del servicio, con la cuenta sin deuda.
+3. **Informe de un servicio técnico** que diga qué componentes se dañaron y cuánto cuesta repararlos. Si no tiene arreglo, presupuesto de un artefacto similar.
+4. **Esperar la respuesta** (10 días hábiles en Edenor).
+5. **Si no paga o rechaza:** reclamo ante el ente regulador con el número de reclamo. Atención: una fuente indica que en mayo de 2026 el ENRE y el ENARGAS se fusionaron en el Ente Nacional Regulador del Gas y la Electricidad ([Reclamos Online](https://reclamosonline.com.ar/servicios-basicos/reclamo-corte-de-luz-resarcimiento/)); hay que confirmar el canal vigente antes del primer caso.
+
+### Pruebas típicas
+
+- Última factura paga y número de cliente.
+- Fecha y hora del corte, y si fue en todo el barrio (capturas de noticias o del mapa de cortes).
+- Factura de compra del artefacto, si la hay, y fotos.
+- Informe técnico y presupuesto.
+
+### Fuera del AMBA
+
+En el resto del país el servicio lo prestan distribuidoras provinciales o cooperativas, con su propio ente regulador provincial. El método es el mismo; cambian el canal y el organismo. Cada provincia nueva se documenta en esta sección cuando aparezca el primer caso.
+
+## Compras online, arrepentimiento y garantías
+
+Desde la disolución del COPREC en febrero de 2025, los reclamos de consumo se cargan en la **Ventanilla Única Federal**, que los deriva a la oficina de defensa del consumidor que corresponde según dónde se compró ([0221](https://www.0221.com.ar/nacional/el-gobierno-disuelve-el-coprec-y-transfiere-los-reclamos-consumo-la-ventanilla-unica-federal-n104694), [La Nación](https://www.lanacion.com.ar/economia/el-gobierno-disolvio-el-coprec-el-servicio-que-intervenia-en-los-conflictos-entre-consumidores-y-nid03022025/)). El consumidor no necesita abogado.
+
+### Los tres derechos que más se usan
+
+| Derecho | Qué permite | Plazo | Norma |
+| --- | --- | --- | --- |
+| Arrepentimiento | Devolver una compra online o telefónica sin dar explicaciones y recuperar el dinero | 10 días corridos desde la entrega o la compra | Ley 24.240 y Código Civil y Comercial; botón de arrepentimiento ([iProfesional](https://www.iprofesional.com/legales/436661-entradas-y-servicios-empresas-deben-implementar-el-boton-de-arrepentimiento-y-de-baja)) |
+| Baja de servicios | Dar de baja por el mismo medio por el que se contrató; después de la baja no pueden seguir cobrando | Inmediato | Ley 24.240, art. 10 ter ([abogados.com.ar](https://abogados.com.ar/disposicion-32026-derecho-de-arrepentimiento/38519)) |
+| Garantía legal | Reparación, cambio o devolución de un producto con fallas | 6 meses para productos nuevos y 3 para usados, desde la entrega | Ley 24.240, art. 11 |
+
+### Casos típicos
+
+- Compra pagada que nunca llegó o llegó distinta.
+- Arrepentimiento dentro de los 10 días que el vendedor no acepta.
+- Producto con falla dentro de la garantía que el vendedor o el fabricante no reparan.
+- Suscripciones que siguen cobrando después de la baja.
+
+### Paso a paso
+
+1. **Reclamo escrito al vendedor** (mail, formulario o el sistema de reclamos de la plataforma de venta), pidiendo algo concreto: devolución del dinero, cambio o reparación.
+2. **En compras con tarjeta:** si el vendedor no responde, pedir al banco el desconocimiento del cargo dentro de los 30 días del resumen (ver el nicho de bancos).
+3. **Reclamo en la Ventanilla Única Federal** de defensa del consumidor, con el reclamo previo adjunto. El organismo cita a la empresa a una conciliación, en general virtual.
+4. **Audiencia de conciliación:** el cliente asiste (en general por videollamada). Nosotros le preparamos qué decir, qué pedir y cuál es el mínimo aceptable.
+
+### Pruebas típicas
+
+- Factura o comprobante de compra y medio de pago.
+- Capturas de la publicación, el seguimiento del envío y los mensajes con el vendedor.
+- Fotos o videos de la falla y, si existe, informe del servicio técnico.
+
+## Prepagas y obras sociales
+
+Con la reforma de 2026, cuando la Superintendencia de Servicios de Salud recibe un reclamo, la prepaga u obra social tiene **5 días hábiles improrrogables** para cumplir o demostrar que ya cumplió ([iProfesional, julio de 2026](https://www.iprofesional.com/impuestos/456109-duro-reves-prepagas-plan-oficial-respuesta-expres-usuario)). Es una vía rápida y gratuita.
+
+### Casos típicos
+
+- Reintegros que no se pagan o se pagan de menos.
+- Prestaciones, medicamentos o estudios rechazados que están en el Programa Médico Obligatorio o en el plan.
+- Aumentos de cuota por encima de lo autorizado o mal aplicados.
+- Demoras en autorizaciones.
+
+### Paso a paso
+
+1. **Reclamo escrito a la prepaga u obra social**, con el pedido concreto y la documentación.
+2. **Si no resuelve o rechaza:** reclamo ante la Superintendencia por Trámites a Distancia (TAD), buscando "Superintendencia de Servicios de Salud", con la clave fiscal del titular ([denuncia por cobertura, argentina.gob.ar](https://www.argentina.gob.ar/servicio/denuncia-por-problematicas-de-cobertura-prestacional)). Una guía indica un plazo de 10 días hábiles desde la negativa para presentarlo ([iProfesional](https://www.iprofesional.com/legales/400609-superintendencia-de-salud-como-hacer-un-reclamo)); hay que verificarlo con la reforma.
+3. **Seguimiento:** la entidad tiene 5 días hábiles para cumplir.
+
+### Pruebas típicas
+
+- Credencial, plan contratado y últimas facturas de cuota.
+- Prescripción médica, facturas de lo pagado y el pedido de reintegro.
+- La negativa por escrito o la constancia de que no respondieron.
+
+### Límite de este nicho
+
+Los casos urgentes de salud (tratamientos que no pueden esperar) suelen necesitar un amparo judicial con abogado. Esos casos no se toman: se orienta a la persona a buscar patrocinio, porque la demora le puede hacer daño.
+
+## Vuelos
+
+Los vuelos se reclaman sin abogado por dos vías: la conciliación virtual y gratuita de la ANAC para vuelos con Argentina, vigente desde el 15 de agosto de 2026, y los organismos europeos para los vuelos que cubre el reglamento 261/2004, que pagan hasta 600 euros por pasajero.
+
+### Qué se puede recuperar
+
+| Situación | Vuelo con Argentina (Decreto 809/2024) | Vuelo cubierto por el reglamento europeo |
+| --- | --- | --- |
+| Cancelación | Reubicación o reembolso; no hay compensación fija | Reembolso en 7 días o vuelo alternativo, más hasta 600 euros si avisaron con menos de 14 días |
+| Demora larga | Comidas (más de 4 horas), alojamiento y traslados (más de 8 horas) | Asistencia y, en demoras grandes al llegar, la misma compensación |
+| Gastos extra causados por el problema | Se reclaman con comprobantes (Convenio de Montreal, 2 años) | Se reclaman con comprobantes |
+
+El reglamento europeo cubre los vuelos que salen de la Unión Europea con cualquier aerolínea y los que llegan a la Unión con una aerolínea europea. No se paga si hubo circunstancias extraordinarias, que la aerolínea tiene que probar ([caso Plus Ultra](https://www.derechoenzapatillas.com/2026/plus-ultra-vuelo-cancelado-reembolso-600-euros/)).
+
+### Paso a paso: vuelos con Argentina
+
+1. **Reclamo escrito a la aerolínea** por su canal no presencial, con el pedido concreto (reembolso, gastos) y los comprobantes. Una guía indica que la aerolínea tiene 30 días hábiles para responder (a verificar).
+2. **Conciliación de la ANAC:** el cliente inicia el caso en la [web de la ANAC](https://www.argentina.gob.ar/anac/servicio-de-conciliacion-para-pasajeros-usuarios-del-transporte-aereo). El procedimiento dura hasta 30 días hábiles, con un máximo de dos audiencias virtuales, y los honorarios del conciliador los paga la aerolínea ([Resolución ANAC 188/2026](https://www.argentina.gob.ar/normativa/nacional/norma-424439/texto)).
+
+### Paso a paso: vuelos cubiertos por el reglamento europeo
+
+1. **Reclamo escrito a la aerolínea** pidiendo la compensación del artículo 7 y el reembolso o los gastos que correspondan. Si se compró por agencia, algunas aerolíneas piden que pase por la agencia.
+2. **Esperar un mes** sin respuesta o con una respuesta insatisfactoria.
+3. **Reclamo ante el organismo del país europeo:** en España, AESA, gratis y obligatorio para la aerolínea. Hay un año desde el reclamo a la aerolínea para presentarlo, y AESA resuelve en unos 90 días.
+4. **Seguir el pago:** la aerolínea tiene un mes para cumplir lo que resuelve AESA.
+
+### Pruebas típicas
+
+- Pasaje, tarjeta de embarque y código de reserva.
+- Avisos de la aerolínea (mails, SMS) con fecha y hora.
+- Hora real de llegada (capturas de sitios de seguimiento de vuelos).
+- Comprobantes de gastos: comida, hotel, traslados, pasajes nuevos.
+
+### Ojo con
+
+- Aceptar un voucher cuando corresponde dinero.
+- Aerolíneas en concurso o crisis: el caso se gana pero el cobro puede tardar mucho.
+
+## Pruebas y documentos que siempre hay que juntar
+
+Un caso bien documentado se gana en el primer escalón; uno mal documentado se pierde aunque la persona tenga razón. Esta lista se le pide a cada cliente antes de redactar nada.
+
+### La ficha base de cada caso
+
+- **Datos del titular:** nombre, DNI, CUIT o CUIL, mail y teléfono. El reclamo siempre lo hace el titular del servicio, la cuenta o la compra.
+- **Relación con la empresa:** número de cliente, de cuenta, de póliza o de reserva.
+- **Qué pasó, en orden:** fechas, horas y montos. Claude arma una cronología a partir de lo que cuente el cliente.
+- **Qué se pide:** un monto o una acción concreta.
+- **Comprobantes:** facturas, resúmenes, pasajes, recibos.
+- **Comunicaciones:** mails, chats, capturas y números de reclamo previos.
+
+### Reglas de calidad de las pruebas
+
+1. **Capturas completas:** con fecha, hora y la dirección de la página o el remitente visible.
+2. **Originales guardados:** los PDF y los mails originales, no solo fotos de pantalla.
+3. **Una carpeta por caso,** con los archivos nombrados por fecha: 2026-12-05 factura.pdf, 2026-12-10 reclamo empresa.pdf.
+4. **Nada de datos de más:** no pedir ni guardar contraseñas, claves fiscales ni códigos de seguridad. Nunca.
+
+### Plazos del cliente que no se pueden dejar pasar
+
+| Plazo | Para qué |
+| --- | --- |
+| 10 días corridos | Arrepentirse de una compra online o telefónica |
+| 30 días desde que llega el resumen | Impugnar un consumo de tarjeta |
+| 3 o 6 meses desde la entrega | Garantía legal de productos usados o nuevos |
+| 2 años | Daños en vuelos internacionales (Convenio de Montreal) |
+| 1 año desde el reclamo a la aerolínea | Presentarse ante AESA (vuelos con España) |
+| Desde el 1 de enero de 2027 | Pedir las percepciones de ARCA de 2026 |
+
+## Próximos pasos: practicar con casos reales y convertirlo en skills
+
+Este manual pasa a ser conocimiento real recién cuando se prueba con casos: el plan es resolver primero casos propios y de gente cercana, corregir el manual con cada uno y, cuando un nicho funcione tres veces seguidas, convertirlo en una skill.
+
+### Orden de trabajo
+
+- [ ] **Antes del 1 de enero de 2027:** juntar 3 a 5 personas cercanas que hayan comprado en dólares en 2026 y no estén inscriptas en Ganancias. Revisar sus resúmenes y sus percepciones en ARCA.
+- [ ] **Desde el 1 de enero de 2027:** verificar que el servicio de devolución esté habilitado con los mismos pasos y hacer las primeras solicitudes acompañando a cada persona.
+- [ ] **En paralelo:** buscar en tu propio entorno un caso de banco, uno de luz y uno de compras online, y recorrer la escalera completa.
+- [ ] **Después de cada caso:** anotar en este manual qué funcionó, qué respondió la empresa, cuánto tardó y qué se cobró.
+- [ ] **Con tres casos resueltos en un nicho:** crear su skill.
+- [ ] **Cuando haya varios nichos funcionando:** recién ahí, pasar al contenido para redes.
+
+### Las primeras skills
+
+| Skill | Qué hace |
+| --- | --- |
+| `diagnostico-reclamo` | Escucha el problema del cliente, identifica el nicho, la norma, el plazo y si hay caso. Es la puerta de entrada de todos los nichos. |
+| `percepciones-arca` | Revisa resúmenes y percepciones, arma el control mes por mes y guía la carga en ARCA. |
+| `reclamo-bancario` | Redacta el reclamo al banco y, si hace falta, el del BCRA. |
+| `reclamo-consumo` | Redacta el reclamo al vendedor y el de la Ventanilla Única Federal, y prepara la audiencia. |
+| `seguimiento-casos` | Lleva la planilla de casos, avisa los plazos y propone el siguiente escalón. |
+
+### Lo que queda por verificar
+
+- Los pasos y el plazo de acreditación de la devolución de ARCA en 2027.
+- El organismo vigente para luz y gas (ENRE o el nuevo ente unificado) y las bonificaciones por cortes.
+- El plazo actual de las empresas de telecomunicaciones y de las aerolíneas para responder reclamos.
+- El plazo para presentar reclamos ante la Superintendencia de Servicios de Salud tras la reforma de 2026.
+
+## Fuentes
+
+Consultadas el 21 de diciembre de 2026, en su mayoría a través de resultados de búsqueda. Antes de usar un dato con un cliente, conviene leerlo en la fuente oficial.
+
+**ARCA**
+
+- [Compras con tarjeta en el exterior: el trámite para pedir la devolución del 30 % (Infobae, 10/12/2026)](https://www.infobae.com/economia/2026/12/10/compras-con-tarjeta-en-el-exterior-como-es-el-tramite-para-pedir-a-arca-la-devolucion-del-30-retenido/)
+- [Cómo recuperar el 30 % de las compras en dólares de 2026 (MDZ)](https://www.mdzol.com/sociedad/2026/12/10/arca-como-recuperar-el-30-de-las-compras-en-dolares-hechas-en-2026-2001304.html)
+- [Cómo consultar las percepciones de 2026 en ARCA (MDZ)](https://www.mdzol.com/economia/2026/12/2/compras-en-dolares-como-ver-que-percepciones-de-2026-figuran-en-arca-1999395.html)
+- [El trámite para pedir la devolución de percepciones (El Litoral)](https://www.ellitoral.com.ar/nacional/2026-1-5-12-48-0-asi-es-el-tramite-para-pedir-la-devolucion-de-percepciones-de-arca-por-gastos-en-dolares)
+
+**Bancos y tarjetas**
+
+- [Protección de los usuarios de servicios financieros, texto ordenado (BCRA)](https://www.bcra.gob.ar/archivos/Pdfs/texord/t-pusf.pdf)
+- [Cómo hacer un reclamo ante el Banco Central (BCRA)](https://www2.bcra.gob.ar/bcrayvos/Como-hacer-un-reclamo-ante-el-Banco-Central.asp)
+- [Reclamar por fraude o estafa (BCRA)](https://www.bcra.gob.ar/realizar-un-reclamo-ante-el-banco-central-por-fraude-o-estafa/)
+- [Cómo y dónde realizar un reclamo (argentina.gob.ar)](https://www.argentina.gob.ar/economia/inclusion-financiera/como-y-donde-realizar-un-reclamo)
+
+**Telefonía e internet**
+
+- [Reclamos por problemas técnicos de internet (ENACOM)](https://www.enacom.gob.ar/tramites/reclamos-problemas-inconvenientes-tecnicos-servicio-internet-enacom_t60)
+- [Cómo reclamar ante ENACOM (guía de terceros)](https://mariovadillo.com.ar/reclamar-enacom-telefonia-internet/)
+
+**Luz y gas**
+
+- [Cómo reclamar a Edenor y Edesur por artefactos dañados (iProfesional)](https://www.iprofesional.com/actualidad/423759-cortes-del-luz-como-reclamar-por-electrodomesticos-danados-edesur-edenor)
+- [Resarcimiento por daños en artefactos tras un corte (Xataka)](https://www.xataka.com.ar/energia/asi-se-puede-reclamar-resarcimiento-danos-artefactos-electricos-corte-luz-buenos-aires)
+- [Cortes de luz y reintegros (Reclamos Online)](https://reclamosonline.com.ar/servicios-basicos/reclamo-corte-de-luz-resarcimiento/)
+
+**Consumo**
+
+- [Disolución del COPREC y la Ventanilla Única Federal (0221)](https://www.0221.com.ar/nacional/el-gobierno-disuelve-el-coprec-y-transfiere-los-reclamos-consumo-la-ventanilla-unica-federal-n104694)
+- [El Gobierno disolvió el COPREC (La Nación)](https://www.lanacion.com.ar/economia/el-gobierno-disolvio-el-coprec-el-servicio-que-intervenia-en-los-conflictos-entre-consumidores-y-nid03022025/)
+- [Botón de arrepentimiento y de baja (iProfesional)](https://www.iprofesional.com/legales/436661-entradas-y-servicios-empresas-deben-implementar-el-boton-de-arrepentimiento-y-de-baja)
+- [Disposición 3/2026, derecho de arrepentimiento (abogados.com.ar)](https://abogados.com.ar/disposicion-32026-derecho-de-arrepentimiento/38519)
+
+**Salud**
+
+- [Reforma de los reclamos ante la Superintendencia (iProfesional, julio de 2026)](https://www.iprofesional.com/impuestos/456109-duro-reves-prepagas-plan-oficial-respuesta-expres-usuario)
+- [Cómo hacer un reclamo ante la Superintendencia de Salud (iProfesional)](https://www.iprofesional.com/legales/400609-superintendencia-de-salud-como-hacer-un-reclamo)
+- [Denuncia por problemas de cobertura (argentina.gob.ar)](https://www.argentina.gob.ar/servicio/denuncia-por-problematicas-de-cobertura-prestacional)
+
+**Vuelos**
+
+- [Servicio de Conciliación para Pasajeros (ANAC)](https://www.argentina.gob.ar/anac/servicio-de-conciliacion-para-pasajeros-usuarios-del-transporte-aereo)
+- [Resolución ANAC 188/2026](https://www.argentina.gob.ar/normativa/nacional/norma-424439/texto)
+- [Plus Ultra: vuelo cancelado y 600 euros (Derecho en Zapatillas)](https://www.derechoenzapatillas.com/2026/plus-ultra-vuelo-cancelado-reembolso-600-euros/)
+
+Normas citadas sin enlace: Ley 24.240 de Defensa del Consumidor (arts. 10 ter y 11), Ley 25.065 de Tarjetas de Crédito (art. 26), Decreto 809/2024, Reglamento (CE) 261/2004 y Convenio de Montreal de 1999.

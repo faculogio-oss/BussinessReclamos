@@ -1,0 +1,32 @@
+# Contexto del proyecto: BussinessReclamos
+
+Negocio en Argentina para ayudar a personas a recuperar plata de reclamos tediosos contra empresas, cobrando una comisión solo si recuperan. El usuario escribe en español rioplatense: responder igual.
+
+## Decisiones del usuario (vigentes)
+
+- **Sin abogado.** No quiere depender de un abogado. El modelo es *autogestión asistida*: el cliente reclama en su propio nombre (su DNI, sus usuarios, su clave fiscal) y nosotros preparamos textos, pruebas, plazos y el paso siguiente. No representamos a nadie, no firmamos escritos judiciales, no vamos a audiencias en su nombre. La vía judicial queda fuera del negocio.
+- **Comisión:** 25 % de lo recuperado, solo si se recupera algo.
+- **Orden de trabajo:** primero dominar la resolución de reclamos (practicar con casos reales cercanos y corregir el manual); recién después, contenido para redes sociales (Instagram) y alcance a toda Argentina.
+- **Los vuelos no son el nicho de arranque.** Ranking actual: 1 ARCA (percepciones del 30 %), 2 bancos y tarjetas, 3 luz, 4 compras online y garantías, 5 prepagas, 6 vuelos, 7 telefonía.
+- **Fecha clave:** desde el 1 de enero de 2027 se pueden pedir a ARCA las percepciones de compras en dólares de 2026. Verificar ese día que el servicio funcione con los pasos del manual.
+- **Seguridad:** nunca pedir ni guardar contraseñas, claves fiscales ni códigos de los clientes. Las gestiones con clave fiscal se hacen con el cliente (videollamada o guiado paso a paso).
+- Cada nicho que funcione tres veces se convierte en una skill (`diagnostico-reclamo`, `percepciones-arca`, `reclamo-bancario`, `reclamo-consumo`, `seguimiento-casos`).
+
+## Archivos
+
+- `manual-reclamos-sin-abogado.md`: documento principal y fuente de verdad del método.
+- `simulacion-caso.md`: caso ficticio (Laura, seguro bancario, BCRA) para entender el flujo.
+- `guia-de-negocio.md`: primera versión del plan. **Ojo:** todavía habla de abogado asociado; esa parte está descartada. Lo útil: captación, Instagram, métricas, plan de 90 días.
+
+Estos .md son copias de documentos de Claude Docs (los links están al principio de cada archivo). Desde que existe este repo, conviene editar los .md y tratarlos como la versión principal.
+
+## Pendientes de verificar
+
+- Pasos y plazo de acreditación de la devolución de ARCA en 2027.
+- Organismo vigente para luz y gas (ENRE o el ente unificado de 2026) y bonificaciones por cortes.
+- Plazos de respuesta de telecomunicaciones y aerolíneas.
+- Plazo para reclamar ante la Superintendencia de Servicios de Salud tras la reforma de 2026.
+
+## Trabajo con git
+
+El usuario trabaja desde dos PCs. Al empezar, `git pull`; al terminar, commit y push a `origin` (https://github.com/faculogio-oss/BussinessReclamos.git), rama `main`.
