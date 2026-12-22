@@ -45,6 +45,8 @@ La mayoría de las empresas pagan en el escalón 2 o en el 4, cuando un organism
 | Prepagas | [Julián y el reintegro](simulacion-caso-5-prepaga.md) | Leer el contrato y derivar urgencias |
 | Vuelos | [Paula y Lucas](simulacion-caso-6-vuelos.md) | Saber qué regla cubre cada vuelo |
 | Telefonía | [Carla y los 11 días](simulacion-caso-7-telefonia.md) | Trabajar con modelos |
+| Seguros | [Rubén y el robo](simulacion-caso-8-seguros.md) | Usar los plazos y leer la póliza |
+| Boletas | [Silvia y la boleta al triple](simulacion-caso-9-boletas.md) | Comparar consumos, no pesos |
 
 ### Las cinco reglas que valen para cualquier rubro
 
@@ -69,6 +71,10 @@ Todos los nichos de esta tabla se pueden resolver sin abogado. Los vuelos tambi�
 | 5 | Prepagas y obras sociales | Reintegros, coberturas rechazadas, aumentos mal aplicados | Media a alta | Media | Prepaga y después Superintendencia de Servicios de Salud |
 | 6 | Vuelos | Reembolsos y gastos (Argentina); hasta 600 euros (vuelos con Europa) | Alta en vuelos con Europa | Media | Aerolínea y después ANAC o el organismo europeo |
 | 7 | Telefonía, internet y TV | Bonificación de días sin servicio, cobros indebidos | Media: la compensación no tiene monto fijo | Muy alta | Empresa y después ENACOM |
+| 8 | Seguros | Siniestros rechazados, demorados o mal pagados por la propia aseguradora | Media: la SSN presiona, pero no obliga a pagar | Alta | Aseguradora y después Superintendencia de Seguros |
+| 9 | Boletas excesivas | Consumo de luz, gas o agua cobrado de más | Media a alta, si pasa el 75 % o hay foto del medidor | Alta | Empresa y después el ente de cada servicio |
+
+Seguros y boletas excesivas se sumaron al final el 22 de diciembre de 2026: el número todavía no indica prioridad.
 
 **Cómo combinarlos.** Las percepciones de ARCA abren la puerta: son rápidas de explicar ("¿compraste en dólares en 2026? te pueden devolver el 30 %") y en la misma charla aparecen otros reclamos de la persona (el banco, la luz, la prepaga).
 
@@ -308,6 +314,84 @@ El reglamento europeo cubre los vuelos que salen de la Unión Europea con cualqu
 - Aceptar un voucher cuando corresponde dinero.
 - Aerolíneas en concurso o crisis: el caso se gana pero el cobro puede tardar mucho.
 
+## Seguros
+
+Son reclamos contra la propia aseguradora por robos, incendios o daños que rechaza, demora o paga de menos. Los montos son más altos que en otros nichos, y la [Ley de Seguros 17.418](https://www.argentina.gob.ar/normativa/nacional/ley-17418-39520/actualizacion) da plazos claros, en días corridos:
+
+| Plazo | Para qué | Artículo |
+| --- | --- | --- |
+| 3 días | Avisar a la aseguradora, desde que se conoce el hecho | 46 |
+| 30 días | Que la aseguradora acepte o rechace, desde que recibe la información que pidió. **Si no se pronuncia, se considera que aceptó** | 56 |
+| 15 días | Pagar, desde que se fija el monto o se acepta la oferta | 49 |
+| 1 año | Ir a juicio, desde que la obligación es exigible | 58 |
+
+### Límite importante: la Superintendencia presiona, no obliga a pagar
+
+La Superintendencia de Seguros de la Nación (SSN) no fija montos ni resuelve el conflicto por la plata: controla si la aseguradora cumplió las normas y puede sancionarla. **Reclamar ahí no frena el plazo de un año** ([Resolución 360/2024](https://todoriesgo.com.ar/wp-content/uploads/2024/08/360-BO.pdf)). Hay que decírselo al cliente antes de empezar y agendar la fecha de vencimiento.
+
+### Casos típicos
+
+- La aseguradora no contesta después de recibir los papeles.
+- Rechaza porque falta la factura. Puede pedir papeles razonables, pero no limitar los medios de prueba (art. 46).
+- Paga menos de lo que dice la póliza.
+- Firmó un acuerdo y no paga en la fecha.
+
+### Paso a paso
+
+1. **Armar la línea de fechas:** hecho, aviso, pedido de papeles y entrega.
+2. **Leer la póliza:** qué cubre, tope, franquicia, exclusiones y cuotas pagas. Si no dice "primer riesgo absoluto" y la suma asegurada es menor que el valor real, pueden pagar solo una proporción (art. 65).
+3. **Reclamo escrito al Servicio de Atención al Asegurado**, que toda aseguradora tiene que tener.
+4. **Reclamo ante la SSN**, [gratis y por TAD](https://www.argentina.gob.ar/servicio/realizar-un-reclamo-ante-la-superintendencia-de-seguros-de-la-nacion), con el usuario del cliente. La aseguradora tiene 15 días hábiles para contestar.
+5. **Negociar con un mínimo claro** y revisar el acuerdo antes de firmar.
+
+### Pruebas típicas
+
+- Póliza completa y comprobantes de las cuotas.
+- Denuncia policial y denuncia del siniestro.
+- Mails con el pedido y la entrega de papeles.
+- Facturas, fotos, cajas con número de serie o resúmenes de tarjeta.
+
+### Qué no tomamos
+
+- Accidentes con heridos.
+- Reclamos contra el seguro de otro conductor: [la SSN no interviene](https://www.argentina.gob.ar/superintendencia-de-seguros/portal-ciudadano/preguntas-frecuentes/automotor).
+- Casos cerca de cumplir un año: van directo a un abogado.
+- Clientes que quieren exagerar los daños. Además de estar mal, pierden el derecho a cobrar todo (art. 48).
+
+## Boletas excesivas de luz, gas y agua
+
+Si el consumo supera en más de 75 % el promedio, se presume que hay un error y la empresa tiene 30 días para probar que fue real ([Ley 24.240, art. 31](https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm)). Se compara con el mismo período de los dos años anteriores o, si el consumo no cambia con la estación, con los últimos 12 meses.
+
+**Se miran los kWh o los m³, no los pesos.** No hay reclamo si subió la tarifa, bajó el subsidio, se usaron más aparatos o la boleta incluye deudas anteriores ([guía oficial](https://www.argentina.gob.ar/node/388097)).
+
+| Servicio | Plazo de la empresa | Qué se paga mientras tanto | Organismo |
+| --- | --- | --- | --- |
+| Luz (Edenor y Edesur) | 15 días hábiles | Una suma igual al último consumo sin problemas | [ENReGE](https://www.argentina.gob.ar/servicio/reclamar-por-error-de-facturacion), 0800 345 6000 |
+| Gas | 15 días | La factura reclamada no se paga | [ENARGAS](https://www.argentina.gob.ar/node/36837), 0800-333-4444 |
+| Agua (AySA) | [30 días](https://www.iprofesional.com/servicios/469636-aysa-fijo-nuevas-reglas-para-cortar-el-agua-por-falta-de-pago) | La factura discutida puede esperar, con la anterior paga | [ERAS](https://www.argentina.gob.ar/eras/preguntas-frecuentes), 0800-333-0200 |
+
+En luz y agua, cada provincia tiene su propio organismo.
+
+### Paso a paso
+
+1. **Foto del medidor hoy mismo**, con el número de medidor y la lectura a la vista.
+2. **Comparar la lectura** con la de la boleta. Si el medidor marca menos, el error está probado.
+3. **Calcular el promedio** y ver si se pasa del 75 %.
+4. **Descartar una pérdida** en agua y gas: cerrar todas las llaves y ver si el medidor gira. Con olor a gas no se prueba nada: ventilar, salir y llamar a la emergencia.
+5. **Reclamo a la empresa**, con número. Si ya se pagó, pedir la devolución con intereses.
+6. **Ente regulador**, si rechaza o no contesta. Según la ley, se puede ir dentro de los 30 días de la respuesta o del vencimiento del plazo.
+
+### Pruebas típicas
+
+- Fotos del medidor con fecha, al principio y más adelante.
+- La boleta discutida y las de los dos últimos años.
+- Número de reclamo y respuesta de la empresa.
+
+### Ojo con
+
+- Dejar de pagar todo: se sigue pagando lo que no está en discusión.
+- El débito automático: conviene frenarlo hasta que se resuelva.
+
 ## Pruebas y documentos que siempre hay que juntar
 
 Un caso bien documentado se gana en el primer escalón; uno mal documentado se pierde aunque la persona tenga razón. Esta lista se le pide a cada cliente antes de redactar nada.
@@ -367,6 +451,7 @@ Este manual pasa a ser conocimiento real recién cuando se prueba con casos: el 
 - Los pasos y el plazo de acreditación de la devolución de ARCA en 2027.
 - Cuánto tarda AESA en resolver un reclamo.
 - Si hay un plazo máximo para presentar una denuncia ante la Superintendencia de Servicios de Salud.
+- El texto oficial del reglamento nuevo de AySA (Resolución ERAS 46/2026): los plazos de agua salen de una nota periodística.
 
 ## Fuentes
 

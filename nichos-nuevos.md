@@ -1,6 +1,6 @@
 # Nichos nuevos para sumar
 
-22 de diciembre de 2026. Es una propuesta: ninguno está todavía en el manual ni en el mapa. El orden, la cantidad de gente y el tamaño de los montos son estimaciones nuestras, no datos medidos.
+22 de diciembre de 2026. El usuario eligió **seguros** y **boletas excesivas**, que ya están en el manual y en el mapa. El resto sigue como propuesta. El orden, la cantidad de gente y el tamaño de los montos son estimaciones nuestras, no datos medidos.
 
 **Cómo se eligieron.** Tienen que cumplir cuatro condiciones: hay plata para recuperar, no hace falta abogado, existe un organismo gratuito que interviene y la prueba es fácil de conseguir.
 
@@ -18,7 +18,7 @@
 ### 1. Seguros
 
 - El [reclamo ante la SSN](https://www.argentina.gob.ar/servicio/realizar-un-reclamo-ante-la-superintendencia-de-seguros-de-la-nacion) es gratis y se hace por TAD. Lo presenta el tomador, el asegurado, el beneficiario o el heredero, con la póliza.
-- La aseguradora tiene 15 días hábiles para contestar cuando la SSN le pasa el reclamo ([Resolución 360/2024](https://todoriesgo.com.ar/wp-content/uploads/2024/08/360-BO.pdf)). La norma se modificó en 2025: hay que confirmar que el plazo siga igual.
+- La aseguradora tiene 15 días hábiles para contestar cuando la SSN le pasa el reclamo ([Resolución 360/2024](https://todoriesgo.com.ar/wp-content/uploads/2024/08/360-BO.pdf)). El cambio de 2025 a esa norma, según su texto oficial resumido, fue sobre publicidad en webs y aplicaciones. La SSN no obliga a pagar ni frena el plazo de un año para ir a juicio.
 - **Ojo:** un choque se denuncia a la propia aseguradora [dentro de los tres días](https://www.argentina.gob.ar/superintendencia-de-seguros/portal-ciudadano/preguntas-frecuentes/automotor).
 - **Límite:** no tomar accidentes con heridos ni reclamos contra el seguro de otro conductor. Suelen terminar en juicio.
 
@@ -65,9 +65,3 @@
 | Planes de ahorro de autos | Montos altos, pero la devolución suele esperar al cierre del grupo y muchos casos terminan en juicio. Además, hay un [proyecto para derogar el régimen](https://www.iprofesional.com/autos/460728-planes-ahorro-autos-cambios-clave-impacta-compra-0km-julio-2026) |
 | Multas de tránsito | No se recupera plata, se evita pagar. En la provincia de Buenos Aires, presentar un descargo hace perder el [descuento por pago voluntario](https://www.iprofesional.com/legales/454146-multas-transito-mayo-2026-prescripcion-impugnacion-valores-actualizados) |
 | Despidos, accidentes de trabajo y reajustes de jubilaciones | Son terreno de abogados |
-
-## Por dónde seguir
-
-1. **Seguros**, por el monto de cada caso.
-2. **Suscripciones y gimnasios**, por la cantidad de gente y porque da muchos videos.
-3. **Boletas excesivas**, porque se apoya en lo que ya sabemos de luz.
