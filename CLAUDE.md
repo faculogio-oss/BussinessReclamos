@@ -7,7 +7,9 @@ Negocio en Argentina para ayudar a personas a recuperar plata de reclamos tedios
 - **Sin abogado.** No quiere depender de un abogado. El modelo es *autogestión asistida*: el cliente reclama en su propio nombre (su DNI, sus usuarios, su clave fiscal) y nosotros preparamos textos, pruebas, plazos y el paso siguiente. No representamos a nadie, no firmamos escritos judiciales, no vamos a audiencias en su nombre. La vía judicial queda fuera del negocio.
 - **Comisión:** 25 % de lo recuperado, solo si se recupera algo. Es la base, pero puede variar según el caso: **la forma de cobro la define el usuario**. No plantearla como pendiente ni proponer esquemas de cobro salvo que lo pida.
 - **Prioridades (22/12/2026):** abarcar varios nichos de reclamos y saber resolverlos, y subir contenido a redes para conseguir clientes.
-- **Orden de trabajo:** dos cosas en paralelo desde el 22/12/2026: aprender a resolver reclamos (casos simulados, casos reales cercanos, corregir el manual) y empezar ya a subir contenido a redes, para tener clientes cuando se domine la resolución. Próximo paso: definir cómo entrenar a Claude para ayudar con los videos.
+- **Orden de trabajo:** dos cosas en paralelo desde el 22/12/2026: aprender a resolver reclamos (casos simulados, casos reales cercanos, corregir el manual) y empezar ya a subir contenido a redes, para tener clientes cuando se domine la resolución. Próximo paso: crear las cuentas de Instagram y TikTok.
+- **Videos:** el usuario no aparece en cámara. Va a mostrar videos de ejemplo para que Claude entienda el formato; después Claude escribe los guiones y arma los videos.
+- **Nombre de las cuentas:** tiene que ser genérico, que se entienda la función pero sin ser muy específico. Propuesto: *Plata de Vuelta* (falta que el usuario lo confirme).
 - **Los vuelos no son el nicho de arranque.** Ranking actual: 1 ARCA (percepciones del 30 %), 2 bancos y tarjetas, 3 luz, 4 compras online y garantías, 5 prepagas, 6 vuelos, 7 telefonía.
 - **Fecha clave:** desde el 1 de enero de 2027 se pueden pedir a ARCA las percepciones de compras en dólares de 2026. Verificar ese día que el servicio funcione con los pasos del manual.
 - **ARCA, cuidado:** no prometer fechas de pago y preguntar siempre por ingresos sin declarar; si los hay, no se presenta nada y se deriva a un contador.
@@ -22,6 +24,7 @@ Negocio en Argentina para ayudar a personas a recuperar plata de reclamos tedios
 - `simulacion-caso-2-compra-online.md`: caso ficticio (Martín, notebook en garantía, audiencia de conciliación y negociación).
 - `simulacion-caso-3-arca.md`: caso ficticio (Sofía, percepciones de ARCA, control de datos y fiscalización). Incluye la lista de tareas previas al 1 de enero.
 - `simulacion-caso-4-luz.md` (Marta), `simulacion-caso-5-prepaga.md` (Julián), `simulacion-caso-6-vuelos.md` (Paula y Lucas), `simulacion-caso-7-telefonia.md` (Carla): casos ficticios de los demás nichos. Ya hay uno por nicho, y cada ficha del mapa resume el suyo.
+- `redes/`: identidad de las redes (nombre, descripciones, pasos en `identidad-y-cuentas.md`) y fotos de perfil.
 - `guia-de-negocio.md`: primera versión del plan. **Ojo:** todavía habla de abogado asociado; esa parte está descartada. Lo útil: captación, Instagram, métricas, plan de 90 días.
 
 Estos .md son copias de documentos de Claude Docs (los links están al principio de cada archivo). Desde que existe este repo, conviene editar los .md y tratarlos como la versión principal.
