@@ -34,6 +34,18 @@ Casi todos los reclamos de dinero se ganan subiendo la misma escalera en orden, 
 
 La mayoría de las empresas pagan en el escalón 2 o en el 4, cuando un organismo les pide explicaciones; la vía judicial queda fuera de este negocio.
 
+### Un caso simulado por nicho
+
+| Nicho | Caso | Qué enseña |
+| --- | --- | --- |
+| ARCA | [Sofía y el 30 %](simulacion-caso-3-arca.md) | Controlar datos y responder a ARCA |
+| Bancos | [Laura y el seguro](simulacion-caso.md) | Redactar y no aceptar la primera oferta |
+| Luz | [Marta y la heladera](simulacion-caso-4-luz.md) | Cuidar la prueba; dos reclamos por un corte |
+| Compras | [Martín y la notebook](simulacion-caso-2-compra-online.md) | Negociar en una audiencia |
+| Prepagas | [Julián y el reintegro](simulacion-caso-5-prepaga.md) | Leer el contrato y derivar urgencias |
+| Vuelos | [Paula y Lucas](simulacion-caso-6-vuelos.md) | Saber qué regla cubre cada vuelo |
+| Telefonía | [Carla y los 11 días](simulacion-caso-7-telefonia.md) | Trabajar con modelos |
+
 ### Las cinco reglas que valen para cualquier rubro
 
 1. **Todo por escrito.** Una llamada no deja prueba. Si el único canal es el teléfono, se anota el número de reclamo, la fecha, la hora y el nombre de quien atendió, y se confirma después por escrito.
@@ -138,7 +150,7 @@ El banco tiene **10 días hábiles** para resolver un reclamo; si no responde o 
 
 ## Telefonía, internet y TV
 
-Es el nicho con más casos y montos más chicos: la norma da derecho a una compensación por días sin servicio, pero el ENACOM no fijó un monto, así que se negocia una bonificación o la devolución de cobros indebidos ([guía de reclamos ante ENACOM](https://mariovadillo.com.ar/reclamar-enacom-telefonia-internet/)). Sirve para sumar volumen o como reclamo adicional de un cliente que ya tenemos.
+Es el nicho con más casos y montos más chicos: la norma da derecho a una compensación por días sin servicio, pero deja el monto en manos de la autoridad ([art. 56](https://www.argentina.gob.ar/normativa/nacional/norma-311871/texto)), así que se negocia una bonificación o la devolución de cobros indebidos ([guía de reclamos ante ENACOM](https://mariovadillo.com.ar/reclamar-enacom-telefonia-internet/)). Sirve para sumar volumen o como reclamo adicional de un cliente que ya tenemos.
 
 ### Casos típicos
 
@@ -150,7 +162,7 @@ Es el nicho con más casos y montos más chicos: la norma da derecho a una compe
 ### Paso a paso
 
 1. **Reclamo a la empresa** por un canal que deje registro (web, app, chat) y **pedir el número de reclamo**: sin él, ENACOM no avanza.
-2. **Esperar el plazo de la empresa.** Para interrupciones o degradación del servicio, las guías mencionan 3 días hábiles (a verificar en la norma vigente).
+2. **Esperar el plazo de la empresa.** Son 3 días hábiles para fallas o cortes, 5 para facturación y 10 para otros reclamos ([Resolución 363/2018](https://www.argentina.gob.ar/normativa/nacional/norma-311871/texto)). Conviene hacer un reclamo por cada tema.
 3. **Reclamo ante ENACOM** por Trámites a Distancia (TAD), con la clave fiscal del cliente, o por teléfono al 0800 333 3344. Es gratuito ([ENACOM, reclamos de internet](https://www.enacom.gob.ar/tramites/reclamos-problemas-inconvenientes-tecnicos-servicio-internet-enacom_t60)).
 4. **Pedir siempre algo concreto:** "bonificación de X días sin servicio" o "devolución de $X cobrados después de la baja".
 
@@ -162,21 +174,21 @@ Es el nicho con más casos y montos más chicos: la norma da derecho a una compe
 
 ## Luz y gas
 
-Los daños a electrodomésticos por cortes o variaciones de tensión los repara o los paga la distribuidora, si el reclamo se hace bien y el artefacto se conserva; en el AMBA, Edenor se compromete a responder en 10 días hábiles ([iProfesional](https://www.iprofesional.com/actualidad/423759-cortes-del-luz-como-reclamar-por-electrodomesticos-danados-edesur-edenor), [Xataka](https://www.xataka.com.ar/energia/asi-se-puede-reclamar-resarcimiento-danos-artefactos-electricos-corte-luz-buenos-aires)). Es un nicho de temporada: los cortes se multiplican en verano.
+Los daños a electrodomésticos por cortes o variaciones de tensión los repara o los paga la distribuidora, si el reclamo se hace bien y el artefacto se conserva; en el AMBA, la distribuidora tiene 15 días hábiles para responder por escrito ([ente regulador](https://www.argentina.gob.ar/enre/preguntas-frecuentes-pagina)), y Edenor se compromete a hacerlo en 10 ([iProfesional](https://www.iprofesional.com/actualidad/423759-cortes-del-luz-como-reclamar-por-electrodomesticos-danados-edesur-edenor), [Xataka](https://www.xataka.com.ar/energia/asi-se-puede-reclamar-resarcimiento-danos-artefactos-electricos-corte-luz-buenos-aires)). Es un nicho de temporada: los cortes se multiplican en verano.
 
 ### Casos típicos
 
 - Heladera, aire acondicionado, televisor o computadora dañados después de un corte o una baja de tensión.
-- Cortes prolongados o repetidos: las guías del ENRE hablan de cortes de 15 horas seguidas o más, o de 4 o más cortes en un mismo mes, con bonificación en la factura (el monto exacto está sin verificar).
+- Cortes prolongados o repetidos: con 15 horas seguidas o más, o 4 o más cortes en un mismo mes, corresponde un reintegro en la factura. Hay que [iniciar el reclamo ante el ente regulador](https://www.argentina.gob.ar/servicio/reclamar-resarcimiento-por-corte-prolongado) para cobrarlo; el monto lo calcula el organismo.
 - Facturas con consumos estimados o cobros que no corresponden.
 
 ### Paso a paso (daños a artefactos)
 
 1. **No tirar ni mandar a arreglar el artefacto.** La empresa puede pedir verlo; Edenor exige que quede en la casa hasta que se resuelva el caso.
-2. **Reclamo a la distribuidora** por el canal de daños: en Edenor, el formulario web de "Reclamo por daños" o el 0800-666-1000; en Edesur, el 0810-333-0419. Lo hace el titular del servicio, con la cuenta sin deuda.
+2. **Reclamo a la distribuidora** por el canal de daños: en Edenor, el formulario web de "Reclamo por daños" o el 0800-666-1000; en Edesur, el 0810-333-0419. Lo hace el titular, con la cuenta sin deuda. Si el servicio no está a su nombre, ante el ente puede probar que vive ahí con escritura, contrato de alquiler, un servicio a su nombre o el DNI con ese domicilio.
 3. **Informe de un servicio técnico** que diga qué componentes se dañaron y cuánto cuesta repararlos. Si no tiene arreglo, presupuesto de un artefacto similar.
-4. **Esperar la respuesta** (10 días hábiles en Edenor).
-5. **Si no paga o rechaza:** reclamo ante el ente regulador con el número de reclamo. Atención: una fuente indica que en mayo de 2026 el ENRE y el ENARGAS se fusionaron en el Ente Nacional Regulador del Gas y la Electricidad ([Reclamos Online](https://reclamosonline.com.ar/servicios-basicos/reclamo-corte-de-luz-resarcimiento/)); hay que confirmar el canal vigente antes del primer caso.
+4. **Esperar la respuesta** (15 días hábiles como máximo).
+5. **Si no paga o rechaza:** reclamo gratuito ante el Ente Nacional Regulador del Gas y la Electricidad (ENReGE, ex ENRE), por [formulario web](https://www.argentina.gob.ar/servicio/reclamar-resarcimiento-por-danos-en-artefactos-electricos), con turno o por correo, con el número de reclamo, el informe técnico y el presupuesto. Consultas: 0800 345 6000.
 
 ### Pruebas típicas
 
@@ -215,6 +227,10 @@ Desde la disolución del COPREC en febrero de 2025, los reclamos de consumo se c
 3. **Reclamo en la Ventanilla Única Federal** de defensa del consumidor, con el reclamo previo adjunto. El organismo cita a la empresa a una conciliación, en general virtual.
 4. **Audiencia de conciliación:** el cliente asiste (en general por videollamada). Nosotros le preparamos qué decir, qué pedir y cuál es el mínimo aceptable.
 
+### Garantía: el orden correcto
+
+Primero se pide la reparación. Si no resulta satisfactoria, el cliente puede elegir entre el cambio, la devolución del dinero al precio actual o una rebaja (art. 17). El vendedor y el fabricante responden los dos (art. 13), y el tiempo en reparación alarga la garantía (art. 16). [Texto de la Ley 24.240](http://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm).
+
 ### Pruebas típicas
 
 - Factura o comprobante de compra y medio de pago.
@@ -223,7 +239,7 @@ Desde la disolución del COPREC en febrero de 2025, los reclamos de consumo se c
 
 ## Prepagas y obras sociales
 
-Con la reforma de 2026, cuando la Superintendencia de Servicios de Salud recibe un reclamo, la prepaga u obra social tiene **5 días hábiles improrrogables** para cumplir o demostrar que ya cumplió ([iProfesional, julio de 2026](https://www.iprofesional.com/impuestos/456109-duro-reves-prepagas-plan-oficial-respuesta-expres-usuario)). Es una vía rápida y gratuita.
+Con la reforma de 2026, cuando la Superintendencia de Servicios de Salud recibe un reclamo, la prepaga u obra social tiene **5 días hábiles** para responder y, si la intiman, otros **5 días hábiles** para cumplir o demostrar que ya cumplió ([Resolución 951/2025, art. 6](https://www.argentina.gob.ar/normativa/nacional/norma-413974/actualizacion)) ([iProfesional, julio de 2026](https://www.iprofesional.com/impuestos/456109-duro-reves-prepagas-plan-oficial-respuesta-expres-usuario)). Es una vía rápida y gratuita.
 
 ### Casos típicos
 
@@ -235,14 +251,18 @@ Con la reforma de 2026, cuando la Superintendencia de Servicios de Salud recibe 
 ### Paso a paso
 
 1. **Reclamo escrito a la prepaga u obra social**, con el pedido concreto y la documentación.
-2. **Si no resuelve o rechaza:** reclamo ante la Superintendencia por Trámites a Distancia (TAD), buscando "Superintendencia de Servicios de Salud", con la clave fiscal del titular ([denuncia por cobertura, argentina.gob.ar](https://www.argentina.gob.ar/servicio/denuncia-por-problematicas-de-cobertura-prestacional)). Una guía indica un plazo de 10 días hábiles desde la negativa para presentarlo ([iProfesional](https://www.iprofesional.com/legales/400609-superintendencia-de-salud-como-hacer-un-reclamo)); hay que verificarlo con la reforma.
-3. **Seguimiento:** la entidad tiene 5 días hábiles para cumplir.
+2. **Si no resuelve o rechaza:** reclamo ante la Superintendencia por Trámites a Distancia (TAD), buscando "Superintendencia de Servicios de Salud", con la clave fiscal del titular ([denuncia por cobertura, argentina.gob.ar](https://www.argentina.gob.ar/servicio/denuncia-por-problematicas-de-cobertura-prestacional)). Una guía anterior a la reforma habla de presentarlo dentro de los 10 días hábiles desde la negativa ([iProfesional](https://www.iprofesional.com/legales/400609-superintendencia-de-salud-como-hacer-un-reclamo)); en la norma actual no encontramos ese límite, pero conviene no demorarse.
+3. **Seguimiento:** 5 días hábiles para responder y 5 más para cumplir si la intiman. El análisis del organismo en el medio no tiene un plazo que podamos prometer. Una respuesta evasiva puede tomarse como señal de incumplimiento, y en casos urgentes los plazos se pueden acortar.
 
 ### Pruebas típicas
 
 - Credencial, plan contratado y últimas facturas de cuota.
 - Prescripción médica, facturas de lo pagado y el pedido de reintegro.
 - La negativa por escrito o la constancia de que no respondieron.
+
+### Antes de reclamar: leer el plan
+
+Se reclama lo que promete el contrato, no todo lo que gastó el cliente. Los datos de salud son sensibles: se pide solo lo que exige el trámite.
 
 ### Límite de este nicho
 
@@ -264,14 +284,14 @@ El reglamento europeo cubre los vuelos que salen de la Unión Europea con cualqu
 
 ### Paso a paso: vuelos con Argentina
 
-1. **Reclamo escrito a la aerolínea** por su canal no presencial, con el pedido concreto (reembolso, gastos) y los comprobantes. Una guía indica que la aerolínea tiene 30 días hábiles para responder (a verificar).
-2. **Conciliación de la ANAC:** el cliente inicia el caso en la [web de la ANAC](https://www.argentina.gob.ar/anac/servicio-de-conciliacion-para-pasajeros-usuarios-del-transporte-aereo). El procedimiento dura hasta 30 días hábiles, con un máximo de dos audiencias virtuales, y los honorarios del conciliador los paga la aerolínea ([Resolución ANAC 188/2026](https://www.argentina.gob.ar/normativa/nacional/norma-424439/texto)).
+1. **Reclamo escrito a la aerolínea** por su canal no presencial, con el pedido concreto (reembolso, gastos) y los comprobantes. Si corresponde un reintegro, tiene que hacerlo dentro de los 30 días del pedido y por el mismo medio de pago ([Decreto 809/2024](https://www.argentina.gob.ar/normativa/nacional/norma-403874/texto)). Si se compró por agencia, el pedido va por la agencia.
+2. **Conciliación de la ANAC:** el cliente inicia el caso en la [web de la ANAC](https://www.argentina.gob.ar/anac/servicio-de-conciliacion-para-pasajeros-usuarios-del-transporte-aereo). **Es voluntaria:** ANAC manda un mail y hay 10 días hábiles para aceptar (más un segundo aviso de 5); si no se contesta, se cierra el reclamo. La conciliación dura hasta 30 días hábiles, con un máximo de dos audiencias virtuales, y si hay acuerdo los honorarios del conciliador los paga la aerolínea ([Resolución ANAC 188/2026](https://www.argentina.gob.ar/normativa/nacional/norma-424439/texto)).
 
 ### Paso a paso: vuelos cubiertos por el reglamento europeo
 
 1. **Reclamo escrito a la aerolínea** pidiendo la compensación del artículo 7 y el reembolso o los gastos que correspondan. Si se compró por agencia, algunas aerolíneas piden que pase por la agencia.
 2. **Esperar un mes** sin respuesta o con una respuesta insatisfactoria.
-3. **Reclamo ante el organismo del país europeo:** en España, AESA, gratis y obligatorio para la aerolínea. Hay un año desde el reclamo a la aerolínea para presentarlo, y AESA resuelve en unos 90 días.
+3. **Reclamo ante el organismo del país europeo:** en España, AESA, gratis y obligatorio para la aerolínea. Hay un año desde el reclamo a la aerolínea para presentarlo, y su decisión es obligatoria para la aerolínea en vuelos desde el 2 de junio de 2023 ([AESA](https://www.seguridadaerea.gob.es/es/preguntas-frecuentes-derechos-pasajeros)). El tiempo que tarda en resolver no lo pudimos confirmar. No cubre gastos perdidos en el destino, como un hotel.
 4. **Seguir el pago:** la aerolínea tiene un mes para cumplir lo que resuelve AESA.
 
 ### Pruebas típicas
@@ -283,6 +303,8 @@ El reglamento europeo cubre los vuelos que salen de la Unión Europea con cualqu
 
 ### Ojo con
 
+- **Valijas:** hay 3 días para reclamar una rotura y 7 una pérdida o demora en vuelos dentro del país; 7 y 14 en internacionales ([ANAC](https://www.argentina.gob.ar/node/202399)).
+- **Mal clima o fuerza mayor:** corresponde viajar en otro vuelo o recuperar el pasaje, pero no la comida ni el hotel. Las indemnizaciones por daños van a la Justicia Federal, fuera del negocio.
 - Aceptar un voucher cuando corresponde dinero.
 - Aerolíneas en concurso o crisis: el caso se gana pero el cobro puede tardar mucho.
 
@@ -343,9 +365,8 @@ Este manual pasa a ser conocimiento real recién cuando se prueba con casos: el 
 ### Lo que queda por verificar
 
 - Los pasos y el plazo de acreditación de la devolución de ARCA en 2027.
-- El organismo vigente para luz y gas (ENRE o el nuevo ente unificado) y las bonificaciones por cortes.
-- El plazo actual de las empresas de telecomunicaciones y de las aerolíneas para responder reclamos.
-- El plazo para presentar reclamos ante la Superintendencia de Servicios de Salud tras la reforma de 2026.
+- Cuánto tarda AESA en resolver un reclamo.
+- Si hay un plazo máximo para presentar una denuncia ante la Superintendencia de Servicios de Salud.
 
 ## Fuentes
 
@@ -400,5 +421,14 @@ Consultadas el 21 de diciembre de 2026, en su mayoría a través de resultados d
 - [Servicio de Conciliación para Pasajeros (ANAC)](https://www.argentina.gob.ar/anac/servicio-de-conciliacion-para-pasajeros-usuarios-del-transporte-aereo)
 - [Resolución ANAC 188/2026](https://www.argentina.gob.ar/normativa/nacional/norma-424439/texto)
 - [Plus Ultra: vuelo cancelado y 600 euros (Derecho en Zapatillas)](https://www.derechoenzapatillas.com/2026/plus-ultra-vuelo-cancelado-reembolso-600-euros/)
+
+**Fuentes oficiales agregadas el 22 de diciembre de 2026**
+
+- [Ley 24.240, texto actualizado (Infoleg)](http://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm)
+- [Daños en artefactos (ENReGE)](https://www.argentina.gob.ar/servicio/reclamar-resarcimiento-por-danos-en-artefactos-electricos), [corte prolongado](https://www.argentina.gob.ar/servicio/reclamar-resarcimiento-por-corte-prolongado) y [preguntas frecuentes](https://www.argentina.gob.ar/enre/preguntas-frecuentes-pagina)
+- [Resolución 363/2018, plazos y compensación en telecomunicaciones](https://www.argentina.gob.ar/normativa/nacional/norma-311871/texto)
+- [Resolución 951/2025 actualizada (Superintendencia de Servicios de Salud)](https://www.argentina.gob.ar/normativa/nacional/norma-413974/actualizacion)
+- [Decreto 809/2024](https://www.argentina.gob.ar/normativa/nacional/norma-403874/texto) y [preguntas frecuentes de ANAC](https://www.argentina.gob.ar/node/202399)
+- [Preguntas frecuentes de AESA (España)](https://www.seguridadaerea.gob.es/es/preguntas-frecuentes-derechos-pasajeros)
 
 Normas citadas sin enlace: Ley 24.240 de Defensa del Consumidor (arts. 10 ter y 11), Ley 25.065 de Tarjetas de Crédito (art. 26), Decreto 809/2024, Reglamento (CE) 261/2004 y Convenio de Montreal de 1999.

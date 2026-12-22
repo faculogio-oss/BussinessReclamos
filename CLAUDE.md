@@ -21,6 +21,7 @@ Negocio en Argentina para ayudar a personas a recuperar plata de reclamos tedios
 - `simulacion-caso.md`: caso ficticio (Laura, seguro bancario, BCRA) para entender el flujo.
 - `simulacion-caso-2-compra-online.md`: caso ficticio (Martín, notebook en garantía, audiencia de conciliación y negociación).
 - `simulacion-caso-3-arca.md`: caso ficticio (Sofía, percepciones de ARCA, control de datos y fiscalización). Incluye la lista de tareas previas al 1 de enero.
+- `simulacion-caso-4-luz.md` (Marta), `simulacion-caso-5-prepaga.md` (Julián), `simulacion-caso-6-vuelos.md` (Paula y Lucas), `simulacion-caso-7-telefonia.md` (Carla): casos ficticios de los demás nichos. Ya hay uno por nicho, y cada ficha del mapa resume el suyo.
 - `guia-de-negocio.md`: primera versión del plan. **Ojo:** todavía habla de abogado asociado; esa parte está descartada. Lo útil: captación, Instagram, métricas, plan de 90 días.
 
 Estos .md son copias de documentos de Claude Docs (los links están al principio de cada archivo). Desde que existe este repo, conviene editar los .md y tratarlos como la versión principal.
@@ -28,9 +29,8 @@ Estos .md son copias de documentos de Claude Docs (los links están al principio
 ## Pendientes de verificar
 
 - Pasos y plazo de acreditación de la devolución de ARCA en 2027.
-- Organismo vigente para luz y gas (ENRE o el ente unificado de 2026) y bonificaciones por cortes.
-- Plazos de respuesta de telecomunicaciones y aerolíneas.
-- Plazo para reclamar ante la Superintendencia de Servicios de Salud tras la reforma de 2026.
+- Cuánto tarda AESA en resolver un reclamo.
+- Si hay un plazo máximo para denunciar ante la Superintendencia de Servicios de Salud.
 
 ## Trabajo con git
 

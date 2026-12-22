@@ -11,6 +11,10 @@ Negocio de recuperación de reclamos de dinero contra empresas en Argentina, sin
 | [simulacion-caso.md](simulacion-caso.md) | Un caso ficticio completo, de la consulta por WhatsApp al cobro de la comisión: seguro bancario no contratado, reclamo al banco y al BCRA. |
 | [simulacion-caso-2-compra-online.md](simulacion-caso-2-compra-online.md) | Segundo caso ficticio: una notebook que falla en garantía. Reparación fallida, empresa que no contesta, audiencia de conciliación, negociación y pago atrasado. |
 | [simulacion-caso-3-arca.md](simulacion-caso-3-arca.md) | Tercer caso ficticio: la devolución del 30 % de ARCA. Quién puede pedirla, planilla de control, pedido mes por mes, pedido de explicaciones de ARCA y tareas para antes del 1 de enero. |
+| [simulacion-caso-4-luz.md](simulacion-caso-4-luz.md) | Cuarto caso: heladera y televisor quemados por un corte. Cuidar la prueba, informe técnico y reclamo ante el ENReGE. |
+| [simulacion-caso-5-prepaga.md](simulacion-caso-5-prepaga.md) | Quinto caso: un reintegro pagado de menos. Leer el contrato, Superintendencia de Servicios de Salud y urgencias que no se toman. |
+| [simulacion-caso-6-vuelos.md](simulacion-caso-6-vuelos.md) | Sexto caso: un vuelo cancelado en Argentina (ANAC) y uno demorado desde Madrid (AESA). |
+| [simulacion-caso-7-telefonia.md](simulacion-caso-7-telefonia.md) | Séptimo caso: once días sin internet y un cobro indebido. ENACOM y cómo repetir el caso con vecinos. |
 | [guia-de-negocio.md](guia-de-negocio.md) | La primera versión del plan: modelo de ingresos, captación (boca a boca e Instagram), skills, métricas y plan de 90 días. Todavía plantea un abogado asociado, idea que después se descartó. |
 | [CLAUDE.md](CLAUDE.md) | Contexto y decisiones del proyecto para que Claude retome el trabajo en cualquier PC. |
 

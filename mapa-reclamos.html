@@ -112,6 +112,13 @@ th{color:var(--mute);font-weight:600}
 .tl i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--dusk),var(--rose))}
 .tl small{grid-column:2;color:var(--soft);font-size:14.5px}
 
+/* caso simulado */
+.caso{margin-top:40px;background:var(--bg3);border-radius:18px;padding:22px 24px}
+.caso h3{margin-top:0;font-size:22px}
+.caso .lad span:not(.g){background:var(--bg)}
+.caso .leer{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.caso small{display:block;color:var(--soft);font-size:14px}
+
 /* checklist */
 .todo{list-style:none;padding:0;max-width:820px}
 .todo li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;margin:12px 0}
@@ -163,7 +170,7 @@ th{color:var(--mute);font-weight:600}
         <li><a class="node" href="#bancos" data-t="bancos"><span class="n">2</span><b>Bancos y tarjetas</b><small>Banco, 10 días hábiles, después BCRA</small><span class="ok"></span></a></li>
         <li><a class="node" href="#luz" data-t="luz"><span class="n">3</span><b>Luz y gas</b><small>Artefactos dañados y cortes · nicho de verano</small><span class="ok"></span></a></li>
         <li><a class="node" href="#compras" data-t="compras"><span class="n">4</span><b>Compras online y garantías</b><small>Arrepentimiento, bajas y garantías · Ventanilla Única</small><span class="ok"></span></a></li>
-        <li><a class="node" href="#prepagas" data-t="prepagas"><span class="n">5</span><b>Prepagas y obras sociales</b><small>Superintendencia: 5 días hábiles para cumplir</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#prepagas" data-t="prepagas"><span class="n">5</span><b>Prepagas y obras sociales</b><small>Superintendencia: 5 días para responder, 5 para cumplir</small><span class="ok"></span></a></li>
         <li><a class="node" href="#vuelos" data-t="vuelos"><span class="n">6</span><b>Vuelos</b><small>ANAC en Argentina · hasta 600 euros con Europa</small><span class="ok"></span></a></li>
         <li><a class="node" href="#telefonia" data-t="telefonia"><span class="n">7</span><b>Telefonía, internet y TV</b><small>Mucho volumen, montos chicos · ENACOM</small><span class="ok"></span></a></li>
       </ul>
@@ -178,7 +185,7 @@ th{color:var(--mute);font-weight:600}
       </ul>
     </div>
   </div>
-  <p class="legend">El círculo de la derecha se llena cuando marcás un tema como aprendido. Se guarda solo en este navegador.</p>
+  <p class="legend">Cada nicho termina con un caso simulado. El círculo de la derecha se llena cuando marcás un tema como aprendido. Se guarda solo en este navegador.</p>
 </div></section>
 </div>
 
@@ -220,11 +227,11 @@ th{color:var(--mute);font-weight:600}
 <tbody>
 <tr><td><a href="#arca">ARCA</a></td><td colspan="3">No hay escalera: es un trámite directo en la web de ARCA con la clave fiscal del cliente</td></tr>
 <tr><td><a href="#bancos">Bancos</a></td><td>Banco</td><td>10 días hábiles</td><td>BCRA (y defensa del consumidor)</td></tr>
-<tr><td><a href="#luz">Luz</a></td><td>Distribuidora</td><td>10 días hábiles (Edenor)</td><td>Ente regulador</td></tr>
+<tr><td><a href="#luz">Luz</a></td><td>Distribuidora</td><td>15 días hábiles</td><td>ENReGE (ex ENRE)</td></tr>
 <tr><td><a href="#compras">Compras</a></td><td>Vendedor</td><td>Sin respuesta o rechazo</td><td>Ventanilla Única Federal</td></tr>
 <tr><td><a href="#prepagas">Prepagas</a></td><td>Prepaga u obra social</td><td>Rechazo o sin respuesta</td><td>Superintendencia de Servicios de Salud</td></tr>
-<tr><td><a href="#vuelos">Vuelos</a></td><td>Aerolínea</td><td>30 días hábiles (Argentina, a verificar) o 1 mes (Europa)</td><td>ANAC o AESA</td></tr>
-<tr><td><a href="#telefonia">Telefonía</a></td><td>Empresa</td><td>3 días hábiles (a verificar)</td><td>ENACOM</td></tr>
+<tr><td><a href="#vuelos">Vuelos</a></td><td>Aerolínea</td><td>30 días para el reintegro (Argentina) o 1 mes (Europa)</td><td>ANAC o AESA</td></tr>
+<tr><td><a href="#telefonia">Telefonía</a></td><td>Empresa</td><td>3 días hábiles por fallas, 5 por facturación, 10 por otros</td><td>ENACOM</td></tr>
 </tbody></table></div>
 </article>
 
@@ -339,6 +346,12 @@ th{color:var(--mute);font-weight:600}
 <li><b>El valor que damos:</b> saber si le corresponde, encontrar cada percepción, armar el control y que no se equivoque en un trámite que a mucha gente le da miedo.</li>
 </ul>
 <div class="warn"><b>Verificar el 1 de enero de 2027:</b> que el servicio esté habilitado con los mismos pasos, el plazo de acreditación y si hay topes o controles nuevos.</div>
+<section class="caso"><h3>Caso simulado: Sofía y el 30 %</h3>
+<p>Monotributista con $942.000 de percepciones. Se ordenan sus datos, se pide mes por mes y ARCA le pide explicaciones por un ingreso.</p>
+<div class="lad"><span>Planilla de control</span><em>→</em><span>11 pedidos</span><em>→</em><span>ARCA pide papeles</span><em>→</em><span class="g">$888.000 en 150 días</span></div>
+<p><b>Qué enseña:</b> controlar números y responder sin asustarse.</p>
+<a class="leer" href="https://github.com/faculogio-oss/BussinessReclamos/blob/main/simulacion-caso-3-arca.md">Leer el caso completo</a>
+<small>Caso ficticio, armado para practicar.</small></section>
 </article>
 
 <!-- BANCOS -->
@@ -367,7 +380,12 @@ th{color:var(--mute);font-weight:600}
 <ul class="dots"><li>Resúmenes de cuenta y de tarjeta donde aparece el cargo.</li><li>Capturas del home banking y de los mails del banco.</li><li>En estafas: la denuncia policial, la hora en que el cliente avisó al banco y cómo ocurrió.</li></ul>
 <h3>Errores frecuentes</h3>
 <ul class="dots"><li>Dejar pasar los 30 días para impugnar un consumo de tarjeta.</li><li>Ir al BCRA sin haber reclamado antes al banco.</li><li>Aceptar por teléfono un "ya lo resolvemos" sin número de reclamo.</li></ul>
-<p>Un caso completo de este nicho, paso a paso, está en <code>simulacion-caso.md</code> (seguro bancario y BCRA).</p>
+<section class="caso"><h3>Caso simulado: Laura y el seguro que nunca pidió</h3>
+<p>El banco le cobró nueve meses de un seguro. Primero le ofrece devolver un solo mes.</p>
+<div class="lad"><span>Reclamo al banco</span><em>→</em><span>Oferta de $9.400</span><em>→</em><span>BCRA</span><em>→</em><span class="g">$84.600 en 41 días</span></div>
+<p><b>Qué enseña:</b> pedir la prueba del consentimiento y no aceptar la primera oferta.</p>
+<a class="leer" href="https://github.com/faculogio-oss/BussinessReclamos/blob/main/simulacion-caso.md">Leer el caso completo</a>
+<small>Caso ficticio, armado para practicar.</small></section>
 </article>
 
 <!-- LUZ -->
@@ -375,23 +393,29 @@ th{color:var(--mute);font-weight:600}
 <span class="tag">Nicho 3 · de temporada</span>
 <h2>Luz y gas: la distribuidora repara o paga, si el artefacto se conserva</h2>
 <p class="lede">Los daños a electrodomésticos por cortes o variaciones de tensión los repara o los paga la distribuidora, si el reclamo se hace bien. Los cortes se multiplican en verano (<a href="https://www.iprofesional.com/actualidad/423759-cortes-del-luz-como-reclamar-por-electrodomesticos-danados-edesur-edenor">iProfesional</a>, <a href="https://www.xataka.com.ar/energia/asi-se-puede-reclamar-resarcimiento-danos-artefactos-electricos-corte-luz-buenos-aires">Xataka</a>).</p>
-<div class="figs"><div class="fig"><b>10 días</b><span>hábiles para responder (compromiso de Edenor en el AMBA)</span></div><div class="fig"><b>15 h</b><span>de corte seguido, o 4 cortes en un mes, dan bonificación según guías del ENRE</span></div></div>
-<div class="lad"><span>Conservar el artefacto</span><em>→</em><span>Reclamo a la distribuidora</span><em>→</em><span class="w">10 días hábiles</span><em>→</em><span>Ente regulador</span><em>→</em><span class="g">Reparación o pago</span></div>
+<div class="figs"><div class="fig"><b>15 días</b><span>hábiles tiene la distribuidora para responder</span></div><div class="fig"><b>15 h</b><span>de corte seguido, o 4 cortes en un mes, dan derecho a un reintegro</span></div></div>
+<div class="lad"><span>Conservar el artefacto</span><em>→</em><span>Reclamo a la distribuidora</span><em>→</em><span class="w">15 días hábiles</span><em>→</em><span>ENReGE</span><em>→</em><span class="g">Reparación o pago</span></div>
 <h3>Casos típicos</h3>
-<ul class="dots"><li>Heladera, aire acondicionado, televisor o computadora dañados después de un corte o una baja de tensión.</li><li>Cortes prolongados o repetidos: las guías del ENRE hablan de 15 horas seguidas o más, o de 4 o más cortes en un mismo mes, con bonificación en la factura (el monto exacto está sin verificar).</li><li>Facturas con consumos estimados o cobros que no corresponden.</li></ul>
+<ul class="dots"><li>Heladera, aire acondicionado, televisor o computadora dañados después de un corte o una baja de tensión.</li><li>Cortes prolongados o repetidos: con 15 horas seguidas o más, o 4 o más cortes en un mismo mes, corresponde un reintegro en la factura. Hay que <a href="https://www.argentina.gob.ar/servicio/reclamar-resarcimiento-por-corte-prolongado">reclamarlo ante el ente</a>, que calcula el monto.</li><li>Facturas con consumos estimados o cobros que no corresponden.</li></ul>
 <h3>Paso a paso para daños a artefactos</h3>
 <ol class="steps">
 <li><b>No tirar ni mandar a arreglar el artefacto.</b> La empresa puede pedir verlo; Edenor exige que quede en la casa hasta que se resuelva el caso.</li>
-<li><b>Reclamo a la distribuidora</b> por el canal de daños: en Edenor, el formulario web de "Reclamo por daños" o el 0800-666-1000; en Edesur, el 0810-333-0419. Lo hace el titular del servicio, con la cuenta sin deuda.</li>
+<li><b>Reclamo a la distribuidora</b> por el canal de daños: en Edenor, el formulario web de "Reclamo por daños" o el 0800-666-1000; en Edesur, el 0810-333-0419. Lo hace el titular, con la cuenta sin deuda. Si el servicio no está a su nombre, ante el ente puede probar que vive ahí con escritura, contrato, un servicio a su nombre o el DNI.</li>
 <li><b>Informe de un servicio técnico</b> que diga qué componentes se dañaron y cuánto cuesta repararlos. Si no tiene arreglo, presupuesto de un artefacto similar.</li>
-<li><b>Esperar la respuesta</b> (10 días hábiles en Edenor).</li>
-<li><b>Si no paga o rechaza:</b> reclamo ante el ente regulador con el número de reclamo.</li>
+<li><b>Esperar la respuesta</b> (<a href="https://www.argentina.gob.ar/enre/preguntas-frecuentes-pagina">15 días hábiles</a> como máximo).</li>
+<li><b>Si no paga o rechaza:</b> reclamo gratuito ante el ENReGE (ex ENRE), por <a href="https://www.argentina.gob.ar/servicio/reclamar-resarcimiento-por-danos-en-artefactos-electricos">formulario web</a>, con turno o por correo, con el número de reclamo, el informe técnico y el presupuesto. Consultas: 0800 345 6000.</li>
 </ol>
-<div class="warn"><b>Confirmar antes del primer caso:</b> una fuente indica que en mayo de 2026 el ENRE y el ENARGAS se fusionaron en el Ente Nacional Regulador del Gas y la Electricidad (<a href="https://reclamosonline.com.ar/servicios-basicos/reclamo-corte-de-luz-resarcimiento/">Reclamos Online</a>). Hay que confirmar el canal vigente.</div>
+<div class="warn"><b>Cobrar una parte no obliga a renunciar al resto:</b> antes de firmar un recibo, hay que leer que no diga "sin nada más que reclamar".</div>
 <h3>Pruebas típicas</h3>
 <ul class="dots"><li>Última factura paga y número de cliente.</li><li>Fecha y hora del corte, y si fue en todo el barrio (capturas de noticias o del mapa de cortes).</li><li>Factura de compra del artefacto, si la hay, y fotos.</li><li>Informe técnico y presupuesto.</li></ul>
 <h3>Fuera del AMBA</h3>
 <p>En el resto del país el servicio lo prestan distribuidoras provinciales o cooperativas, con su propio ente regulador provincial. El método es el mismo; cambian el canal y el organismo. Cada provincia nueva se documenta en el manual cuando aparezca el primer caso.</p>
+<section class="caso"><h3>Caso simulado: Marta, la heladera y el televisor</h3>
+<p>19 horas sin luz y dos aparatos quemados. La boleta está a nombre de su marido fallecido y guarda insulina en la heladera.</p>
+<div class="lad"><span>Reclamo por daños</span><em>→</em><span>Acepta la heladera</span><em>→</em><span>ENReGE por el televisor</span><em>→</em><span class="g">$830.000 en 130 días</span></div>
+<p><b>Qué enseña:</b> cuidar la prueba y ver que un corte puede dar dos reclamos.</p>
+<a class="leer" href="https://github.com/faculogio-oss/BussinessReclamos/blob/main/simulacion-caso-4-luz.md">Leer el caso completo</a>
+<small>Caso ficticio, armado para practicar.</small></section>
 </article>
 
 <!-- COMPRAS -->
@@ -406,6 +430,7 @@ th{color:var(--mute);font-weight:600}
   <div class="card"><b>Baja de servicios</b><p>Dar de baja por el mismo medio por el que se contrató; después de la baja no pueden seguir cobrando. Ley 24.240, art. 10 ter (<a href="https://abogados.com.ar/disposicion-32026-derecho-de-arrepentimiento/38519">abogados.com.ar</a>).</p><span class="k">Inmediato</span></div>
   <div class="card"><b>Garantía legal</b><p>Reparación, cambio o devolución de un producto con fallas. Ley 24.240, art. 11.</p><span class="k">6 meses para nuevos y 3 para usados, desde la entrega</span></div>
 </div>
+<div class="warn"><b>El orden correcto en garantía:</b> primero se pide la reparación. Si no sirve, el cliente elige entre el cambio, la devolución del dinero al precio actual o una rebaja (art. 17). El vendedor y el fabricante responden los dos (art. 13) (<a href="http://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm">Ley 24.240</a>).</div>
 <h3>Casos típicos</h3>
 <ul class="dots"><li>Compra pagada que nunca llegó o llegó distinta.</li><li>Arrepentimiento dentro de los 10 días que el vendedor no acepta.</li><li>Producto con falla dentro de la garantía que el vendedor o el fabricante no reparan.</li><li>Suscripciones que siguen cobrando después de la baja.</li></ul>
 <h3>Paso a paso</h3>
@@ -417,26 +442,38 @@ th{color:var(--mute);font-weight:600}
 </ol>
 <h3>Pruebas típicas</h3>
 <ul class="dots"><li>Factura o comprobante de compra y medio de pago.</li><li>Capturas de la publicación, el seguimiento del envío y los mensajes con el vendedor.</li><li>Fotos o videos de la falla y, si existe, informe del servicio técnico.</li></ul>
+<section class="caso"><h3>Caso simulado: Martín y la notebook</h3>
+<p>La reparan, vuelve a fallar y la tienda deja de contestar. Se define en una audiencia.</p>
+<div class="lad"><span>Pide reparación</span><em>→</em><span>Falla de nuevo</span><em>→</em><span>Audiencia</span><em>→</em><span class="g">$900.000 en 99 días</span></div>
+<p><b>Qué enseña:</b> pedir en el orden correcto y negociar con un mínimo claro.</p>
+<a class="leer" href="https://github.com/faculogio-oss/BussinessReclamos/blob/main/simulacion-caso-2-compra-online.md">Leer el caso completo</a>
+<small>Caso ficticio, armado para practicar.</small></section>
 </article>
 
 <!-- PREPAGAS -->
 <article class="topic" id="t-prepagas" data-g="Los nichos">
 <span class="tag">Nicho 5</span>
-<h2>Prepagas y obras sociales: 5 días hábiles improrrogables</h2>
-<p class="lede">Con la reforma de 2026, cuando la Superintendencia de Servicios de Salud recibe un reclamo, la prepaga u obra social tiene 5 días hábiles improrrogables para cumplir o demostrar que ya cumplió (<a href="https://www.iprofesional.com/impuestos/456109-duro-reves-prepagas-plan-oficial-respuesta-expres-usuario">iProfesional, julio de 2026</a>). Es una vía rápida y gratuita.</p>
-<div class="figs"><div class="fig"><b>5 días</b><span>hábiles para cumplir tras el reclamo ante la Superintendencia</span></div><div class="fig"><b>10 días</b><span>hábiles desde la negativa para presentarlo, según una guía (a verificar con la reforma)</span></div></div>
-<div class="lad"><span>Reclamo a la prepaga</span><em>→</em><span class="w">Rechazo o silencio</span><em>→</em><span>Superintendencia (TAD)</span><em>→</em><span class="g">Cumplimiento en 5 días</span></div>
+<h2>Prepagas y obras sociales: 5 días hábiles para responder, 5 para cumplir</h2>
+<p class="lede">Con la reforma de 2026, cuando la Superintendencia de Servicios de Salud recibe un reclamo, la prepaga u obra social tiene 5 días hábiles para responder y, si la intiman, otros 5 para cumplir o demostrar que ya cumplió (<a href="https://www.argentina.gob.ar/normativa/nacional/norma-413974/actualizacion">Resolución 951/2025, art. 6</a>, <a href="https://www.iprofesional.com/impuestos/456109-duro-reves-prepagas-plan-oficial-respuesta-expres-usuario">iProfesional, julio de 2026</a>). Es una vía rápida y gratuita.</p>
+<div class="figs"><div class="fig"><b>5 días</b><span>hábiles para responder la denuncia</span></div><div class="fig"><b>+5 días</b><span>hábiles para cumplir, si la Superintendencia la intima</span></div></div>
+<div class="lad"><span>Reclamo a la prepaga</span><em>→</em><span class="w">Rechazo o silencio</span><em>→</em><span>Superintendencia (TAD)</span><em>→</em><span class="w">Intimación</span><em>→</em><span class="g">Pago o cobertura</span></div>
 <h3>Casos típicos</h3>
 <ul class="dots"><li>Reintegros que no se pagan o se pagan de menos.</li><li>Prestaciones, medicamentos o estudios rechazados que están en el Programa Médico Obligatorio o en el plan.</li><li>Aumentos de cuota por encima de lo autorizado o mal aplicados.</li><li>Demoras en autorizaciones.</li></ul>
 <h3>Paso a paso</h3>
 <ol class="steps">
 <li><b>Reclamo escrito a la prepaga u obra social,</b> con el pedido concreto y la documentación.</li>
-<li><b>Si no resuelve o rechaza:</b> reclamo ante la Superintendencia por Trámites a Distancia (TAD), buscando "Superintendencia de Servicios de Salud", con la clave fiscal del titular (<a href="https://www.argentina.gob.ar/servicio/denuncia-por-problematicas-de-cobertura-prestacional">argentina.gob.ar</a>). Una guía indica 10 días hábiles desde la negativa para presentarlo (<a href="https://www.iprofesional.com/legales/400609-superintendencia-de-salud-como-hacer-un-reclamo">iProfesional</a>); hay que verificarlo con la reforma.</li>
-<li><b>Seguimiento:</b> la entidad tiene 5 días hábiles para cumplir.</li>
+<li><b>Si no resuelve o rechaza:</b> reclamo ante la Superintendencia por Trámites a Distancia (TAD), buscando "Superintendencia de Servicios de Salud", con la clave fiscal del titular (<a href="https://www.argentina.gob.ar/servicio/denuncia-por-problematicas-de-cobertura-prestacional">argentina.gob.ar</a>). Conviene no demorarse: una guía anterior a la reforma habla de 10 días hábiles desde la negativa (<a href="https://www.iprofesional.com/legales/400609-superintendencia-de-salud-como-hacer-un-reclamo">iProfesional</a>).</li>
+<li><b>Seguimiento:</b> 5 días hábiles para responder y 5 más para cumplir si la intiman. El análisis del organismo en el medio no tiene un plazo que podamos prometer.</li>
 </ol>
 <h3>Pruebas típicas</h3>
 <ul class="dots"><li>Credencial, plan contratado y últimas facturas de cuota.</li><li>Prescripción médica, facturas de lo pagado y el pedido de reintegro.</li><li>La negativa por escrito o la constancia de que no respondieron.</li></ul>
 <div class="warn"><b>Límite de este nicho:</b> los casos urgentes de salud (tratamientos que no pueden esperar) suelen necesitar un amparo judicial con abogado. Esos casos no se toman: se orienta a la persona a buscar patrocinio, porque la demora le puede hacer daño.</div>
+<section class="caso"><h3>Caso simulado: Julián y el reintegro incompleto</h3>
+<p>Cree que le deben $340.000. El contrato dice que son $200.000. Además, consulta por una urgencia que no se toma.</p>
+<div class="lad"><span>Leer el plan</span><em>→</em><span>Reclamo y rechazo</span><em>→</em><span>Superintendencia</span><em>→</em><span class="g">$200.000 en 52 días</span></div>
+<p><b>Qué enseña:</b> leer el contrato primero y derivar las urgencias.</p>
+<a class="leer" href="https://github.com/faculogio-oss/BussinessReclamos/blob/main/simulacion-caso-5-prepaga.md">Leer el caso completo</a>
+<small>Caso ficticio, armado para practicar.</small></section>
 </article>
 
 <!-- VUELOS -->
@@ -455,43 +492,55 @@ th{color:var(--mute);font-weight:600}
 </tbody></table></div>
 <p>El reglamento europeo cubre los vuelos que salen de la Unión Europea con cualquier aerolínea y los que llegan a la Unión con una aerolínea europea. No se paga si hubo circunstancias extraordinarias, que la aerolínea tiene que probar (<a href="https://www.derechoenzapatillas.com/2026/plus-ultra-vuelo-cancelado-reembolso-600-euros/">caso Plus Ultra</a>).</p>
 <h3>Vuelos con Argentina</h3>
-<div class="lad"><span>Reclamo a la aerolínea</span><em>→</em><span class="w">30 días hábiles (a verificar)</span><em>→</em><span>Conciliación ANAC</span><em>→</em><span class="g">Reembolso y gastos</span></div>
+<div class="lad"><span>Reclamo a la aerolínea</span><em>→</em><span>Reclamo en ANAC</span><em>→</em><span class="w">Aceptar por mail en 10 días hábiles</span><em>→</em><span>Conciliación</span><em>→</em><span class="g">Reembolso y gastos</span></div>
 <ol class="steps">
-<li><b>Reclamo escrito a la aerolínea</b> por su canal no presencial, con el pedido concreto (reembolso, gastos) y los comprobantes. Una guía indica que la aerolínea tiene 30 días hábiles para responder (a verificar).</li>
-<li><b>Conciliación de la ANAC:</b> el cliente inicia el caso en la <a href="https://www.argentina.gob.ar/anac/servicio-de-conciliacion-para-pasajeros-usuarios-del-transporte-aereo">web de la ANAC</a>. Dura hasta 30 días hábiles, con un máximo de dos audiencias virtuales, y los honorarios del conciliador los paga la aerolínea (<a href="https://www.argentina.gob.ar/normativa/nacional/norma-424439/texto">Resolución ANAC 188/2026</a>).</li>
+<li><b>Reclamo escrito a la aerolínea</b> por su canal no presencial, con el pedido concreto (reembolso, gastos) y los comprobantes. Si corresponde un reintegro, tiene que hacerlo dentro de los 30 días del pedido (<a href="https://www.argentina.gob.ar/normativa/nacional/norma-403874/texto">Decreto 809/2024</a>). Si se compró por agencia, el pedido va por la agencia.</li>
+<li><b>Conciliación de la ANAC:</b> el cliente inicia el caso en la <a href="https://www.argentina.gob.ar/anac/servicio-de-conciliacion-para-pasajeros-usuarios-del-transporte-aereo">web de la ANAC</a>. <b>Es voluntaria:</b> ANAC manda un mail y, si no se acepta a tiempo, cierra el reclamo. Dura hasta 30 días hábiles, con un máximo de dos audiencias virtuales, y si hay acuerdo los honorarios del conciliador los paga la aerolínea (<a href="https://www.argentina.gob.ar/normativa/nacional/norma-424439/texto">Resolución ANAC 188/2026</a>).</li>
 </ol>
 <h3>Vuelos con reglamento europeo</h3>
-<div class="lad"><span>Reclamo a la aerolínea</span><em>→</em><span class="w">1 mes</span><em>→</em><span>AESA (España)</span><em>→</em><span class="w">unos 90 días</span><em>→</em><span class="g">Hasta 600 euros</span></div>
+<div class="lad"><span>Reclamo a la aerolínea</span><em>→</em><span class="w">1 mes</span><em>→</em><span>AESA (España)</span><em>→</em><span class="g">Hasta 600 euros</span></div>
 <ol class="steps">
 <li><b>Reclamo escrito a la aerolínea</b> pidiendo la compensación del artículo 7 y el reembolso o los gastos que correspondan. Si se compró por agencia, algunas aerolíneas piden que pase por la agencia.</li>
 <li><b>Esperar un mes</b> sin respuesta o con una respuesta insatisfactoria.</li>
-<li><b>Reclamo ante el organismo del país europeo:</b> en España, AESA, gratis y obligatorio para la aerolínea. Hay un año desde el reclamo a la aerolínea para presentarlo, y AESA resuelve en unos 90 días.</li>
+<li><b>Reclamo ante el organismo del país europeo:</b> en España, AESA, gratis y obligatorio para la aerolínea. Hay un año desde el reclamo a la aerolínea para presentarlo, y su decisión es obligatoria para la aerolínea en vuelos desde el 2 de junio de 2023 (<a href="https://www.seguridadaerea.gob.es/es/preguntas-frecuentes-derechos-pasajeros">AESA</a>). No cubre gastos perdidos en el destino, como un hotel.</li>
 <li><b>Seguir el pago:</b> la aerolínea tiene un mes para cumplir lo que resuelve AESA.</li>
 </ol>
 <h3>Pruebas típicas</h3>
 <ul class="dots"><li>Pasaje, tarjeta de embarque y código de reserva.</li><li>Avisos de la aerolínea (mails, SMS) con fecha y hora.</li><li>Hora real de llegada (capturas de sitios de seguimiento de vuelos).</li><li>Comprobantes de gastos: comida, hotel, traslados, pasajes nuevos.</li></ul>
 <h3>Ojo con</h3>
-<ul class="dots"><li>Aceptar un voucher cuando corresponde dinero.</li><li>Aerolíneas en concurso o crisis: el caso se gana, pero el cobro puede tardar mucho.</li></ul>
+<ul class="dots"><li><b>Valijas:</b> hay 3 días para reclamar una rotura y 7 una pérdida o demora en vuelos dentro del país; 7 y 14 en internacionales (<a href="https://www.argentina.gob.ar/node/202399">ANAC</a>).</li><li><b>Mal clima o fuerza mayor:</b> corresponde otro vuelo o recuperar el pasaje, pero no la comida ni el hotel.</li><li>Aceptar un voucher cuando corresponde dinero.</li><li>Aerolíneas en concurso o crisis: el caso se gana, pero el cobro puede tardar mucho.</li></ul>
+<section class="caso"><h3>Caso simulado: Paula a Bariloche, Lucas desde Madrid</h3>
+<p>Dos vuelos con problemas técnicos y dos resultados distintos, porque los cubren reglas distintas.</p>
+<div class="lad"><span>¿De dónde sale?</span><em>→</em><span>ANAC o AESA</span><em>→</em><span>Acuerdo o decisión</span><em>→</em><span class="g">$420.000 y 600 euros</span></div>
+<p><b>Qué enseña:</b> saber qué regla se aplica y separar lo firme de lo negociable.</p>
+<a class="leer" href="https://github.com/faculogio-oss/BussinessReclamos/blob/main/simulacion-caso-6-vuelos.md">Leer el caso completo</a>
+<small>Caso ficticio, armado para practicar.</small></section>
 </article>
 
 <!-- TELEFONIA -->
 <article class="topic" id="t-telefonia" data-g="Los nichos">
 <span class="tag">Nicho 7 · para sumar volumen</span>
 <h2>Telefonía, internet y TV: muchos casos, montos chicos</h2>
-<p class="lede">La norma da derecho a una compensación por días sin servicio, pero el ENACOM no fijó un monto, así que se negocia una bonificación o la devolución de cobros indebidos (<a href="https://mariovadillo.com.ar/reclamar-enacom-telefonia-internet/">guía de reclamos ante ENACOM</a>). Sirve para sumar volumen o como reclamo adicional de un cliente que ya tenemos.</p>
-<div class="figs"><div class="fig"><b>3 días</b><span>hábiles para la empresa en interrupciones, según las guías (a verificar)</span></div><div class="fig"><b>0800 333 3344</b><span>ENACOM, gratuito</span></div></div>
+<p class="lede">La norma da derecho a una compensación por días sin servicio, pero deja el monto en manos de la autoridad (<a href="https://www.argentina.gob.ar/normativa/nacional/norma-311871/texto">art. 56</a>), así que se negocia una bonificación o la devolución de cobros indebidos (<a href="https://mariovadillo.com.ar/reclamar-enacom-telefonia-internet/">guía de reclamos ante ENACOM</a>). Sirve para sumar volumen o como reclamo adicional de un cliente que ya tenemos.</p>
+<div class="figs"><div class="fig"><b>3 días</b><span>hábiles por fallas; 5 por facturación y 10 por otros reclamos</span></div><div class="fig"><b>0800 333 3344</b><span>ENACOM, gratuito</span></div></div>
 <div class="lad"><span>Reclamo a la empresa</span><em>→</em><span class="w">Plazo de la empresa</span><em>→</em><span>ENACOM (TAD o 0800)</span><em>→</em><span class="g">Bonificación o devolución</span></div>
 <h3>Casos típicos</h3>
 <ul class="dots"><li>Días u horas sin servicio: bonificación proporcional en la factura.</li><li>Cobros de servicios no contratados o de una baja ya pedida.</li><li>Aumentos no informados o promociones que no se respetaron.</li><li>Velocidad de internet muy inferior a la contratada.</li></ul>
 <h3>Paso a paso</h3>
 <ol class="steps">
 <li><b>Reclamo a la empresa</b> por un canal que deje registro (web, app, chat) y pedir el número de reclamo: sin él, ENACOM no avanza.</li>
-<li><b>Esperar el plazo de la empresa.</b> Para interrupciones o degradación del servicio, las guías mencionan 3 días hábiles (a verificar en la norma vigente).</li>
+<li><b>Esperar el plazo de la empresa.</b> Son 3 días hábiles para fallas o cortes, 5 para facturación y 10 para otros (<a href="https://www.argentina.gob.ar/normativa/nacional/norma-311871/texto">Resolución 363/2018</a>). Conviene hacer un reclamo por cada tema.</li>
 <li><b>Reclamo ante ENACOM</b> por Trámites a Distancia (TAD), con la clave fiscal del cliente, o por teléfono al 0800 333 3344. Es gratuito (<a href="https://www.enacom.gob.ar/tramites/reclamos-problemas-inconvenientes-tecnicos-servicio-internet-enacom_t60">ENACOM, reclamos de internet</a>).</li>
 <li><b>Pedir siempre algo concreto:</b> "bonificación de X días sin servicio" o "devolución de $X cobrados después de la baja".</li>
 </ol>
 <h3>Pruebas típicas</h3>
 <ul class="dots"><li>Facturas de los meses afectados.</li><li>Capturas de pruebas de velocidad con fecha y hora, o registro de los días sin servicio.</li><li>Números de reclamo y fechas de cada contacto.</li></ul>
+<section class="caso"><h3>Caso simulado: Carla y los once días sin internet</h3>
+<p>Escribe por los días sin servicio y, al revisar sus facturas, aparece un cobro más grande. Seis vecinos tienen el mismo problema.</p>
+<div class="lad"><span>Revisar facturas</span><em>→</em><span>Dos reclamos</span><em>→</em><span>ENACOM</span><em>→</em><span class="g">$52.500 en 58 días</span></div>
+<p><b>Qué enseña:</b> trabajar con modelos cuando el monto es chico y se repite.</p>
+<a class="leer" href="https://github.com/faculogio-oss/BussinessReclamos/blob/main/simulacion-caso-7-telefonia.md">Leer el caso completo</a>
+<small>Caso ficticio, armado para practicar.</small></section>
 </article>
 
 <!-- PRACTICA -->
@@ -528,12 +577,11 @@ th{color:var(--mute);font-weight:600}
 <!-- VERIFICAR -->
 <article class="topic" id="t-verificar" data-g="El plan">
 <span class="tag">El plan · 3</span>
-<h2>Cuatro datos para confirmar antes de usarlos con un cliente</h2>
+<h2>Tres datos que faltan confirmar</h2>
 <ul class="todo" style="margin-top:26px">
 <li><span>Los pasos y el plazo de acreditación de la devolución de <a href="#arca">ARCA</a> en 2027.</span></li>
-<li><span>El organismo vigente para <a href="#luz">luz y gas</a> (ENRE o el nuevo ente unificado) y las bonificaciones por cortes.</span></li>
-<li><span>El plazo actual de las empresas de <a href="#telefonia">telecomunicaciones</a> y de las <a href="#vuelos">aerolíneas</a> para responder reclamos.</span></li>
-<li><span>El plazo para presentar reclamos ante la Superintendencia de Servicios de Salud tras la reforma de 2026 (<a href="#prepagas">prepagas</a>).</span></li>
+<li><span>Cuánto tarda AESA en resolver un reclamo de <a href="#vuelos">vuelos con Europa</a>.</span></li>
+<li><span>Si hay un plazo máximo para presentar una denuncia ante la Superintendencia de Servicios de Salud (<a href="#prepagas">prepagas</a>).</span></li>
 </ul>
 </article>
 
