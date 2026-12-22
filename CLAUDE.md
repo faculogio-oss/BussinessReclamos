@@ -17,6 +17,7 @@ Negocio en Argentina para ayudar a personas a recuperar plata de reclamos tedios
 - `manual-reclamos-sin-abogado.md`: documento principal y fuente de verdad del método.
 - `mapa-reclamos.html`: versión visual del manual (mapa conceptual con fichas por tema). También publicado como artifact: https://claude.ai/artifact/F5c6vvUFG3GLBHwYuubqUU. **Si cambia el manual, actualizar también el mapa** (y republicar el artifact) para que digan lo mismo.
 - `simulacion-caso.md`: caso ficticio (Laura, seguro bancario, BCRA) para entender el flujo.
+- `simulacion-caso-2-compra-online.md`: caso ficticio (Martín, notebook en garantía, audiencia de conciliación y negociación).
 - `guia-de-negocio.md`: primera versión del plan. **Ojo:** todavía habla de abogado asociado; esa parte está descartada. Lo útil: captación, Instagram, métricas, plan de 90 días.
 
 Estos .md son copias de documentos de Claude Docs (los links están al principio de cada archivo). Desde que existe este repo, conviene editar los .md y tratarlos como la versión principal.
@@ -27,6 +28,10 @@ Estos .md son copias de documentos de Claude Docs (los links están al principio
 - Organismo vigente para luz y gas (ENRE o el ente unificado de 2026) y bonificaciones por cortes.
 - Plazos de respuesta de telecomunicaciones y aerolíneas.
 - Plazo para reclamar ante la Superintendencia de Servicios de Salud tras la reforma de 2026.
+
+## Decisiones pendientes
+
+- Qué se cobra cuando el resultado no es plata (reparación, cambio o voucher). Opciones al final de `simulacion-caso-2-compra-online.md`.
 
 ## Trabajo con git
 
