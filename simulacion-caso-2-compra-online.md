@@ -120,7 +120,7 @@ La tienda acepta y retira la notebook. Antes de entregarla, Martín hace tres co
 
 El 25 de junio se la devuelven con una constancia: "Se reemplazó la batería". Cuatro días después se vuelve a apagar, y Martín lo filma.
 
-**Si la reparación hubiera funcionado,** el caso terminaba acá: Martín contento y nosotros sin nada que cobrar, porque no hubo plata recuperada. Ver [la decisión pendiente](#la-decisión-pendiente-qué-cobramos-si-no-hay-plata).
+**Si la reparación hubiera funcionado,** el caso terminaba acá: Martín contento, con su notebook funcionando y sin necesidad de seguir reclamando.
 
 ## Día 29: el segundo reclamo, ahora por la plata
 
@@ -245,17 +245,7 @@ La comisión se calcula sobre lo cobrado, no sobre lo pedido, y se cobra cuando 
 | La empresa no iba a la audiencia | Pedir una nueva fecha y que quede constancia de la ausencia |
 | No había acuerdo | Explicar que sigue el trámite administrativo o la vía judicial, y cerrar nuestra parte |
 | La tienda cerraba o quebraba | Seguir contra el fabricante, que también responde |
-| Martín aceptaba el voucher | Ver la decisión pendiente |
-
-### La decisión pendiente: qué cobramos si no hay plata
-
-Este caso muestra un hueco en el modelo. El acuerdo dice "25 % de lo recuperado", pero en compras y en luz muchas veces el resultado es **una reparación, un cambio o un voucher**. Hay que elegir una regla y escribirla en el acuerdo de servicio antes del primer caso real:
-
-| Opción | A favor | En contra |
-| --- | --- | --- |
-| No cobrar nada | Simple y fiel a lo que prometemos | Se trabaja gratis en casos que salen bien |
-| Un monto fijo bajo, avisado de entrada | Cubre el tiempo y es fácil de explicar | Es una regla más para explicar |
-| 25 % del valor del producto | Mantiene el mismo porcentaje | El cliente paga sin haber recibido plata; puede generar enojo |
+| Martín aceptaba el voucher | Es su decisión: se deja por escrito el monto, el vencimiento y en qué se puede usar |
 
 ## Para practicar
 

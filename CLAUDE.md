@@ -5,7 +5,8 @@ Negocio en Argentina para ayudar a personas a recuperar plata de reclamos tedios
 ## Decisiones del usuario (vigentes)
 
 - **Sin abogado.** No quiere depender de un abogado. El modelo es *autogestión asistida*: el cliente reclama en su propio nombre (su DNI, sus usuarios, su clave fiscal) y nosotros preparamos textos, pruebas, plazos y el paso siguiente. No representamos a nadie, no firmamos escritos judiciales, no vamos a audiencias en su nombre. La vía judicial queda fuera del negocio.
-- **Comisión:** 25 % de lo recuperado, solo si se recupera algo.
+- **Comisión:** 25 % de lo recuperado, solo si se recupera algo. Es la base, pero puede variar según el caso: **la forma de cobro la define el usuario**. No plantearla como pendiente ni proponer esquemas de cobro salvo que lo pida.
+- **Prioridades (22/12/2026):** abarcar varios nichos de reclamos y saber resolverlos, y subir contenido a redes para conseguir clientes.
 - **Orden de trabajo:** primero dominar la resolución de reclamos (practicar con casos reales cercanos y corregir el manual); recién después, contenido para redes sociales (Instagram) y alcance a toda Argentina.
 - **Los vuelos no son el nicho de arranque.** Ranking actual: 1 ARCA (percepciones del 30 %), 2 bancos y tarjetas, 3 luz, 4 compras online y garantías, 5 prepagas, 6 vuelos, 7 telefonía.
 - **Fecha clave:** desde el 1 de enero de 2027 se pueden pedir a ARCA las percepciones de compras en dólares de 2026. Verificar ese día que el servicio funcione con los pasos del manual.
@@ -28,10 +29,6 @@ Estos .md son copias de documentos de Claude Docs (los links están al principio
 - Organismo vigente para luz y gas (ENRE o el ente unificado de 2026) y bonificaciones por cortes.
 - Plazos de respuesta de telecomunicaciones y aerolíneas.
 - Plazo para reclamar ante la Superintendencia de Servicios de Salud tras la reforma de 2026.
-
-## Decisiones pendientes
-
-- Qué se cobra cuando el resultado no es plata (reparación, cambio o voucher). Opciones al final de `simulacion-caso-2-compra-online.md`.
 
 ## Trabajo con git
 
