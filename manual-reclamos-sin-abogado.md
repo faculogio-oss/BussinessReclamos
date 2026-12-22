@@ -44,13 +44,13 @@ La mayoría de las empresas pagan en el escalón 2 o en el 4, cuando un organism
 
 ## Ranking de nichos para arrancar sin abogado
 
-El mejor nicho para arrancar es la **devolución de percepciones de ARCA por compras en dólares**: es plata segura, la paga el Estado, no requiere abogado y la ventana para pedir lo de 2026 se abre el 1 de enero de 2027. El segundo son los **reclamos bancarios ante el BCRA**, y el tercero los **daños a artefactos por cortes de luz**, que aumentan en verano.
+El mejor nicho para arrancar es la **devolución de percepciones de ARCA por compras en dólares**: es un derecho claro, lo paga el Estado (aunque puede demorar meses), no requiere abogado y la ventana para pedir lo de 2026 se abre el 1 de enero de 2027. El segundo son los **reclamos bancarios ante el BCRA**, y el tercero los **daños a artefactos por cortes de luz**, que aumentan en verano.
 
 Todos los nichos de esta tabla se pueden resolver sin abogado. Los vuelos también: la conciliación de la ANAC y los organismos europeos no lo exigen.
 
 | Prioridad | Nicho | Qué se recupera | Seguridad de cobro | Cuánta gente lo tiene | Dónde se resuelve |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Percepciones de ARCA | El 30 % retenido en compras en dólares pagadas en pesos | Muy alta: es un derecho, no una negociación | Muchísima: quien compró en el exterior o en plataformas extranjeras y no está inscripto en Ganancias ni Bienes Personales | Web de ARCA, con la clave fiscal del cliente |
+| 1 | Percepciones de ARCA | El 30 % retenido en compras en dólares pagadas en pesos | Alta: es un derecho, no una negociación, pero sin plazo fijo de pago y con controles sobre los ingresos | Muchísima: quien compró en el exterior o en plataformas extranjeras y no está inscripto en Ganancias ni Bienes Personales | Web de ARCA, con la clave fiscal del cliente |
 | 2 | Bancos y tarjetas | Cargos desconocidos, comisiones o seguros no pedidos, errores en resúmenes | Alta en cargos mal cobrados; media en estafas | Alta | Banco y después BCRA |
 | 3 | Luz (daños y cortes) | Reparación o reposición de artefactos dañados; bonificaciones por cortes largos | Media a alta, con buen informe técnico | Alta en verano y en el AMBA | Distribuidora y después ente regulador |
 | 4 | Compras online y garantías | Devoluciones, reembolsos, reparaciones o cambio del producto | Media a alta | Alta | Vendedor y después Ventanilla Única Federal de defensa del consumidor |
@@ -76,15 +76,26 @@ Quien pagó en pesos compras en dólares durante 2026 y no está inscripto en Ga
 2. **Ver las percepciones en ARCA.** Con su clave fiscal, el cliente entra al servicio "Mis Retenciones" (o "Nuestra Parte") y descarga las percepciones registradas ([MDZ, consulta de percepciones](https://www.mdzol.com/economia/2026/12/2/compras-en-dolares-como-ver-que-percepciones-de-2026-figuran-en-arca-1999395.html)).
 3. **Cruzar ARCA con los resúmenes.** Cada percepción tiene que coincidir con el resumen. Claude arma la planilla de control mes por mes.
 4. **Cargar la solicitud.** En el servicio "Devolución de Percepciones", opción "Nuevo", se elige el período (por ejemplo, 202601 para enero de 2026) y se confirman las percepciones.
-5. **Informar el CBU** de una cuenta a nombre del cliente.
+5. **Informar el CBU** de una cuenta bancaria a nombre del cliente y habilitarlo para "devoluciones". No sirve el CVU de una billetera virtual.
 6. **Guardar las constancias** y los resúmenes: ARCA puede pedirlos después.
 7. **Seguir la solicitud** hasta que se acredite la plata, y responder si ARCA pide documentación.
 
 ### Errores que hacen perder la devolución
 
 - Pedirla estando inscripto en Ganancias o en Bienes Personales.
-- Pedir percepciones que no figuran en ARCA o que no coinciden con los resúmenes.
+- Pedir percepciones que no coinciden con los resúmenes.
+- Cargar a mano una percepción que no figura en ARCA sin tener el resumen que la prueba. Se puede cargar, pero ese pedido va a fiscalización.
 - Usar un CBU que no es del titular.
+
+### Antes de pedir: control de datos y de riesgo
+
+- **Datos en orden:** CUIT activo, clave fiscal nivel 2 o más, Domicilio Fiscal Electrónico y CBU declarado ([requisitos de ARCA](https://www.arca.gob.ar/regimen-devolucion-percepciones/devolucion/requisitos.asp)). Una deuda, por ejemplo de monotributo, puede frenar el pago ([iProfesional](https://www.iprofesional.com/impuestos/458816-que-hacer-si-arca-no-me-devuelve-las-percepciones.amp)).
+- **Ingresos que cierren con los gastos.** ARCA manda a fiscalización a quien no registra ingresos, a quien gasta más de lo que declara y a quien tiene muchos bienes registrados ([ARCA, condiciones para el pago](https://www.arca.gob.ar/regimen-devolucion-percepciones/devolucion/aprobacion.asp)). Hay casos en los que pidió justificar cada acreditación bancaria ([iProfesional](https://www.iprofesional.com/impuestos/458957-arca-exige-justificar-ingresos-a-quienes-pidieron-devolucion-dolar-tarjeta)).
+- **Si hay ingresos sin declarar, no se presenta nada:** se explica el riesgo y se deriva a un contador.
+- **No prometer fechas.** ARCA no fija un plazo de pago. En agosto de 2026 informó que todavía debía $1.596,5 millones de 2024 y 2025, contra $215.567,3 millones ya devueltos ([El Cronista](https://www.cronista.com/economia-politica/dolar-tarjeta-arca-todavia-debe-devoluciones-de-2024-y-2025-como-hacer-el-reclamo/)).
+- **Si rechaza el pedido,** lo notifica en el Domicilio Fiscal Electrónico y se puede recurrir (art. 74 del Decreto 1397/79), con un contador.
+
+Un ejemplo completo está en [simulacion-caso-3-arca.md](simulacion-caso-3-arca.md).
 
 ### Cómo trabajamos en este nicho
 
@@ -317,7 +328,7 @@ Este manual pasa a ser conocimiento real recién cuando se prueba con casos: el 
 - [ ] **En paralelo:** buscar en tu propio entorno un caso de banco, uno de luz y uno de compras online, y recorrer la escalera completa.
 - [ ] **Después de cada caso:** anotar en este manual qué funcionó, qué respondió la empresa, cuánto tardó y qué se cobró.
 - [ ] **Con tres casos resueltos en un nicho:** crear su skill.
-- [ ] **Cuando haya varios nichos funcionando:** recién ahí, pasar al contenido para redes.
+- [ ] **Desde ahora, en paralelo:** publicar contenido en redes, para que los clientes empiecen a llegar mientras se aprende a resolver los casos.
 
 ### Las primeras skills
 
@@ -346,6 +357,12 @@ Consultadas el 21 de diciembre de 2026, en su mayoría a través de resultados d
 - [Cómo recuperar el 30 % de las compras en dólares de 2026 (MDZ)](https://www.mdzol.com/sociedad/2026/12/10/arca-como-recuperar-el-30-de-las-compras-en-dolares-hechas-en-2026-2001304.html)
 - [Cómo consultar las percepciones de 2026 en ARCA (MDZ)](https://www.mdzol.com/economia/2026/12/2/compras-en-dolares-como-ver-que-percepciones-de-2026-figuran-en-arca-1999395.html)
 - [El trámite para pedir la devolución de percepciones (El Litoral)](https://www.ellitoral.com.ar/nacional/2026-1-5-12-48-0-asi-es-el-tramite-para-pedir-la-devolucion-de-percepciones-de-arca-por-gastos-en-dolares)
+- [Requisitos para pedir la devolución (ARCA)](https://www.arca.gob.ar/regimen-devolucion-percepciones/devolucion/requisitos.asp)
+- [Cómo se presenta la solicitud (ARCA)](https://www.arca.gob.ar/regimen-devolucion-percepciones/devolucion/solicitud.asp)
+- [Condiciones para el pago (ARCA)](https://www.arca.gob.ar/regimen-devolucion-percepciones/devolucion/aprobacion.asp)
+- [ARCA pide justificar acreditaciones (iProfesional)](https://www.iprofesional.com/impuestos/458957-arca-exige-justificar-ingresos-a-quienes-pidieron-devolucion-dolar-tarjeta)
+- [Qué hacer si ARCA no devuelve (iProfesional)](https://www.iprofesional.com/impuestos/458816-que-hacer-si-arca-no-me-devuelve-las-percepciones.amp)
+- [Devoluciones pendientes de 2024 y 2025 (El Cronista)](https://www.cronista.com/economia-politica/dolar-tarjeta-arca-todavia-debe-devoluciones-de-2024-y-2025-como-hacer-el-reclamo/)
 
 **Bancos y tarjetas**
 

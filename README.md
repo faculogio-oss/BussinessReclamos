@@ -10,6 +10,7 @@ Negocio de recuperación de reclamos de dinero contra empresas en Argentina, sin
 | [mapa-reclamos.html](mapa-reclamos.html) | **La versión visual del manual**, como mapa conceptual: cada tema se toca y abre su ficha con pasos, plazos, pruebas y errores, y se puede marcar como aprendido. Se abre con doble clic en el navegador. También está en Claude: https://claude.ai/artifact/F5c6vvUFG3GLBHwYuubqUU |
 | [simulacion-caso.md](simulacion-caso.md) | Un caso ficticio completo, de la consulta por WhatsApp al cobro de la comisión: seguro bancario no contratado, reclamo al banco y al BCRA. |
 | [simulacion-caso-2-compra-online.md](simulacion-caso-2-compra-online.md) | Segundo caso ficticio: una notebook que falla en garantía. Reparación fallida, empresa que no contesta, audiencia de conciliación, negociación y pago atrasado. |
+| [simulacion-caso-3-arca.md](simulacion-caso-3-arca.md) | Tercer caso ficticio: la devolución del 30 % de ARCA. Quién puede pedirla, planilla de control, pedido mes por mes, pedido de explicaciones de ARCA y tareas para antes del 1 de enero. |
 | [guia-de-negocio.md](guia-de-negocio.md) | La primera versión del plan: modelo de ingresos, captación (boca a boca e Instagram), skills, métricas y plan de 90 días. Todavía plantea un abogado asociado, idea que después se descartó. |
 | [CLAUDE.md](CLAUDE.md) | Contexto y decisiones del proyecto para que Claude retome el trabajo en cualquier PC. |
 

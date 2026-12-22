@@ -7,9 +7,10 @@ Negocio en Argentina para ayudar a personas a recuperar plata de reclamos tedios
 - **Sin abogado.** No quiere depender de un abogado. El modelo es *autogestión asistida*: el cliente reclama en su propio nombre (su DNI, sus usuarios, su clave fiscal) y nosotros preparamos textos, pruebas, plazos y el paso siguiente. No representamos a nadie, no firmamos escritos judiciales, no vamos a audiencias en su nombre. La vía judicial queda fuera del negocio.
 - **Comisión:** 25 % de lo recuperado, solo si se recupera algo. Es la base, pero puede variar según el caso: **la forma de cobro la define el usuario**. No plantearla como pendiente ni proponer esquemas de cobro salvo que lo pida.
 - **Prioridades (22/12/2026):** abarcar varios nichos de reclamos y saber resolverlos, y subir contenido a redes para conseguir clientes.
-- **Orden de trabajo:** primero dominar la resolución de reclamos (practicar con casos reales cercanos y corregir el manual); recién después, contenido para redes sociales (Instagram) y alcance a toda Argentina.
+- **Orden de trabajo:** dos cosas en paralelo desde el 22/12/2026: aprender a resolver reclamos (casos simulados, casos reales cercanos, corregir el manual) y empezar ya a subir contenido a redes, para tener clientes cuando se domine la resolución. Próximo paso: definir cómo entrenar a Claude para ayudar con los videos.
 - **Los vuelos no son el nicho de arranque.** Ranking actual: 1 ARCA (percepciones del 30 %), 2 bancos y tarjetas, 3 luz, 4 compras online y garantías, 5 prepagas, 6 vuelos, 7 telefonía.
 - **Fecha clave:** desde el 1 de enero de 2027 se pueden pedir a ARCA las percepciones de compras en dólares de 2026. Verificar ese día que el servicio funcione con los pasos del manual.
+- **ARCA, cuidado:** no prometer fechas de pago y preguntar siempre por ingresos sin declarar; si los hay, no se presenta nada y se deriva a un contador.
 - **Seguridad:** nunca pedir ni guardar contraseñas, claves fiscales ni códigos de los clientes. Las gestiones con clave fiscal se hacen con el cliente (videollamada o guiado paso a paso).
 - Cada nicho que funcione tres veces se convierte en una skill (`diagnostico-reclamo`, `percepciones-arca`, `reclamo-bancario`, `reclamo-consumo`, `seguimiento-casos`).
 
@@ -19,6 +20,7 @@ Negocio en Argentina para ayudar a personas a recuperar plata de reclamos tedios
 - `mapa-reclamos.html`: versión visual del manual (mapa conceptual con fichas por tema). También publicado como artifact: https://claude.ai/artifact/F5c6vvUFG3GLBHwYuubqUU. **Si cambia el manual, actualizar también el mapa** (y republicar el artifact) para que digan lo mismo.
 - `simulacion-caso.md`: caso ficticio (Laura, seguro bancario, BCRA) para entender el flujo.
 - `simulacion-caso-2-compra-online.md`: caso ficticio (Martín, notebook en garantía, audiencia de conciliación y negociación).
+- `simulacion-caso-3-arca.md`: caso ficticio (Sofía, percepciones de ARCA, control de datos y fiscalización). Incluye la lista de tareas previas al 1 de enero.
 - `guia-de-negocio.md`: primera versión del plan. **Ojo:** todavía habla de abogado asociado; esa parte está descartada. Lo útil: captación, Instagram, métricas, plan de 90 días.
 
 Estos .md son copias de documentos de Claude Docs (los links están al principio de cada archivo). Desde que existe este repo, conviene editar los .md y tratarlos como la versión principal.
