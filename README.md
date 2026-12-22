@@ -18,6 +18,7 @@ Negocio de recuperación de reclamos de dinero contra empresas en Argentina, sin
 | [redes/identidad-y-cuentas.md](redes/identidad-y-cuentas.md) | Nombre, descripciones, foto de perfil, colores y pasos para crear Instagram y TikTok. |
 | [simulacion-caso-8-seguros.md](simulacion-caso-8-seguros.md) | Octavo caso: un robo que el seguro no quería pagar. Plazos de la ley, póliza y Superintendencia de Seguros. |
 | [simulacion-caso-9-boletas.md](simulacion-caso-9-boletas.md) | Noveno caso: una boleta de luz al triple. Regla del 75 %, foto del medidor y diferencias con gas y agua. |
+| [redes/videos-metodo-y-guiones.md](redes/videos-metodo-y-guiones.md) | Formato de los videos, diez guiones, orden de publicación y cómo producirlos. |
 | [nichos-nuevos.md](nichos-nuevos.md) | Propuesta de nichos para sumar (seguros y boletas ya están en el manual): suscripciones, viajes, encomiendas y micros. |
 | [guia-de-negocio.md](guia-de-negocio.md) | La primera versión del plan: modelo de ingresos, captación (boca a boca e Instagram), skills, métricas y plan de 90 días. Todavía plantea un abogado asociado, idea que después se descartó. |
 | [CLAUDE.md](CLAUDE.md) | Contexto y decisiones del proyecto para que Claude retome el trabajo en cualquier PC. |

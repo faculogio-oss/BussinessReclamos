@@ -1,0 +1,7 @@
+{"nota":"Ejemplo ilustrativo","escenas":[
+{"tipo":"papel","dur":6.6,"titulo":"RESUMEN DE TARJETA","sub":"Período: noviembre 2026","filas":[["SUPERMERCADO","$48.300"],["FARMACIA","$12.750"],["SEGURO PROTECCIÓN","$9.400"],["ESTACIÓN DE SERVICIO","$35.000"],["COMISIÓN","$6.900"]],"marca":{"fila":2,"en":2.5},
+ "textos":[{"en":0,"t":"Buscá *esta palabra* en tu resumen"},{"en":2.6,"t":"*Seguro.*","tam":190},{"en":4.4,"t":"¿Vos lo pediste?","tam":140}]},
+{"tipo":"cuenta","dur":4.6,"t":"Parece poco. *Hacé la cuenta.*","renglones":[["$9.400","por mes"],["× 9","meses sin darte cuenta"]],"total":84600,"pie":"que salieron de tu bolsillo"},
+{"tipo":"frase","dur":5.2,"fondo":"azul","textos":[{"en":0,"t":"El banco tiene que *mostrar* que lo aceptaste"},{"en":2.7,"t":"¿No puede? Reclamá que te lo *devuelva*"}]},
+{"tipo":"pasos","dur":6.2,"cada":1.6,"t":"Hacé *esto*","pasos":["Pedí la baja y la devolución, *por escrito*","Guardá el *número de reclamo*","¿10 días hábiles sin solución? Al *BCRA*, gratis"]},
+{"tipo":"cierre","dur":4.4,"t":"Abrí tu resumen. *¿Está?*","palabra":"SEGURO","pie":"Comentá y te digo|cómo reclamarlo"}]}

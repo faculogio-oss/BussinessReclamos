@@ -1,0 +1,8 @@
+{"nota":"Ejemplo ilustrativo","escenas":[
+{"tipo":"papel","dur":6.4,"titulo":"TU FACTURA DE LUZ","sub":"Bimestre: enero y febrero","filas":[["CARGO FIJO","$8.200"],["IMPUESTOS","$31.400"],["CONSUMO","1.150 kWh"],["SUBSIDIO","−$4.100"],["TOTAL A PAGAR","$208.000"]],"marca":{"fila":2,"en":2.5},
+ "textos":[{"en":0,"t":"¿La luz te vino *carísima?* No mires el total"},{"en":2.6,"t":"Mirá *este número*","tam":140},{"en":4.5,"t":"Son los *kWh:* lo que gastaste"}]},
+{"tipo":"barras","dur":5.4,"t":"Comparalo con *los años anteriores*","barras":[["Tu promedio|en estos meses",400],["Esta|boleta",1150]],"limite":["75 % más",700]},
+{"tipo":"frase","dur":5.4,"fondo":"azul","textos":[{"en":0,"t":"Si pasa esa línea, la ley *presume un error*"},{"en":2.7,"t":"Y la empresa tiene que *probar* que lo gastaste"}]},
+{"tipo":"pasos","dur":6.2,"cada":1.6,"t":"Hacé *esto hoy*","pasos":["Sacale una *foto al medidor*","Reclamá a la empresa *con número*","¿Te rechazan? Al *ente regulador*, gratis"]},
+{"tipo":"frase","dur":3,"textos":[{"en":0,"t":"Ojo: si subió *la tarifa* y no el consumo, no es un error","tam":136}]},
+{"tipo":"cierre","dur":4.4,"t":"¿Tu consumo *se disparó?*","palabra":"BOLETA","pie":"Comentá y lo|miramos juntos"}]}
