@@ -3,6 +3,7 @@
 <script src="motor.js"></script><script src="dibujos.js"></script><script>
 (async()=>{const q=new URLSearchParams(location.search),n=q.get('v'),log=m=>fetch('/log',{method:'POST',body:String(m)});
 try{const g=await(await fetch('guiones/'+n+'.json')).json(),cv=document.getElementById('c');await document.fonts.ready;await preparar(g,n);
+ if(q.has('foto')){cuadro(cv.getContext('2d'),g,+q.get('foto'));await fetch('/guardar?'+n+'.jpg',{method:'POST',body:await new Promise(r=>cv.toBlob(r,'image/jpeg',.92))});return log('LISTO foto '+n)}
  // Hoja de control: 12 momentos del video
  const h=document.createElement('canvas');h.width=6*270;h.height=2*480;const hc=h.getContext('2d'),D=total(g),ts=q.get('t')?q.get('t').split(',').map(Number):[...Array(12)].map((_,i)=>(i+.6)*D/12);
  ts.forEach((t,i)=>{cuadro(cv.getContext('2d'),g,t);hc.drawImage(cv,(i%6)*270,Math.floor(i/6)*480,270,480)});

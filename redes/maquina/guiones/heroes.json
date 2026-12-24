@@ -1,0 +1,7 @@
+{"escenas":[{"tipo":"dibujo","fondo":"blanco","dur":4,"objetos":[
+{"d":"heroe","v":"capa","x":300,"y":560,"s":0.95,"_en":-1,"gesto":"feliz"},
+{"d":"heroe","v":"perro","x":790,"y":980,"s":0.95,"_en":-1.4,"gesto":"feliz"},
+{"d":"heroe","v":"lupa","x":300,"y":1440,"s":0.95,"_en":-1.8,"gesto":"feliz"},
+{"d":"texto","t":"1. El de la capa","x":720,"y":560,"tam":62,"_en":-1},
+{"d":"texto","t":"2. El que trae","x":310,"y":980,"tam":62,"_en":-1},
+{"d":"texto","t":"3. El que encuentra","x":740,"y":1440,"tam":62,"_en":-1}]}]}

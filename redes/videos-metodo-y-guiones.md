@@ -1,15 +1,17 @@
 # Videos: método y guiones
 
-24 de diciembre de 2026. Tercera versión: **la Plata cuenta su historia**. La voz explica, la pantalla dibuja y casi no hay texto. Las ideas salen de [referencias.md](referencias.md).
+24 de diciembre de 2026. Cuarta versión: **un héroe te ayuda a buscar tu plata**. La voz explica, la pantalla dibuja y casi no hay texto. Las ideas salen de [referencias.md](referencias.md).
 
 ## El formato: habla el papel
 
-El usuario no aparece en cámara. El protagonista es **un papel que la persona tiene en su casa**: un resumen, una boleta, una póliza o un mail. Lo cuenta **la Plata**, un billete con cara que habla en primera persona: es la plata del que mira. Por ahora está en el video 1; si gusta, pasa a contar todos.
+El usuario no aparece en cámara. El protagonista es **un papel que la persona tiene en su casa**: un resumen, una boleta, una póliza o un mail. Lo cuenta **un héroe** dispuesto a recuperar lo que te corresponde: señala, se enoja con el banco y festeja. Le habla a la persona, de vos. Por ahora está en el video 1; si gusta, pasa a contar todos.
 
 - **La voz** explica todo. Si se apaga la pantalla, se entiende igual.
 - **La pantalla** muestra la acción. Nunca escribe la frase que se está escuchando.
 - **El texto** es un número o hasta tres palabras por escena.
 - **Los subtítulos**, si se quieren para quien mira sin sonido, se activan en TikTok o Instagram al subir el video.
+
+**Cuidado con el héroe:** acompaña y muestra cómo reclamar, no promete ganar. El que reclama es siempre el cliente.
 
 ## La estructura
 
@@ -77,14 +79,14 @@ Hay dos maneras de usarla:
 Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El video 1 está producido y espera la voz; el 2 y el 3 existen en la versión anterior, con texto.
 
 ### 1. El seguro que no pediste (bancos)
-1. Soy tu plata, y me están sacando de tu cuenta. *(una mano tira del billete)*
-2. Buscame en el resumen de tu tarjeta. Estoy acá: seguro. *(la lupa recorre el papel y encuentra la línea)*
+1. Capaz hay plata tuya que se va todos los meses. Vamos a buscarla. *(el billete se vuela y el héroe sale detrás)*
+2. Agarrá el resumen de tu tarjeta y buscá esta palabra: seguro. *(la lupa recorre el papel y encuentra la línea)*
 3. ¿Vos lo pediste? *(cara de sorpresa)*
 4. Son nueve mil cuatrocientos por mes. En nueve meses, ochenta y cuatro mil seiscientos. *(calendario y contador)*
 5. El que tiene que demostrar que lo aceptaste es el banco. No vos. *(el banco transpira, contrato sin firma)*
 6. Pedile la baja y la devolución, por escrito. Y guardá el número de reclamo. *(sobre y ticket)*
 7. ¿Diez días hábiles sin solución? Reclamá gratis en el Banco Central. *(los días se tachan)*
-8. Comentá banco, y te envío más información. *(la Plata festeja)*
+8. Comentá banco, y te envío más información. *(el héroe festeja)*
 
 ### 2. La boleta carísima (boletas excesivas)
 1. ¿Te vino carísima la luz? No mires el total. *(una mano tapa el total)*
@@ -206,4 +208,4 @@ El video queda en `redes/videos/`, vertical, en 1080 × 1920. `HOJA=1` adelante 
 
 Los videos y las voces no se suben a GitHub: los videos pesan mucho y la voz es un dato personal en un repo público. Para producir en la otra PC hay que copiar la grabación.
 
-Los dibujos disponibles están en `redes/maquina/dibujos.js`: la Plata (normal, triste, enojada, feliz, sorprendida), mano, papel, lupa, billete, billetera, calendario, contador, banco, contrato, sobre, ticket, días, cara, signo, texto y comentario. Para otros nichos faltan algunos, como la heladera, el medidor o el candado.
+Los dibujos disponibles están en `redes/maquina/dibujos.js`: el héroe (normal, triste, enojado, feliz, sorprendido; señala y festeja), mano, papel, lupa, billete, billetera, calendario, contador, banco, contrato, sobre, ticket, días, cara, signo, texto y comentario. Para otros nichos faltan algunos, como la heladera, el medidor o el candado.

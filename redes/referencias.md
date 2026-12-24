@@ -25,13 +25,13 @@ Las cifras de TikTok y YouTube no se comparan de igual a igual: son plataformas 
 ## Qué tomamos
 
 1. **Un personaje propio y fijo.** Los muñecos genéricos son todos iguales.
-2. **El objeto habla en primera persona.** "Soy tu plata y me están sacando de tu cuenta" dice más que "revisá tu resumen".
+2. **Alguien que habla, no un texto que se lee.** En nuestro caso, un héroe que le habla a la persona.
 3. **Un problema de todos los días en los primeros tres segundos.**
 4. **Contenido para guardar.** Pasos cortos que la persona quiera volver a mirar.
 5. **Para otro ángulo:** dos personas con el mismo problema, una reclama bien y la otra no.
 
-## Nuestro personaje: la Plata
+## Nuestro personaje: el héroe
 
-Un billete verde con brazos, piernas y zapatillas amarillas. Es la plata del que mira: se asusta cuando se la llevan, se enoja con el banco y festeja cuando puede volver. Mueve la boca con la voz grabada.
+El usuario descartó un billete que hablaba en primera persona porque le resultó fuerte, y pidió un héroe dispuesto a recuperar la plata que te corresponde.
 
-Es un diseño propio, horizontal y con nuestros colores. No tiene que parecerse al billete brasileño ni a un billete real.
+Lleva capa roja, antifaz, traje violeta y en el pecho la flecha que vuelve, igual que la foto de perfil. Hay tres versiones en [heroes-opciones.jpg](heroes-opciones.jpg): una persona, un perro que trae de vuelta y una lupa que encuentra. El piloto usa la persona; cambiar a otra es una sola palabra (`HEROE` en `maquina/dibujos.js`).
