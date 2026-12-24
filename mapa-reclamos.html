@@ -119,6 +119,15 @@ th{color:var(--mute);font-weight:600}
 .caso .leer{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .caso small{display:block;color:var(--soft);font-size:14px}
 
+/* guiones */
+.guion{background:var(--bg2);border-radius:14px;padding:0 18px;margin:10px 0;max-width:820px}
+.guion summary{cursor:pointer;min-height:48px;padding:12px 0;font-weight:600}
+.guion summary b{color:var(--rose)}
+.guion ol{margin:0;padding:0 0 16px 24px}
+.guion li{margin:10px 0}
+.guion li::marker{color:var(--rose)}
+.guion small{display:block;color:var(--mute);font-size:14px}
+
 /* checklist */
 .todo{list-style:none;padding:0;max-width:820px}
 .todo li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;margin:12px 0}
@@ -145,7 +154,7 @@ th{color:var(--mute);font-weight:600}
 <header class="band"><div class="wrap">
   <h1>Mapa de reclamos sin abogado</h1>
   <p class="lede">Todo el método en un solo mapa. Tocá un tema para ver el detalle y marcalo cuando lo hayas entendido. Es la versión visual del manual: el texto completo sigue en <code>manual-reclamos-sin-abogado.md</code>.</p>
-  <div class="prog"><div class="bar"><i id="pbar"></i></div><span id="ptxt">0 de 19 temas aprendidos</span></div>
+  <div class="prog"><div class="bar"><i id="pbar"></i></div><span id="ptxt">0 de 20 temas aprendidos</span></div>
 </div></header>
 
 <section class="band"><div class="wrap" id="map">
@@ -181,9 +190,10 @@ th{color:var(--mute);font-weight:600}
       <a class="head" href="#practica"><b>El plan</b><span>De aprender a cobrar</span></a>
       <ul class="kids">
         <li><a class="node" href="#practica" data-t="practica"><span class="n">1</span><b>Practicar con casos reales</b><small>El orden de trabajo, con fechas</small><span class="ok"></span></a></li>
-        <li><a class="node" href="#skills" data-t="skills"><span class="n">2</span><b>Las primeras skills</b><small>Cada nicho que funciona tres veces</small><span class="ok"></span></a></li>
-        <li><a class="node" href="#verificar" data-t="verificar"><span class="n">3</span><b>Pendientes de verificar</b><small>Lo que hay que confirmar antes del primer caso</small><span class="ok"></span></a></li>
-        <li><a class="node" href="#fuentes" data-t="fuentes"><span class="n">4</span><b>Fuentes</b><small>Dónde leer cada dato en el original</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#videos" data-t="videos"><span class="n">2</span><b>Videos y guiones</b><small>El formato, la voz y diez guiones para grabar</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#skills" data-t="skills"><span class="n">3</span><b>Las primeras skills</b><small>Cada nicho que funciona tres veces</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#verificar" data-t="verificar"><span class="n">4</span><b>Pendientes de verificar</b><small>Lo que hay que confirmar antes del primer caso</small><span class="ok"></span></a></li>
+        <li><a class="node" href="#fuentes" data-t="fuentes"><span class="n">5</span><b>Fuentes</b><small>Dónde leer cada dato en el original</small><span class="ok"></span></a></li>
       </ul>
     </div>
   </div>
@@ -632,9 +642,138 @@ th{color:var(--mute);font-weight:600}
 </ul>
 </article>
 
+<!-- VIDEOS -->
+<article class="topic" id="t-videos" data-g="El plan">
+<span class="tag">El plan · 2</span>
+<h2>Videos y guiones: la voz cuenta, la pantalla dibuja</h2>
+<p class="lede">El protagonista es un papel que la persona tiene en su casa: un resumen, una boleta o una póliza. Nadie aparece en cámara. Primero se dejan bien los primeros videos; después se crean las cuentas y se empieza a subir.</p>
+<div class="lad"><span>Gancho</span><em>→</em><span>La línea del papel</span><em>→</em><span>La cuenta</span><em>→</em><span>El derecho</span><em>→</em><span>Los pasos</span><em>→</em><span class="g">Comentar una palabra</span></div>
+<h3>Quién hace qué</h3>
+<div class="cards">
+  <div class="card"><b>La voz</b><p>Explica todo. Si se apaga la pantalla, se entiende igual.</p></div>
+  <div class="card"><b>La pantalla</b><p>Muestra la acción con dibujos. Nunca escribe la frase que se está escuchando.</p></div>
+  <div class="card"><b>El texto</b><p>Un número o hasta tres palabras por escena.</p></div>
+</div>
+<h3>Reglas para escribir</h3>
+<ul class="dots">
+<li>Una sola idea por video, con frases cortas, como se habla.</li>
+<li>"Puede corresponderte", nunca "te garantizo".</li>
+<li>El dato que cambia el caso va adentro del video.</li>
+<li>Los montos inventados llevan "Ejemplo ilustrativo".</li>
+<li>Sin logos, sin nombres de empresas y sin testimonios inventados.</li>
+<li>Cada dato sale del manual.</li>
+</ul>
+<h3>Cómo grabar la voz</h3>
+<ol class="steps">
+<li>En un lugar silencioso, con el celular a un palmo de la boca.</li>
+<li>Leer las frases en orden, con <b>dos segundos de silencio entre una y otra</b>.</li>
+<li>Hablar como si se lo contaras a un amigo. Si te equivocás, empezá de nuevo.</li>
+<li>Mandarle el audio a Claude: el generador corta las frases y acomoda los dibujos a tu ritmo.</li>
+</ol>
+<h3>Los diez guiones, listos para leer</h3>
+<p class="src">Cada número es una frase para grabar. Abajo, lo que se ve en ese momento.</p>
+<details class="guion" open><summary><b>1.</b> El seguro que no pediste (bancos)</summary><ol>
+<li>Agarrá el resumen de tu tarjeta y buscá esta palabra: seguro. <small>una lupa recorre el papel y encuentra la línea</small></li>
+<li>¿Vos lo pediste? <small>cara de sorpresa</small></li>
+<li>Son nueve mil cuatrocientos pesos por mes. <small>un billete se va volando de la billetera</small></li>
+<li>En nueve meses te sacaron ochenta y cuatro mil seiscientos. <small>calendario y contador</small></li>
+<li>El que tiene que demostrar que lo aceptaste es el banco. No vos. <small>el banco transpira, contrato sin firma</small></li>
+<li>Pedile la baja y la devolución, por escrito. Y guardá el número de reclamo. <small>sobre y ticket</small></li>
+<li>¿Diez días hábiles sin solución? Reclamá gratis en el Banco Central. <small>los días se tachan</small></li>
+<li>Si lo encontrás, comentá seguro, y te digo cómo reclamarlo.</li>
+</ol></details>
+<details class="guion"><summary><b>2.</b> La boleta carísima (boletas excesivas)</summary><ol>
+<li>¿Te vino carísima la luz? No mires el total. <small>una mano tapa el total</small></li>
+<li>Mirá los kilovatios hora. Eso es lo que gastaste. <small>la lupa los encuentra</small></li>
+<li>Compará con los mismos meses de los dos años anteriores. <small>barras</small></li>
+<li>Si te facturan más de un setenta y cinco por ciento arriba de ese promedio, la ley presume que hay un error. <small>la barra rompe la línea</small></li>
+<li>Y es la empresa la que tiene que probar que lo gastaste. <small>la empresa transpira</small></li>
+<li>Sacale una foto al medidor y reclamá, con número. <small>foto y ticket</small></li>
+<li>Ojo: si subió la tarifa y no el consumo, no es un error.</li>
+<li>¿Se te disparó? Comentá boleta y lo miramos.</li>
+</ol></details>
+<details class="guion"><summary><b>3.</b> El treinta por ciento que puede volver (ARCA)</summary><ol>
+<li>¿Compraste en dólares con la tarjeta en 2026? <small>paquetes, avión, streaming</small></li>
+<li>Buscá esta línea en el resumen: percepción, treinta por ciento. <small>la lupa la encuentra</small></li>
+<li>Si compraste por quinientos mil pesos, son ciento cincuenta mil. <small>contador</small></li>
+<li>Y puede volver a vos. <small>el billete vuelve a la billetera</small></li>
+<li>Es para quien pagó en pesos y no está inscripto ni en Ganancias ni en Bienes Personales. <small>tres tildes</small></li>
+<li>Se pide desde el primero de enero, en la página de ARCA. <small>calendario</small></li>
+<li>Lo hacés vos, con tu clave. No se la des a nadie. <small>candado</small></li>
+<li>Guardá tus resúmenes y comentá dólar: en enero te paso los pasos.</li>
+</ol><p class="src">Publicar antes del 1 de enero.</p></details>
+<details class="guion"><summary><b>4.</b> No tires esa heladera (luz)</summary><ol>
+<li>¿Se te quemó la heladera cuando volvió la luz? No la tires. <small>una mano la frena camino a la basura</small></li>
+<li>Esa heladera es tu prueba. <small>sello PRUEBA</small></li>
+<li>La distribuidora puede tener que repararla o pagártela. <small>la empresa transpira</small></li>
+<li>Sacale fotos, pedile un informe a un técnico y guardá el número de reclamo del corte. <small>tres objetos</small></li>
+<li>Y si estuviste quince horas seguidas sin luz, con Edenor o Edesur, ese es otro reclamo. <small>reloj</small></li>
+<li>¿Te pasó? Comentá corte.</li>
+</ol></details>
+<details class="guion"><summary><b>5.</b> "Sin la caja no hay cambio" (compras)</summary><ol>
+<li>Compraste por internet y te arrepentiste. <small>caja recién abierta</small></li>
+<li>Te dicen: no hacemos devoluciones. <small>cartel</small></li>
+<li>Mirá la fecha en que te llegó. <small>la lupa va a la fecha</small></li>
+<li>Tenés diez días corridos para devolverlo, sin dar explicaciones. <small>los días se cuentan</small></li>
+<li>Buscá el botón de arrepentimiento en la página y guardá el código. <small>botón y ticket</small></li>
+<li>Hay excepciones, como los productos que se echan a perder.</li>
+<li>¿No te lo aceptan? Comentá devolver.</li>
+</ol></details>
+<details class="guion"><summary><b>6.</b> El reintegro incompleto (prepagas)</summary><ol>
+<li>Pagaste la sesión y tu prepaga te devolvió ocho mil. <small>moneda chiquita</small></li>
+<li>Ahora buscá tu plan. Dice: hasta dieciocho mil. <small>la lupa lo encuentra</small></li>
+<li>Son diez mil de diferencia. En veinte sesiones, doscientos mil pesos. <small>contador</small></li>
+<li>Pediles por escrito qué cláusula usaron para pagarte menos. <small>sobre</small></li>
+<li>Si no lo arreglan, reclamá en la Superintendencia de Servicios de Salud. <small>edificio</small></li>
+<li>Si es urgente para tu salud, no esperes un trámite: consultá a un abogado.</li>
+<li>¿Te pasa? Comentá plan.</li>
+</ol></details>
+<details class="guion"><summary><b>7.</b> Un voucher no es plata (vuelos)</summary><ol>
+<li>Te cancelaron el vuelo y te ofrecen un voucher. <small>el mail con un moño</small></li>
+<li>No lo aceptes todavía. Leé cuándo vence. <small>la lupa va a la letra chica</small></li>
+<li>Si canceló la aerolínea y no volaste, podés pedir la plata, por el mismo medio con que pagaste. <small>el billete vuelve</small></li>
+<li>Pedila por escrito y guardá los tickets de lo que gastaste esperando. <small>sobre y tickets</small></li>
+<li>¿Salías de Europa? Puede haber hasta seiscientos euros más. <small>contador</small></li>
+<li>Comentá vuelo y te digo por dónde empezar.</li>
+</ol></details>
+<details class="guion"><summary><b>8.</b> Once días sin internet (telefonía)</summary><ol>
+<li>Once días sin internet. <small>los días se tachan</small></li>
+<li>Y la factura vino completa. <small>la lupa encuentra el total</small></li>
+<li>Cuarenta y cinco mil por mes: esos once días son dieciséis mil quinientos. <small>contador</small></li>
+<li>Podés pedir que te los descuenten y una compensación. <small>ticket</small></li>
+<li>Reclamá cada corte y anotá el número. Si no contestan, ENACOM, gratis. <small>edificio</small></li>
+<li>¿Cuántos días estuviste sin servicio? Comentá internet.</li>
+</ol></details>
+<details class="guion"><summary><b>9.</b> El silencio del seguro (seguros)</summary><ol>
+<li>Tu seguro no te contesta. Eso puede jugar a tu favor. <small>teléfono en silencio</small></li>
+<li>Buscá el mail con el que mandaste el último papel que te pidieron. <small>la lupa lo encuentra</small></li>
+<li>Contá treinta días corridos. <small>calendario</small></li>
+<li>Si no te respondieron, la ley lo toma como aceptado. <small>sello</small></li>
+<li>Reclamá por escrito, con esa fecha. <small>sobre</small></li>
+<li>Y no te duermas: tenés un año para ir a juicio y los reclamos no siempre frenan ese plazo. <small>reloj</small></li>
+<li>¿Estás esperando? Comentá póliza.</li>
+</ol></details>
+<details class="guion"><summary><b>10.</b> Qué hacemos (para dejar fijado)</summary><ol>
+<li>Las empresas cuentan con una cosa: que te canses. <small>pila de papeles que crece</small></li>
+<li>Reclamar es gratis. Lo difícil es insistir. <small>la persona frente a la pila</small></li>
+<li>Vos nos contás qué pasó. <small>globo de mensaje</small></li>
+<li>Nosotros preparamos los textos y seguimos los plazos. Vos reclamás a tu nombre. <small>sobres y calendario</small></li>
+<li>Si no recuperás, no pagás. <small>billetera contenta</small></li>
+<li>Y nunca te vamos a pedir una clave. <small>candado</small></li>
+<li>¿Qué reclamo dejaste por la mitad?</li>
+</ol></details>
+<h3>Orden para arrancar</h3>
+<ul class="dots">
+<li><b>Semana 1:</b> el 10, fijado arriba, y después el 3, el 1 y el 2.</li>
+<li><b>Semana 2:</b> el 4, el 5, el 8 y otro ángulo de ARCA.</li>
+<li><b>Semana 3:</b> el 7, el 6, el 9 y otro ángulo del que mejor anduvo.</li>
+</ul>
+<div class="warn"><b>Qué mirar:</b> cuántas consultas trae cada video, no cuántas vistas. Y antes de publicar "comentá y te digo", tener listo el mensaje de respuesta.</div>
+</article>
+
 <!-- SKILLS -->
 <article class="topic" id="t-skills" data-g="El plan">
-<span class="tag">El plan · 2</span>
+<span class="tag">El plan · 3</span>
 <h2>Las primeras cinco skills</h2>
 <p class="lede">Cada nicho que funcione tres veces se convierte en una skill de Claude, para resolver los casos siguientes más rápido y sin olvidar pasos.</p>
 <div class="cards">
@@ -648,7 +787,7 @@ th{color:var(--mute);font-weight:600}
 
 <!-- VERIFICAR -->
 <article class="topic" id="t-verificar" data-g="El plan">
-<span class="tag">El plan · 3</span>
+<span class="tag">El plan · 4</span>
 <h2>Cuatro datos que faltan confirmar</h2>
 <ul class="todo" style="margin-top:26px">
 <li><span>Los pasos y el plazo de acreditación de la devolución de <a href="#arca">ARCA</a> en 2027.</span></li>
@@ -660,7 +799,7 @@ th{color:var(--mute);font-weight:600}
 
 <!-- FUENTES -->
 <article class="topic" id="t-fuentes" data-g="El plan">
-<span class="tag">El plan · 4</span>
+<span class="tag">El plan · 5</span>
 <h2>Fuentes</h2>
 <p class="lede">Consultadas el 21 de diciembre de 2026, en su mayoría a través de resultados de búsqueda. Antes de usar un dato con un cliente, conviene leerlo en la fuente oficial.</p>
 <div class="cards">
@@ -685,7 +824,7 @@ th{color:var(--mute);font-weight:600}
 
 <script>
 {
-const order=['modelo','escalera','reglas','pruebas','plazos','ranking','arca','bancos','luz','compras','prepagas','vuelos','telefonia','seguros','boletas','practica','skills','verificar','fuentes'];
+const order=['modelo','escalera','reglas','pruebas','plazos','ranking','arca','bancos','luz','compras','prepagas','vuelos','telefonia','seguros','boletas','practica','videos','skills','verificar','fuentes'];
 const KEY='mapa-reclamos-aprendidos';
 let done=new Set();
 try{done=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}

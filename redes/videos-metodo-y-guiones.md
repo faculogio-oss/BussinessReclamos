@@ -1,126 +1,148 @@
 # Videos: método y guiones
 
-22 de diciembre de 2026. El formato es una propuesta: se ajusta cuando el usuario muestre sus videos de ejemplo.
+24 de diciembre de 2026. Segunda versión: **la voz cuenta y la pantalla dibuja**. El usuario aprobó el formato y pidió menos texto, más gráfico y voz.
 
 ## El formato: habla el papel
 
-El usuario no aparece en cámara. El protagonista es **un papel que la persona tiene en su casa**: un resumen, una boleta, una póliza o un mail. Un marcador señala la línea donde está la plata.
+El usuario no aparece en cámara. El protagonista es **un papel que la persona tiene en su casa**: un resumen, una boleta, una póliza o un mail. Alrededor hay personajes simples: la persona, el banco que se pone nervioso, la plata que se va volando.
 
-Funciona para todos los nichos, se reconoce sin ver el nombre de la cuenta y hace que la persona vaya a buscar su propio papel.
+- **La voz** explica todo. Si se apaga la pantalla, se entiende igual.
+- **La pantalla** muestra la acción. Nunca escribe la frase que se está escuchando.
+- **El texto** es un número o hasta tres palabras por escena.
+- **Los subtítulos**, si se quieren para quien mira sin sonido, se activan en TikTok o Instagram al subir el video.
 
 ## La estructura
 
 | Parte | Segundos | Qué hace |
 | --- | --- | --- |
-| Gancho | 0 a 3 | Una orden o una pregunta concreta, con el papel ya en pantalla |
-| Hallazgo | 3 a 7 | El marcador señala la línea |
-| La cuenta | 7 a 12 | Cuánta plata es |
-| El derecho | 12 a 17 | Una regla, en una frase |
-| Los pasos | 17 a 23 | Tres, no más |
-| Cierre | 23 a 28 | Comentar una palabra |
+| Gancho | 0 a 3 | Una orden o una pregunta, con el papel ya en pantalla |
+| Hallazgo | 3 a 6 | Aparece la línea donde está la plata |
+| La cuenta | 6 a 13 | Cuánta plata es |
+| El derecho | 13 a 17 | Una regla, en una frase |
+| Los pasos | 17 a 27 | Dos o tres, no más |
+| Cierre | 27 a 32 | Comentar una palabra |
 
 ## Reglas para escribir
 
 1. **Una sola idea por video.** Si hay dos, son dos videos.
 2. **El gancho habla del papel de la persona,** no de nosotros.
-3. **Se entiende sin sonido.**
+3. **Se escribe como se habla.** Frases cortas. Si al leerla en voz alta te trabás, se cambia.
 4. **"Puede corresponderte",** nunca "te garantizo".
-5. **Un dato que cambia el caso va adentro del video,** no escondido. Ejemplo: "si subió la tarifa, no es un error".
+5. **El dato que cambia el caso va adentro del video.** Ejemplo: "si subió la tarifa, no es un error".
 6. **Los montos inventados llevan "Ejemplo ilustrativo".**
 7. **Sin logos ni nombres de empresas, sin testimonios inventados.**
 8. **Cada dato sale del manual.** Si no está ahí, primero se verifica.
 
-## Los guiones
+## La voz
 
-Producidos: 1, 2 y 3. Los demás están listos para pasar al generador.
+| Opción | A favor | En contra |
+| --- | --- | --- |
+| **Tu voz, con el celular (recomendada)** | Gratis, argentina y con confianza: es la misma persona que después atiende por WhatsApp | Hay que grabar un minuto por video |
+| Voz artificial paga, como ElevenLabs | No grabás nada. El plan Starter cuesta unos 6 dólares por mes y permite uso comercial | Suena menos cercana. Puede llevar etiqueta de IA |
+| Voz de Windows | Ya está instalada | Es mexicana y suena a robot: solo sirve para probar tiempos |
+
+### Cómo grabar
+
+1. En un lugar silencioso, con el celular a un palmo de la boca. Sirve la grabadora o un audio de WhatsApp.
+2. **Leer las frases en orden, con dos segundos de silencio entre una y otra** y sin pausas largas adentro de cada frase.
+3. Hablar como si se lo contaras a un amigo. Si te equivocás, empezá de nuevo la grabación.
+4. Mandarle el archivo a Claude. El generador corta las frases, empareja el volumen y acomoda los dibujos a tu ritmo.
+
+## Las locuciones
+
+Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El video 1 está producido con voz de prueba; el 2 y el 3 existen en la versión anterior, con texto y sin voz.
 
 ### 1. El seguro que no pediste (bancos)
-- **Gancho:** "Buscá esta palabra en tu resumen."
-- **Hallazgo:** "Seguro. ¿Vos lo pediste?"
-- **Cuenta:** $9.400 por mes × 9 meses = $84.600.
-- **Derecho:** "El banco tiene que mostrar que lo aceptaste. ¿No puede? Reclamá que te lo devuelva."
-- **Pasos:** baja y devolución por escrito · número de reclamo · 10 días hábiles sin solución, al BCRA.
-- **Comentario:** SEGURO
+1. Agarrá el resumen de tu tarjeta y buscá esta palabra: seguro. *(una lupa recorre el papel y encuentra la línea)*
+2. ¿Vos lo pediste? *(cara de sorpresa)*
+3. Son nueve mil cuatrocientos pesos por mes. *(un billete se va volando de la billetera)*
+4. En nueve meses te sacaron ochenta y cuatro mil seiscientos. *(calendario y contador)*
+5. El que tiene que demostrar que lo aceptaste es el banco. No vos. *(el banco transpira, contrato sin firma)*
+6. Pedile la baja y la devolución, por escrito. Y guardá el número de reclamo. *(sobre y ticket)*
+7. ¿Diez días hábiles sin solución? Reclamá gratis en el Banco Central. *(los días se tachan)*
+8. Si lo encontrás, comentá seguro, y te digo cómo reclamarlo.
 
 ### 2. La boleta carísima (boletas excesivas)
-- **Gancho:** "¿La luz te vino carísima? No mires el total."
-- **Hallazgo:** "Mirá este número: los kWh."
-- **Cuenta:** promedio 400, boleta 1.150, línea del 75 %.
-- **Derecho:** "Si pasa esa línea, la ley presume un error."
-- **Pasos:** foto al medidor · reclamo con número · ente regulador.
-- **Aclaración:** si subió la tarifa y no el consumo, no es un error.
-- **Comentario:** BOLETA
+1. ¿Te vino carísima la luz? No mires el total. *(una mano tapa el total)*
+2. Mirá los kilovatios hora. Eso es lo que gastaste. *(la lupa los encuentra)*
+3. Compará con los mismos meses de los dos años anteriores. *(barras)*
+4. Si te facturan más de un setenta y cinco por ciento arriba de ese promedio, la ley presume que hay un error. *(la barra rompe la línea)*
+5. Y es la empresa la que tiene que probar que lo gastaste. *(la empresa transpira)*
+6. Sacale una foto al medidor y reclamá, con número. *(foto y ticket)*
+7. Ojo: si subió la tarifa y no el consumo, no es un error.
+8. ¿Se te disparó? Comentá boleta y lo miramos.
 
-### 3. El 30 % que puede volver (ARCA)
-- **Gancho:** "¿Compraste en dólares en 2026?"
-- **Hallazgo:** la línea "Percepción 30 %".
-- **Cuenta:** $500.000 en compras, $150.000 para pedir.
-- **Es para vos si:** pagaste en pesos · no estás en Ganancias · tampoco en Bienes Personales.
-- **Derecho:** "Se pide desde el 1 de enero. Tu clave fiscal no se la des a nadie."
-- **Comentario:** DÓLAR
-- **Publicar antes del 1 de enero.**
+### 3. El treinta por ciento que puede volver (ARCA)
+1. ¿Compraste en dólares con la tarjeta en 2026? *(paquetes, avión, streaming)*
+2. Buscá esta línea en el resumen: percepción, treinta por ciento. *(la lupa la encuentra)*
+3. Si compraste por quinientos mil pesos, son ciento cincuenta mil. *(contador)*
+4. Y puede volver a vos. *(el billete vuelve a la billetera)*
+5. Es para quien pagó en pesos y no está inscripto ni en Ganancias ni en Bienes Personales. *(tres tildes)*
+6. Se pide desde el primero de enero, en la página de ARCA. *(calendario)*
+7. Lo hacés vos, con tu clave. No se la des a nadie. *(candado)*
+8. Guardá tus resúmenes y comentá dólar: en enero te paso los pasos.
+
+**Publicar antes del 1 de enero.**
 
 ### 4. No tires esa heladera (luz)
-- **Papel:** una nota pegada en la heladera: "TIRAR".
-- **Gancho:** "¿Se te quemó algo cuando volvió la luz? No lo tires."
-- **Hallazgo:** el marcador tacha TIRAR y escribe PRUEBA.
-- **Derecho:** "La distribuidora puede tener que repararlo o pagarlo."
-- **Pasos:** fotos y número de reclamo del corte · informe de un técnico · reclamo por daños.
-- **Giro:** "¿Estuviste 15 horas seguidas sin luz? Ese es otro reclamo." Vale para Edenor y Edesur.
-- **Comentario:** CORTE
+1. ¿Se te quemó la heladera cuando volvió la luz? No la tires. *(una mano la frena camino a la basura)*
+2. Esa heladera es tu prueba. *(sello PRUEBA)*
+3. La distribuidora puede tener que repararla o pagártela. *(la empresa transpira)*
+4. Sacale fotos, pedile un informe a un técnico y guardá el número de reclamo del corte. *(tres objetos)*
+5. Y si estuviste quince horas seguidas sin luz, con Edenor o Edesur, ese es otro reclamo. *(reloj)*
+6. ¿Te pasó? Comentá corte.
 
 ### 5. "Sin la caja no hay cambio" (compras)
-- **Papel:** el ticket de compra con el sello "NO SE ACEPTAN DEVOLUCIONES".
-- **Gancho:** "Compraste por internet. ¿Te dijeron esto?"
-- **Hallazgo:** el marcador va a la fecha de entrega.
-- **Derecho:** "Tenés 10 días corridos para arrepentirte, sin dar explicaciones."
-- **Pasos:** usá el botón de arrepentimiento · guardá el código · poné el producto a disposición.
-- **Aclaración:** hay excepciones, como los productos perecederos.
-- **Comentario:** DEVOLVER
+1. Compraste por internet y te arrepentiste. *(caja recién abierta)*
+2. Te dicen: no hacemos devoluciones. *(cartel)*
+3. Mirá la fecha en que te llegó. *(la lupa va a la fecha)*
+4. Tenés diez días corridos para devolverlo, sin dar explicaciones. *(los días se cuentan)*
+5. Buscá el botón de arrepentimiento en la página y guardá el código. *(botón y ticket)*
+6. Hay excepciones, como los productos que se echan a perder.
+7. ¿No te lo aceptan? Comentá devolver.
 
 ### 6. El reintegro incompleto (prepagas)
-- **Papel:** la liquidación: "Reintegro: $8.000".
-- **Gancho:** "¿Tu prepaga te devolvió menos? Pedile una sola cosa."
-- **Hallazgo:** al lado aparece el plan: "Hasta $18.000 por sesión".
-- **Cuenta:** $10.000 × 20 sesiones = $200.000.
-- **Derecho:** "Que te digan por escrito qué cláusula usaron."
-- **Pasos:** buscá el tope en tu plan · reclamá por escrito · Superintendencia de Servicios de Salud.
-- **Aclaración:** si es urgente para tu salud, no esperes un trámite: consultá a un abogado.
-- **Comentario:** PLAN
+1. Pagaste la sesión y tu prepaga te devolvió ocho mil. *(moneda chiquita)*
+2. Ahora buscá tu plan. Dice: hasta dieciocho mil. *(la lupa lo encuentra)*
+3. Son diez mil de diferencia. En veinte sesiones, doscientos mil pesos. *(contador)*
+4. Pediles por escrito qué cláusula usaron para pagarte menos. *(sobre)*
+5. Si no lo arreglan, reclamá en la Superintendencia de Servicios de Salud. *(edificio)*
+6. Si es urgente para tu salud, no esperes un trámite: consultá a un abogado.
+7. ¿Te pasa? Comentá plan.
 
 ### 7. Un voucher no es plata (vuelos)
-- **Papel:** el mail de la aerolínea: "Te regalamos un voucher".
-- **Gancho:** "¿Te cancelaron el vuelo? No aceptes esto todavía."
-- **Hallazgo:** el marcador va a la letra chica: "Vence en 6 meses".
-- **Derecho:** "Si canceló la aerolínea y no volaste, podés pedir la plata por el mismo medio de pago."
-- **Pasos:** pedilo por escrito · guardá tickets de comida · reclamo en ANAC.
-- **Giro:** "¿Salías de Europa? Puede haber hasta 600 euros más."
-- **Comentario:** VUELO
+1. Te cancelaron el vuelo y te ofrecen un voucher. *(el mail con un moño)*
+2. No lo aceptes todavía. Leé cuándo vence. *(la lupa va a la letra chica)*
+3. Si canceló la aerolínea y no volaste, podés pedir la plata, por el mismo medio con que pagaste. *(el billete vuelve)*
+4. Pedila por escrito y guardá los tickets de lo que gastaste esperando. *(sobre y tickets)*
+5. ¿Salías de Europa? Puede haber hasta seiscientos euros más. *(contador)*
+6. Comentá vuelo y te digo por dónde empezar.
 
 ### 8. Once días sin internet (telefonía)
-- **Papel:** la factura de internet: "Mes completo: $45.000".
-- **Gancho:** "Te quedaste sin internet. Te cobraron el mes entero."
-- **Cuenta:** $45.000 ÷ 30 × 11 días = $16.500.
-- **Derecho:** "La norma reconoce una compensación. El monto lo pedís vos y se discute."
-- **Pasos:** número de reclamo por cada corte · pedí los días en pesos · ENACOM, gratis.
-- **Comentario:** INTERNET
+1. Once días sin internet. *(los días se tachan)*
+2. Y la factura vino completa. *(la lupa encuentra el total)*
+3. Cuarenta y cinco mil por mes: esos once días son dieciséis mil quinientos. *(contador)*
+4. Podés pedir que te los descuenten y una compensación. *(ticket)*
+5. Reclamá cada corte y anotá el número. Si no contestan, ENACOM, gratis. *(edificio)*
+6. ¿Cuántos días estuviste sin servicio? Comentá internet.
 
 ### 9. El silencio del seguro (seguros)
-- **Papel:** un calendario con 30 días que se tachan.
-- **Gancho:** "Tu seguro no te contesta. Eso puede jugar a tu favor."
-- **Hallazgo:** el marcador rodea el día 30.
-- **Derecho:** "Entregaste todo lo que pidieron y pasaron 30 días sin respuesta: la ley lo toma como aceptación."
-- **Pasos:** buscá el mail con el que entregaste los papeles · contá 30 días corridos · reclamá por escrito.
-- **Aclaración:** tenés un año para ir a juicio y los reclamos administrativos no siempre lo frenan.
-- **Comentario:** PÓLIZA
+1. Tu seguro no te contesta. Eso puede jugar a tu favor. *(teléfono en silencio)*
+2. Buscá el mail con el que mandaste el último papel que te pidieron. *(la lupa lo encuentra)*
+3. Contá treinta días corridos. *(calendario)*
+4. Si no te respondieron, la ley lo toma como aceptado. *(sello)*
+5. Reclamá por escrito, con esa fecha. *(sobre)*
+6. Y no te duermas: tenés un año para ir a juicio y los reclamos no siempre frenan ese plazo. *(reloj)*
+7. ¿Estás esperando? Comentá póliza.
 
-### 10. Qué hacemos (presentación, para dejar fijado)
-- **Papel:** una pila de papeles que crece.
-- **Gancho:** "Las empresas cuentan con una cosa: que te canses."
-- **Desarrollo:** "Reclamar es gratis. Lo difícil es insistir."
-- **Cómo funciona:** nos contás qué pasó · preparamos los textos y seguimos los plazos · vos reclamás a tu nombre.
-- **Derecho:** "Si no recuperás, no pagás. Y nunca te vamos a pedir una clave."
-- **Cierre:** "¿Qué reclamo dejaste por la mitad?"
+### 10. Qué hacemos (para dejar fijado)
+1. Las empresas cuentan con una cosa: que te canses. *(pila de papeles que crece)*
+2. Reclamar es gratis. Lo difícil es insistir. *(la persona frente a la pila)*
+3. Vos nos contás qué pasó. *(globo de mensaje)*
+4. Nosotros preparamos los textos y seguimos los plazos. Vos reclamás a tu nombre. *(sobres y calendario)*
+5. Si no recuperás, no pagás. *(billetera contenta)*
+6. Y nunca te vamos a pedir una clave. *(candado)*
+7. ¿Qué reclamo dejaste por la mitad?
 
 ## De un tema salen cinco videos
 
@@ -129,12 +151,14 @@ Producidos: 1, 2 y 3. Los demás están listos para pasar al generador.
 | La línea del papel | "Buscá esta palabra en tu resumen" |
 | La frase que te dicen | "'Eso lo aceptaste por teléfono'. Contestá esto" |
 | El error propio | "No cierres la cuenta antes de hacer esto" |
-| La cuenta | "Lo que te sacan $9.400 a la vez" |
+| La cuenta | "Lo que te sacan de a nueve mil pesos" |
 | El caso | Un caso real, con permiso escrito y sin datos |
 
 Son 9 nichos y 5 ángulos: **45 videos** antes de repetir.
 
 ## Orden para arrancar
+
+Primero se dejan bien los primeros videos; después el usuario crea las cuentas y se empieza a subir.
 
 | Semana | Videos |
 | --- | --- |
@@ -148,14 +172,16 @@ Son 9 nichos y 5 ángulos: **45 videos** antes de repetir.
 
 ## Cómo se produce un video
 
-El guion se escribe en `redes/maquina/guiones/nombre.json` y se produce con:
+1. El guion se escribe en `redes/maquina/guiones/nombre.json`: cada escena tiene su frase (`voz`) y sus dibujos. Los movimientos se atan a una palabra de la frase, así siguen a la voz.
+2. La grabación se guarda como `redes/maquina/voces/nombre.m4a` (también sirve ogg, opus, mp3 o wav). Si no hay, se genera una voz de prueba con `voz-provisoria.ps1`.
+3. Se produce con:
 
 ```
 bash redes/maquina/producir.sh nombre
 ```
 
-El video queda en `redes/videos/`, vertical, en 1080 × 1920. Usa Microsoft Edge y Git Bash, sin instalar nada más. `HOJA=1` adelante del comando hace solo una imagen con 12 momentos, para revisar antes.
+El video queda en `redes/videos/`, vertical, en 1080 × 1920. `HOJA=1` adelante del comando hace solo una imagen con 12 momentos, para revisar antes.
 
-Los videos no se suben a GitHub porque pesan mucho: se vuelven a producir desde el guion.
+Los videos y las voces no se suben a GitHub: los videos pesan mucho y la voz es un dato personal en un repo público. Para producir en la otra PC hay que copiar la grabación.
 
-**Límite actual:** no tienen voz. Las voces de Windows suenan a robot. La mejor opción es la voz del usuario, grabada con el celular.
+Los dibujos disponibles están en `redes/maquina/dibujos.js`: papel, lupa, billete, billetera, calendario, contador, banco, contrato, sobre, ticket, días, cara, signo, texto y comentario. Para otros nichos faltan algunos, como la heladera, el medidor o el candado.

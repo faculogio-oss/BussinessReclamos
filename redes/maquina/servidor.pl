@@ -2,7 +2,7 @@
 use strict;use IO::Socket::INET;$|=1;my($port,$out)=@ARGV;
 my $s=IO::Socket::INET->new(LocalAddr=>'127.0.0.1',LocalPort=>$port,Listen=>10,ReuseAddr=>1) or die "puerto: $!";
 $SIG{ALRM}=sub{print "ERROR sin respuesta en 10 minutos\n";exit 1};alarm 600;
-my %t=(html=>'text/html; charset=utf-8',js=>'text/javascript; charset=utf-8',json=>'application/json; charset=utf-8');
+my %t=(html=>'text/html; charset=utf-8',js=>'text/javascript; charset=utf-8',json=>'application/json; charset=utf-8',wav=>'audio/wav',m4a=>'audio/mp4',ogg=>'audio/ogg',mp3=>'audio/mpeg');
 while(my $c=$s->accept){binmode $c;my $l=<$c>;next unless $l;my($m,$p)=split ' ',$l;my $n=0;while(my $h=<$c>){$n=$1 if $h=~/^content-length:\s*(\d+)/i;last if $h=~/^\r?\n$/}
  my $b='';while(length($b)<$n){my $r=read($c,$b,$n-length($b),length($b));last unless $r}
  if($m eq 'POST'){print $c "HTTP/1.1 200 OK\r\nContent-Length: 0\r\nConnection: close\r\n\r\n";close $c;

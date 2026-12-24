@@ -112,12 +112,12 @@ function cuadro(c,g,T){
   let a=0,i=0;while(i<g.escenas.length-1&&T>=a+g.escenas[i].dur){a+=g.escenas[i].dur;i++}
   const s=g.escenas[i],t=T-a,p=i?io(t/.24):1;c.globalAlpha=1;
   if(p<1){const o=g.escenas[i-1];esc[o.tipo](c,o,o.dur);c.save();c.translate(0,(1-p)*H);esc[s.tipo](c,s,t);c.restore()}else esc[s.tipo](c,s,t);
-  if(g.nota){c.globalAlpha=.75;c.font=F(32,400);c.textAlign='left';const cl2=['papel','cierre','pasos'].includes(s.tipo)||(s.tipo==='frase'&&s.fondo!=='azul');c.fillStyle=cl2?C.n:C.w;c.fillText(g.nota,X,170);c.globalAlpha=1}
+  if(g.nota){c.globalAlpha=.75;c.font=F(32,400);c.textAlign='left';const cl2=['papel','cierre','pasos'].includes(s.tipo)||(['frase','dibujo'].includes(s.tipo)&&s.fondo!=='azul');c.fillStyle=cl2?C.n:C.w;c.fillText(g.nota,X,170);c.globalAlpha=1}
 }
 
 // Sonido hecho por código: base suave y efectos en cada golpe visual
 async function sonido(g){
-  const D=total(g),a=new OfflineAudioContext(2,Math.ceil(D*48000),48000),m=a.createGain();m.gain.value=.8;const lim=a.createDynamicsCompressor();m.connect(lim);lim.connect(a.destination);
+  const D=total(g),a=new OfflineAudioContext(2,Math.ceil(D*48000),48000),m=a.createGain(),hv=g.escenas.some(s=>s._a);m.gain.value=hv?.3:.8;const lim=a.createDynamicsCompressor();m.connect(lim);{let q=0;for(const s of g.escenas){if(s._a){const b=a.createBuffer(1,s._a.length,48000);b.copyToChannel(s._a,0);const v=a.createBufferSource();v.buffer=b;v.connect(lim);v.start(q+s._lead)}q+=s.dur}}lim.connect(a.destination);
   const nb=a.createBuffer(1,48000,48000),nd=nb.getChannelData(0);let sd=7;for(let i=0;i<48000;i++){sd=(sd*16807)%2147483647;nd[i]=sd/1073741823-1}
   const osc=(f,t,d,v,ty='sine',f2)=>{if(t>=D)return;const o=a.createOscillator(),q=a.createGain();o.type=ty;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);q.gain.setValueAtTime(0,t);q.gain.linearRampToValueAtTime(v,t+.006);q.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(q).connect(m);o.start(t);o.stop(t+d+.02)};
   const ruido=(t,d,v,f,f2,ty='bandpass')=>{if(t<0||t>=D)return;const s=a.createBufferSource(),b=a.createBiquadFilter(),q=a.createGain();s.buffer=nb;s.loop=true;b.type=ty;b.Q.value=.9;b.frequency.setValueAtTime(f,t);b.frequency.exponentialRampToValueAtTime(f2,t+d);q.gain.setValueAtTime(.0001,t);q.gain.exponentialRampToValueAtTime(v,t+d*.4);q.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(b).connect(q).connect(m);s.start(t);s.stop(t+d+.02)};
@@ -129,6 +129,7 @@ async function sonido(g){
     if(s.tipo==='cuenta'){s.renglones.forEach((_,k)=>golpe(t0+.45+k*.5));const at=t0+.55+s.renglones.length*.5;for(let k=0;k<14;k++)osc(900+k*28,at+k*.06,.04,.08,'square');campana(at+.92)}
     if(s.tipo==='barras'){s.barras.forEach((_,k)=>osc(160+k*60,t0+.4+k*.6,.6,.2,'triangle',300+k*300));golpe(t0+2.1)}
     if(s.tipo==='pasos')s.pasos.forEach((_,k)=>{pop(t0+.5+k*(s.cada||1.15))});
+    if(s.tipo==='dibujo')for(const o of s.objetos){if(o._en>.05)pop(t0+o._en);if(o._ev.marca!=null)ruido(t0+o._ev.marca,.34,.6,2600,4200);if(o.d==='numero')campana(t0+o._ev.cuenta+(o.dur||1.2));if(o.d==='calendario')for(let k=1;k<o.hasta;k++)ruido(t0+o._ev.cuenta+k*(o.dur||2)/(o.hasta-1),.07,.5,2400,1200);if(o.d==='dias')for(let k=0;k<(o.n||10);k++)ruido(t0+o._ev.cuenta+k*(o.dur||1.5)/(o.n||10),.07,.5,3000,1800)}
     if(s.tipo==='frase')golpe(t0+.06);
     if(s.tipo==='cierre'){golpe(t0+.05);pop(t0+.9);for(let k=0;k<s.palabra.length;k++)ruido(t0+1.3+k*.7/s.palabra.length,.03,.35,3000,2500);campana(t0+2.05)}
     t0+=s.dur});
