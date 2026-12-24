@@ -15,6 +15,8 @@ Dice qué conseguimos (que la plata vuelva) sin atarnos a un rubro: sirve para b
 
 Consultado el 22/12/2026. "Sin cuenta" quiere decir que TikTok no muestra un perfil con ese usuario; la confirmación llega al registrarlo. **Falta comprobar** Instagram (no deja consultar sin iniciar sesión) y la marca en el INPI.
 
+> **Actualizado el 24/12/2026:** la foto es ahora el héroe de la lupa. Foto, descripción, portadas y textos vigentes de Instagram: [instagram/paquete-instagram.md](instagram/paquete-instagram.md).
+
 ## Datos para copiar
 
 | Campo | Instagram | TikTok |
@@ -22,7 +24,7 @@ Consultado el 22/12/2026. "Sin cuenta" quiere decir que TikTok no muestra un per
 | Usuario | `platadevuelta` | `platadevuelta` |
 | Si está ocupado | `platadevuelta.ar`, después `platadevueltaok` | El mismo que en Instagram |
 | Nombre | Plata de Vuelta \| Reclamos | Plata de Vuelta |
-| Foto | `foto-perfil.png` | `foto-perfil.png` |
+| Foto | `instagram/foto-perfil.jpg` | `instagram/foto-perfil.jpg` |
 
 **Descripción de Instagram** (máximo 150 caracteres):
 

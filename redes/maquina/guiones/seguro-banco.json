@@ -4,9 +4,8 @@
  {"d":"billete","x":330,"y":1040,"s":0.8,"alas":true,"entra":"ya","mov":[{"en":"se va","x":820,"y":480,"r":0.2,"dur":1.1},{"en":"vamos","x":1350,"y":200,"dur":0.9}]},
  {"d":"heroe","x":560,"y":830,"s":1.15,"en":"todos","entra":"cae","ev":{"senala":"vamos","feliz":"vamos"},"mov":[{"en":"buscarla","x":620,"dur":0.4}]}]},
 {"tipo":"dibujo","voz":"Agarrá el resumen de tu tarjeta y buscá esta palabra: seguro.","aire":1.0,"objetos":[
- {"d":"papel","x":600,"y":740,"s":1.05,"r":-0.03,"entra":"sube","en":0,"texto":"SEGURO","monto":"$9.400","ev":{"marca":"seguro"}},
- {"d":"heroe","x":240,"y":1230,"s":0.8,"mira":1,"entra":"izq","en":0.2,"ev":{"senala":"buscá"}},
- {"d":"lupa","x":820,"y":420,"s":0.8,"en":0.5,"quieto":true,"mov":[{"en":"tarjeta","x":420,"y":560,"dur":0.8},{"en":"esta palabra","x":890,"y":1000,"dur":0.7}]}]},
+ {"d":"papel","x":715,"y":800,"s":0.95,"r":-0.03,"entra":"sube","en":0,"texto":"SEGURO","monto":"$9.400","ev":{"marca":"seguro"}},
+ {"d":"heroe","x":168,"y":620,"s":0.8,"mira":1,"entra":"izq","en":0.2,"ev":{"senala":"buscá","sorpresa":"seguro"},"mov":[{"en":"tarjeta","y":1190,"dur":0.8},{"en":"esta palabra","y":950,"dur":0.6}]}]},
 {"tipo":"dibujo","voz":"¿Vos lo pediste?","aire":0.7,"objetos":[
  {"d":"cara","y":1000,"s":1.5,"entra":"ya","ropa":"#2FB67C","ev":{"sorpresa":"pediste"}},
  {"d":"signo","x":250,"y":520,"r":-0.2,"en":"pediste","tam":380},{"d":"signo","x":830,"y":500,"en":1.1,"tam":300}]},

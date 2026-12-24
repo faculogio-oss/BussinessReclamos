@@ -1,7 +1,35 @@
 {"nota":"Ejemplo ilustrativo","escenas":[
-{"tipo":"papel","dur":6.6,"titulo":"RESUMEN DE TARJETA","sub":"Compras en dólares","filas":[["TIENDA ONLINE","US$ 60"],["STREAMING","US$ 12"],["PERCEPCIÓN 30 %","$32.400"],["PASAJE","US$ 310"],["PERCEPCIÓN 30 %","$139.500"]],"marca":{"fila":2,"en":2.5},
- "textos":[{"en":0,"t":"¿Compraste en *dólares* en 2026?"},{"en":2.6,"t":"Buscá *esta línea*","tam":150},{"en":4.5,"t":"Esa plata *puede volver*","tam":130}]},
-{"tipo":"cuenta","dur":4.6,"t":"Sumá *todo el año*","renglones":[["$500.000","en compras afuera"],["30 %","de percepción"]],"total":150000,"pie":"para pedirle a ARCA"},
-{"tipo":"pasos","dur":6.4,"cada":1.6,"vinetas":true,"t":"Es para vos *si...*","pasos":["Pagaste la tarjeta *en pesos*","No estás inscripto en *Ganancias*","Tampoco en *Bienes Personales*"]},
-{"tipo":"frase","dur":5.6,"fondo":"azul","textos":[{"en":0,"t":"Se pide desde el *1 de enero*, en la web de ARCA"},{"en":2.9,"t":"Con tu clave fiscal. *No se la des a nadie*"}]},
-{"tipo":"cierre","dur":4.4,"t":"Guardá tus *resúmenes de 2026*","palabra":"DÓLAR","pie":"Comentá y te paso|los pasos en enero"}]}
+{"tipo":"dibujo","voz":"¿Compraste en dólares con la tarjeta en 2026?","aire":0.5,"objetos":[
+ {"d":"paquete","x":250,"y":470,"s":0.95,"entra":"cae","en":0},
+ {"d":"avion","x":760,"y":420,"s":0.95,"r":-0.12,"entra":"izq","en":"dólares"},
+ {"d":"pantalla","x":770,"y":860,"s":0.8,"en":"tarjeta"},
+ {"d":"heroe","x":330,"y":1120,"s":1.15,"mira":1,"entra":"ya","ev":{"senala":"dólares"}}]},
+{"tipo":"dibujo","voz":"Buscá esta línea en el resumen: percepción, treinta por ciento.","aire":0.7,"objetos":[
+ {"d":"papel","x":715,"y":800,"s":0.95,"r":-0.03,"entra":"sube","en":0,"texto":"PERCEP. 30 %","monto":"$32.400","tz":50,"ev":{"marca":"percepción"}},
+ {"d":"heroe","x":168,"y":620,"s":0.8,"mira":1,"entra":"izq","en":0.2,"ev":{"senala":"línea","sorpresa":"percepción"},"mov":[{"en":"línea","y":1190,"dur":0.8},{"en":"resumen","y":950,"dur":0.6}]}]},
+{"tipo":"dibujo","fondo":"azul","voz":"Si compraste por quinientos mil pesos, son ciento cincuenta mil.","aire":0.7,"objetos":[
+ {"d":"texto","t":"$500.000","y":440,"tam":170,"en":"quinientos","fin":"ciento"},
+ {"d":"numero","y":450,"desde":0,"hasta":150000,"en":"ciento","dur":1.1,"ev":{"cuenta":"ciento"}},
+ {"d":"paquete","x":770,"y":1230,"s":0.95,"entra":"ya"},
+ {"d":"pantalla","x":780,"y":920,"s":0.75,"entra":"ya"},
+ {"d":"heroe","x":300,"y":1100,"s":1.0,"mira":1,"entra":"ya","ev":{"sorpresa":"ciento"}}]},
+{"tipo":"dibujo","voz":"Y puede volver a vos.","aire":0.9,"objetos":[
+ {"d":"billetera","x":700,"y":1230,"s":1.05,"entra":"ya"},
+ {"d":"heroe","x":290,"y":1080,"s":0.95,"mira":1,"entra":"ya","ev":{"senala":"puede","feliz":"volver"}},
+ {"d":"billete","x":950,"y":330,"s":0.9,"alas":true,"r":0.2,"entra":"der","en":0,"fin":2.0,"mov":[{"en":"puede","x":700,"y":1040,"r":0,"s":0.7,"dur":1.2,"arco":120}]}]},
+{"tipo":"dibujo","fondo":"blanco","voz":"Es para quien pagó en pesos y no está inscripto ni en Ganancias ni en Bienes Personales.","aire":0.5,"objetos":[
+ {"d":"requisito","si":true,"t":"Pagó en pesos","y":400,"en":"pagó"},
+ {"d":"requisito","t":"Ganancias","y":610,"en":"ganancias"},
+ {"d":"requisito","t":"Bienes Personales","tam":66,"y":820,"en":"bienes"},
+ {"d":"heroe","y":1290,"s":0.85,"entra":"ya"}]},
+{"tipo":"dibujo","fondo":"blanco","voz":"Se pide desde el primero de enero, en la página de ARCA.","aire":0.4,"objetos":[
+ {"d":"calendario","x":300,"y":560,"s":0.95,"rotulo":"ENERO","hasta":1,"en":"primero"},
+ {"d":"banco","x":740,"y":900,"s":0.85,"rotulo":"ARCA","serio":true,"color":"#FFD02E","en":"página","entra":"der"},
+ {"d":"heroe","x":280,"y":1180,"s":0.85,"mira":1,"entra":"ya","ev":{"senala":"página"}}]},
+{"tipo":"dibujo","voz":"Lo hacés vos, con tu clave. No se la des a nadie.","aire":0.6,"objetos":[
+ {"d":"candado","x":620,"y":640,"s":1.15,"en":"clave","ev":{"cierra":"no se"}},
+ {"d":"mano","x":1300,"y":740,"s":0.8,"entra":"ya","quieto":true,"mov":[{"en":"clave","x":960,"dur":0.6},{"en":"nadie","x":1500,"dur":0.4}]},
+ {"d":"heroe","x":310,"y":1190,"s":0.95,"mira":1,"entra":"ya","ev":{"enojo":"no se","senala":"no se"}}]},
+{"tipo":"dibujo","voz":"Comentá dólar, y en enero te envío los pasos.","aire":0.9,"objetos":[
+ {"d":"heroe","y":760,"s":1.35,"entra":"ya","gesto":"feliz","ev":{"alegria":"te envío"}},
+ {"d":"comentario","y":1400,"t":"DÓLAR","en":0.15,"ev":{"escribe":"dólar"}}]}]}

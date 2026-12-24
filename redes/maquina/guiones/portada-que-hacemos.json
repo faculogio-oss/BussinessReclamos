@@ -1,0 +1,1 @@
+{"escenas":[{"tipo":"dibujo","fondo":"amarillo","dur":4,"objetos":[{"d":"texto","t":"NO REGALES","y":470,"tam":140,"color":"n","_en":-1},{"d":"texto","t":"TU PLATA","y":650,"tam":140,"color":"n","_en":-1},{"d":"heroe","x":540,"y":1230,"s":1.25,"_en":-1,"gesto":"feliz","_ev":{"alegria":-1}}]}]}

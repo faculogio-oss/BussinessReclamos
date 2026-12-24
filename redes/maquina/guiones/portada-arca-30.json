@@ -1,0 +1,1 @@
+{"escenas":[{"tipo":"dibujo","fondo":"azul","dur":4,"objetos":[{"d":"texto","t":"¿COMPRASTE","y":470,"tam":135,"color":"y","_en":-1},{"d":"texto","t":"EN DÓLARES?","y":650,"tam":135,"color":"y","_en":-1},{"d":"paquete","x":800,"y":1270,"s":0.95,"_en":-1},{"d":"heroe","x":360,"y":1220,"s":1.2,"mira":1,"_en":-1,"gesto":"feliz","_ev":{}}]}]}

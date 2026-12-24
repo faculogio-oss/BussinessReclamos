@@ -34,4 +34,4 @@ Las cifras de TikTok y YouTube no se comparan de igual a igual: son plataformas 
 
 El usuario descartó un billete que hablaba en primera persona porque le resultó fuerte, y pidió un héroe dispuesto a recuperar la plata que te corresponde.
 
-Lleva capa roja, antifaz, traje violeta y en el pecho la flecha que vuelve, igual que la foto de perfil. Hay tres versiones en [heroes-opciones.jpg](heroes-opciones.jpg): una persona, un perro que trae de vuelta y una lupa que encuentra. El piloto usa la persona; cambiar a otra es una sola palabra (`HEROE` en `maquina/dibujos.js`).
+**Elegido: la lupa que encuentra.** Tiene una lupa de cabeza, capa roja, traje violeta y en el pecho la flecha que vuelve. Las otras dos versiones (una persona y un perro) quedaron descartadas; se ven en [heroes-opciones.jpg](heroes-opciones.jpg).

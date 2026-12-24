@@ -4,7 +4,7 @@
 
 ## El formato: habla el papel
 
-El usuario no aparece en cámara. El protagonista es **un papel que la persona tiene en su casa**: un resumen, una boleta, una póliza o un mail. Lo cuenta **un héroe** dispuesto a recuperar lo que te corresponde: señala, se enoja con el banco y festeja. Le habla a la persona, de vos. Por ahora está en el video 1; si gusta, pasa a contar todos.
+El usuario no aparece en cámara. El protagonista es **un papel que la persona tiene en su casa**: un resumen, una boleta, una póliza o un mail. Lo cuenta **un héroe con cabeza de lupa**, dispuesto a recuperar lo que te corresponde: señala, se enoja con el banco y festeja. Le habla a la persona, de vos.
 
 - **La voz** explica todo. Si se apaga la pantalla, se entiende igual.
 - **La pantalla** muestra la acción. Nunca escribe la frase que se está escuchando.
@@ -76,11 +76,11 @@ Hay dos maneras de usarla:
 
 ## Las locuciones
 
-Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El video 1 está producido y espera la voz; el 2 y el 3 existen en la versión anterior, con texto.
+Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. Los videos 1 y 3 están producidos y esperan la voz; el 2 existe en la versión anterior, con texto.
 
 ### 1. El seguro que no pediste (bancos)
 1. Capaz hay plata tuya que se va todos los meses. Vamos a buscarla. *(el billete se vuela y el héroe sale detrás)*
-2. Agarrá el resumen de tu tarjeta y buscá esta palabra: seguro. *(la lupa recorre el papel y encuentra la línea)*
+2. Agarrá el resumen de tu tarjeta y buscá esta palabra: seguro. *(el héroe recorre el papel y encuentra la línea)*
 3. ¿Vos lo pediste? *(cara de sorpresa)*
 4. Son nueve mil cuatrocientos por mes. En nueve meses, ochenta y cuatro mil seiscientos. *(calendario y contador)*
 5. El que tiene que demostrar que lo aceptaste es el banco. No vos. *(el banco transpira, contrato sin firma)*
@@ -208,4 +208,4 @@ El video queda en `redes/videos/`, vertical, en 1080 × 1920. `HOJA=1` adelante 
 
 Los videos y las voces no se suben a GitHub: los videos pesan mucho y la voz es un dato personal en un repo público. Para producir en la otra PC hay que copiar la grabación.
 
-Los dibujos disponibles están en `redes/maquina/dibujos.js`: el héroe (normal, triste, enojado, feliz, sorprendido; señala y festeja), mano, papel, lupa, billete, billetera, calendario, contador, banco, contrato, sobre, ticket, días, cara, signo, texto y comentario. Para otros nichos faltan algunos, como la heladera, el medidor o el candado.
+Los dibujos disponibles están en `redes/maquina/dibujos.js`: el héroe (normal, triste, enojado, feliz, sorprendido; señala y festeja), mano, paquete, avión, pantalla, requisito con tilde o cruz, candado, papel, lupa, billete, billetera, calendario, contador, banco, contrato, sobre, ticket, días, cara, signo, texto y comentario. Para otros nichos faltan algunos, como la heladera o el medidor.
