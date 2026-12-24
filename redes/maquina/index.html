@@ -8,7 +8,7 @@ try{const g=await(await fetch('guiones/'+n+'.json')).json(),cv=document.getEleme
  ts.forEach((t,i)=>{cuadro(cv.getContext('2d'),g,t);hc.drawImage(cv,(i%6)*270,Math.floor(i/6)*480,270,480)});
  await fetch('/guardar?'+n+'.jpg',{method:'POST',body:await new Promise(r=>h.toBlob(r,'image/jpeg',.9))});
  if(q.has('hoja'))return log('LISTO hoja '+n+' '+D.toFixed(1)+' s, voz '+(g._voz||'no')+', escenas '+g.escenas.map(s=>s.dur.toFixed(1)).join(' ')+' '+avisos.join('; '));
- const b=await producir(g,cv);await fetch('/guardar?'+n+'.mp4',{method:'POST',body:b});
+ const b=await producir(g,cv,x=>fetch('/avance',{method:'POST',body:x>=0?Math.round(x*100)+'%':x}));await fetch('/guardar?'+n+'.mp4',{method:'POST',body:b});
  const v=document.createElement('video');v.src=URL.createObjectURL(new Blob([b],{type:'video/mp4'}));v.muted=true;
  await new Promise((r,j)=>{v.onloadedmetadata=r;v.onerror=()=>j(new Error('el MP4 no abre: '+v.error?.message))});const d=v.duration;v.currentTime=d*.6;await new Promise((r,j)=>{v.onseeked=r;v.onerror=()=>j(new Error('no decodifica: '+v.error?.message))});
  const ac=await new AudioContext().decodeAudioData(b.buffer.slice(0));let pk=0;for(const x of ac.getChannelData(0))pk=Math.max(pk,Math.abs(x));

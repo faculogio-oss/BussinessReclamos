@@ -1,10 +1,10 @@
 # Videos: método y guiones
 
-24 de diciembre de 2026. Segunda versión: **la voz cuenta y la pantalla dibuja**. El usuario aprobó el formato y pidió menos texto, más gráfico y voz.
+24 de diciembre de 2026. Tercera versión: **la Plata cuenta su historia**. La voz explica, la pantalla dibuja y casi no hay texto. Las ideas salen de [referencias.md](referencias.md).
 
 ## El formato: habla el papel
 
-El usuario no aparece en cámara. El protagonista es **un papel que la persona tiene en su casa**: un resumen, una boleta, una póliza o un mail. Alrededor hay personajes simples: la persona, el banco que se pone nervioso, la plata que se va volando.
+El usuario no aparece en cámara. El protagonista es **un papel que la persona tiene en su casa**: un resumen, una boleta, una póliza o un mail. Lo cuenta **la Plata**, un billete con cara que habla en primera persona: es la plata del que mira. Por ahora está en el video 1; si gusta, pasa a contar todos.
 
 - **La voz** explica todo. Si se apaga la pantalla, se entiende igual.
 - **La pantalla** muestra la acción. Nunca escribe la frase que se está escuchando.
@@ -20,7 +20,7 @@ El usuario no aparece en cámara. El protagonista es **un papel que la persona t
 | La cuenta | 6 a 13 | Cuánta plata es |
 | El derecho | 13 a 17 | Una regla, en una frase |
 | Los pasos | 17 a 27 | Dos o tres, no más |
-| Cierre | 27 a 32 | Comentar una palabra |
+| Cierre | 27 a 34 | Palabra clave en uno de cada dos o tres videos; en el resto, guardar o compartir |
 
 ## Reglas para escribir
 
@@ -33,13 +33,37 @@ El usuario no aparece en cámara. El protagonista es **un papel que la persona t
 7. **Sin logos ni nombres de empresas, sin testimonios inventados.**
 8. **Cada dato sale del manual.** Si no está ahí, primero se verifica.
 
+## El cierre con palabra clave
+
+**Uno de cada dos o tres videos** termina con: "Comentá banco, y te envío más información". En los demás se pide guardar el video o mandárselo a alguien. Si todos piden comentar, cansa.
+
+| Orden | Video | Cierre |
+| --- | --- | --- |
+| 1 | 10. Qué hacemos | Pregunta: "¿Qué reclamo dejaste por la mitad?" |
+| 2 | 3. ARCA | **Comentá DÓLAR** |
+| 3 | 2. Boleta carísima | Guardar |
+| 4 | 1. El seguro que no pediste | **Comentá BANCO** |
+| 5 | 4. La heladera | Compartir |
+| 6 | 5. Compras | Guardar |
+| 7 | 8. Internet | **Comentá INTERNET** |
+| 8 | 7. Voucher | Compartir |
+| 9 | 6. Prepaga | Compartir |
+| 10 | 9. Seguro que no contesta | **Comentá SEGURO** |
+
+- Tener el mensaje escrito **antes** de subir el video, y contestar a todos.
+- En Instagram el envío se puede automatizar con herramientas autorizadas por Meta. En TikTok falta verificar si se puede; mientras tanto, se contesta a mano.
+- Nunca pedir datos personales en los comentarios.
+
 ## La voz
 
-| Opción | A favor | En contra |
-| --- | --- | --- |
-| **Tu voz, con el celular (recomendada)** | Gratis, argentina y con confianza: es la misma persona que después atiende por WhatsApp | Hay que grabar un minuto por video |
-| Voz artificial paga, como ElevenLabs | No grabás nada. El plan Starter cuesta unos 6 dólares por mes y permite uso comercial | Suena menos cercana. Puede llevar etiqueta de IA |
-| Voz de Windows | Ya está instalada | Es mexicana y suena a robot: solo sirve para probar tiempos |
+**Decidido (24/12/2026):** la voz es la del usuario. La voz de Windows ya no se escucha en ningún video: solo mide los tiempos mientras no hay grabación.
+
+Hay dos maneras de usarla:
+
+| Manera | Qué hay que hacer | A favor | En contra |
+| --- | --- | --- | --- |
+| **Grabar cada guion (recomendada)** | Un minuto de grabación por video | Gratis y con emoción de verdad | Hay que grabar siempre |
+| Clonar la voz una sola vez | Uno o dos minutos de audio limpio y una cuenta paga, como ElevenLabs (unos 6 dólares por mes) | Después Claude solo necesita el texto | Suena menos natural y puede llevar etiqueta de IA |
 
 ### Cómo grabar
 
@@ -50,17 +74,17 @@ El usuario no aparece en cámara. El protagonista es **un papel que la persona t
 
 ## Las locuciones
 
-Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El video 1 está producido con voz de prueba; el 2 y el 3 existen en la versión anterior, con texto y sin voz.
+Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El video 1 está producido y espera la voz; el 2 y el 3 existen en la versión anterior, con texto.
 
 ### 1. El seguro que no pediste (bancos)
-1. Agarrá el resumen de tu tarjeta y buscá esta palabra: seguro. *(una lupa recorre el papel y encuentra la línea)*
-2. ¿Vos lo pediste? *(cara de sorpresa)*
-3. Son nueve mil cuatrocientos pesos por mes. *(un billete se va volando de la billetera)*
-4. En nueve meses te sacaron ochenta y cuatro mil seiscientos. *(calendario y contador)*
+1. Soy tu plata, y me están sacando de tu cuenta. *(una mano tira del billete)*
+2. Buscame en el resumen de tu tarjeta. Estoy acá: seguro. *(la lupa recorre el papel y encuentra la línea)*
+3. ¿Vos lo pediste? *(cara de sorpresa)*
+4. Son nueve mil cuatrocientos por mes. En nueve meses, ochenta y cuatro mil seiscientos. *(calendario y contador)*
 5. El que tiene que demostrar que lo aceptaste es el banco. No vos. *(el banco transpira, contrato sin firma)*
 6. Pedile la baja y la devolución, por escrito. Y guardá el número de reclamo. *(sobre y ticket)*
 7. ¿Diez días hábiles sin solución? Reclamá gratis en el Banco Central. *(los días se tachan)*
-8. Si lo encontrás, comentá seguro, y te digo cómo reclamarlo.
+8. Comentá banco, y te envío más información. *(la Plata festeja)*
 
 ### 2. La boleta carísima (boletas excesivas)
 1. ¿Te vino carísima la luz? No mires el total. *(una mano tapa el total)*
@@ -70,7 +94,7 @@ Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El vide
 5. Y es la empresa la que tiene que probar que lo gastaste. *(la empresa transpira)*
 6. Sacale una foto al medidor y reclamá, con número. *(foto y ticket)*
 7. Ojo: si subió la tarifa y no el consumo, no es un error.
-8. ¿Se te disparó? Comentá boleta y lo miramos.
+8. Guardá este video para cuando llegue la próxima boleta.
 
 ### 3. El treinta por ciento que puede volver (ARCA)
 1. ¿Compraste en dólares con la tarjeta en 2026? *(paquetes, avión, streaming)*
@@ -80,7 +104,7 @@ Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El vide
 5. Es para quien pagó en pesos y no está inscripto ni en Ganancias ni en Bienes Personales. *(tres tildes)*
 6. Se pide desde el primero de enero, en la página de ARCA. *(calendario)*
 7. Lo hacés vos, con tu clave. No se la des a nadie. *(candado)*
-8. Guardá tus resúmenes y comentá dólar: en enero te paso los pasos.
+8. Comentá dólar, y en enero te envío los pasos.
 
 **Publicar antes del 1 de enero.**
 
@@ -90,7 +114,7 @@ Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El vide
 3. La distribuidora puede tener que repararla o pagártela. *(la empresa transpira)*
 4. Sacale fotos, pedile un informe a un técnico y guardá el número de reclamo del corte. *(tres objetos)*
 5. Y si estuviste quince horas seguidas sin luz, con Edenor o Edesur, ese es otro reclamo. *(reloj)*
-6. ¿Te pasó? Comentá corte.
+6. Mandáselo a alguien que se quedó sin luz.
 
 ### 5. "Sin la caja no hay cambio" (compras)
 1. Compraste por internet y te arrepentiste. *(caja recién abierta)*
@@ -99,7 +123,7 @@ Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El vide
 4. Tenés diez días corridos para devolverlo, sin dar explicaciones. *(los días se cuentan)*
 5. Buscá el botón de arrepentimiento en la página y guardá el código. *(botón y ticket)*
 6. Hay excepciones, como los productos que se echan a perder.
-7. ¿No te lo aceptan? Comentá devolver.
+7. Guardalo para tu próxima compra.
 
 ### 6. El reintegro incompleto (prepagas)
 1. Pagaste la sesión y tu prepaga te devolvió ocho mil. *(moneda chiquita)*
@@ -108,7 +132,7 @@ Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El vide
 4. Pediles por escrito qué cláusula usaron para pagarte menos. *(sobre)*
 5. Si no lo arreglan, reclamá en la Superintendencia de Servicios de Salud. *(edificio)*
 6. Si es urgente para tu salud, no esperes un trámite: consultá a un abogado.
-7. ¿Te pasa? Comentá plan.
+7. Mandáselo a alguien que tenga prepaga.
 
 ### 7. Un voucher no es plata (vuelos)
 1. Te cancelaron el vuelo y te ofrecen un voucher. *(el mail con un moño)*
@@ -116,7 +140,7 @@ Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El vide
 3. Si canceló la aerolínea y no volaste, podés pedir la plata, por el mismo medio con que pagaste. *(el billete vuelve)*
 4. Pedila por escrito y guardá los tickets de lo que gastaste esperando. *(sobre y tickets)*
 5. ¿Salías de Europa? Puede haber hasta seiscientos euros más. *(contador)*
-6. Comentá vuelo y te digo por dónde empezar.
+6. Mandáselo a alguien que esté por viajar.
 
 ### 8. Once días sin internet (telefonía)
 1. Once días sin internet. *(los días se tachan)*
@@ -124,7 +148,7 @@ Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El vide
 3. Cuarenta y cinco mil por mes: esos once días son dieciséis mil quinientos. *(contador)*
 4. Podés pedir que te los descuenten y una compensación. *(ticket)*
 5. Reclamá cada corte y anotá el número. Si no contestan, ENACOM, gratis. *(edificio)*
-6. ¿Cuántos días estuviste sin servicio? Comentá internet.
+6. Comentá internet, y te envío más información.
 
 ### 9. El silencio del seguro (seguros)
 1. Tu seguro no te contesta. Eso puede jugar a tu favor. *(teléfono en silencio)*
@@ -133,7 +157,7 @@ Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. El vide
 4. Si no te respondieron, la ley lo toma como aceptado. *(sello)*
 5. Reclamá por escrito, con esa fecha. *(sobre)*
 6. Y no te duermas: tenés un año para ir a juicio y los reclamos no siempre frenan ese plazo. *(reloj)*
-7. ¿Estás esperando? Comentá póliza.
+7. Comentá seguro, y te envío más información.
 
 ### 10. Qué hacemos (para dejar fijado)
 1. Las empresas cuentan con una cosa: que te canses. *(pila de papeles que crece)*
@@ -162,18 +186,16 @@ Primero se dejan bien los primeros videos; después el usuario crea las cuentas 
 
 | Semana | Videos |
 | --- | --- |
-| 1 | 10 (fijado), 3, 1, 2 |
+| 1 | 10 (fijado), 3, 2, 1 |
 | 2 | 4, 5, 8 y otro ángulo de ARCA |
 | 3 | 7, 6, 9 y otro ángulo del que mejor anduvo |
 
 **Qué mirar:** cuánta gente termina el video, cuántos lo guardan o comparten y **cuántas consultas trae**. Se repite el tema que trae consultas, no el que trae vistas.
 
-**Antes de publicar "comentá y te digo":** tener listo el mensaje de respuesta. Si no se contesta, se pierde la confianza.
-
 ## Cómo se produce un video
 
 1. El guion se escribe en `redes/maquina/guiones/nombre.json`: cada escena tiene su frase (`voz`) y sus dibujos. Los movimientos se atan a una palabra de la frase, así siguen a la voz.
-2. La grabación se guarda como `redes/maquina/voces/nombre.m4a` (también sirve ogg, opus, mp3 o wav). Si no hay, se genera una voz de prueba con `voz-provisoria.ps1`.
+2. La grabación se guarda como `redes/maquina/voces/nombre.m4a` (también sirve ogg, opus, mp3 o wav). Si no hay, `voz-provisoria.ps1` mide los tiempos y el video sale sin voz.
 3. Se produce con:
 
 ```
@@ -184,4 +206,4 @@ El video queda en `redes/videos/`, vertical, en 1080 × 1920. `HOJA=1` adelante 
 
 Los videos y las voces no se suben a GitHub: los videos pesan mucho y la voz es un dato personal en un repo público. Para producir en la otra PC hay que copiar la grabación.
 
-Los dibujos disponibles están en `redes/maquina/dibujos.js`: papel, lupa, billete, billetera, calendario, contador, banco, contrato, sobre, ticket, días, cara, signo, texto y comentario. Para otros nichos faltan algunos, como la heladera, el medidor o el candado.
+Los dibujos disponibles están en `redes/maquina/dibujos.js`: la Plata (normal, triste, enojada, feliz, sorprendida), mano, papel, lupa, billete, billetera, calendario, contador, banco, contrato, sobre, ticket, días, cara, signo, texto y comentario. Para otros nichos faltan algunos, como la heladera, el medidor o el candado.

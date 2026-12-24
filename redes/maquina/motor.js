@@ -117,7 +117,7 @@ function cuadro(c,g,T){
 
 // Sonido hecho por código: base suave y efectos en cada golpe visual
 async function sonido(g){
-  const D=total(g),a=new OfflineAudioContext(2,Math.ceil(D*48000),48000),m=a.createGain(),hv=g.escenas.some(s=>s._a);m.gain.value=hv?.3:.8;const lim=a.createDynamicsCompressor();m.connect(lim);{let q=0;for(const s of g.escenas){if(s._a){const b=a.createBuffer(1,s._a.length,48000);b.copyToChannel(s._a,0);const v=a.createBufferSource();v.buffer=b;v.connect(lim);v.start(q+s._lead)}q+=s.dur}}lim.connect(a.destination);
+  const D=total(g),a=new OfflineAudioContext(2,Math.ceil(D*48000),48000),m=a.createGain(),hv=g._voz==="grabada";m.gain.value=hv?.3:.8;const lim=a.createDynamicsCompressor();m.connect(lim);{let q=0;for(const s of g.escenas){if(s._a&&g._voz==="grabada"){const b=a.createBuffer(1,s._a.length,48000);b.copyToChannel(s._a,0);const v=a.createBufferSource();v.buffer=b;v.connect(lim);v.start(q+s._lead)}q+=s.dur}}lim.connect(a.destination);
   const nb=a.createBuffer(1,48000,48000),nd=nb.getChannelData(0);let sd=7;for(let i=0;i<48000;i++){sd=(sd*16807)%2147483647;nd[i]=sd/1073741823-1}
   const osc=(f,t,d,v,ty='sine',f2)=>{if(t>=D)return;const o=a.createOscillator(),q=a.createGain();o.type=ty;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);q.gain.setValueAtTime(0,t);q.gain.linearRampToValueAtTime(v,t+.006);q.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(q).connect(m);o.start(t);o.stop(t+d+.02)};
   const ruido=(t,d,v,f,f2,ty='bandpass')=>{if(t<0||t>=D)return;const s=a.createBufferSource(),b=a.createBiquadFilter(),q=a.createGain();s.buffer=nb;s.loop=true;b.type=ty;b.Q.value=.9;b.frequency.setValueAtTime(f,t);b.frequency.exponentialRampToValueAtTime(f2,t+d);q.gain.setValueAtTime(.0001,t);q.gain.exponentialRampToValueAtTime(v,t+d*.4);q.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(b).connect(q).connect(m);s.start(t);s.stop(t+d+.02)};
@@ -158,10 +158,10 @@ async function producir(g,cv,avance){
   const ds=(k,o,m)=>{const d=new Uint8Array(o.byteLength);o.copyTo(d);k.ch.push({d,k:o.type==='key',t:o.timestamp});if(m?.decoderConfig?.description){const q=m.decoderConfig.description;k.desc=new Uint8Array(q.buffer?q.buffer.slice(q.byteOffset,q.byteOffset+q.byteLength):q.slice(0))}};
   const ve=new VideoEncoder({output:(o,m)=>ds(v,o,m),error:e=>err=e});ve.configure({codec:'avc1.640028',width:W,height:H,bitrate:9e6,framerate:FPS,avc:{format:'avc'}});
   for(let i=0;i<N;i++){if(err)throw err;cuadro(c,g,i/FPS);const f=new VideoFrame(cv,{timestamp:Math.round(i*1e6/FPS),duration:Math.round(1e6/FPS)});ve.encode(f,{keyFrame:i%60===0});f.close();if(ve.encodeQueueSize>8||i%15===0)await new Promise(r=>setTimeout(r,ve.encodeQueueSize>8?30:0));if(i%90===0)avance?.(i/N)}
-  await ve.flush();
-  const b=await sonido(g),ae=new AudioEncoder({output:(o,m)=>ds(a,o,m),error:e=>err=e});ae.configure({codec:'mp4a.40.2',sampleRate:48000,numberOfChannels:2,bitrate:192000});
+  await avance?.('cuadros');await ve.flush();await avance?.('video');
+  const b=await sonido(g);await avance?.('sonido');const ae=new AudioEncoder({output:(o,m)=>ds(a,o,m),error:e=>err=e});ae.configure({codec:'mp4a.40.2',sampleRate:48000,numberOfChannels:2,bitrate:192000});
   for(let i=0;i<b.length;i+=4800){const n=Math.min(4800,b.length-i),d=new Float32Array(n*2);d.set(b.getChannelData(0).subarray(i,i+n),0);d.set(b.getChannelData(1).subarray(i,i+n),n);const x=new AudioData({format:'f32-planar',sampleRate:48000,numberOfFrames:n,numberOfChannels:2,timestamp:Math.round(i/48000*1e6),data:d});ae.encode(x);x.close()}
-  await ae.flush();if(err)throw err;
+  await ae.flush();await avance?.('audio');if(err)throw err;
   if(v.ch.some((x,i)=>i&&x.t<=v.ch[i-1].t))throw new Error('cuadros fuera de orden');
   return mp4(v,a);
 }

@@ -7,6 +7,7 @@ while(my $c=$s->accept){binmode $c;my $l=<$c>;next unless $l;my($m,$p)=split ' '
  my $b='';while(length($b)<$n){my $r=read($c,$b,$n-length($b),length($b));last unless $r}
  if($m eq 'POST'){print $c "HTTP/1.1 200 OK\r\nContent-Length: 0\r\nConnection: close\r\n\r\n";close $c;
   if($p=~m{^/guardar\?([\w-]+\.(?:mp4|jpg))$}){open my $f,'>:raw',"$out/$1" or die;print $f $b;close $f}
+  elsif($p eq '/avance'){print "$b "}
   elsif($p eq '/log'){print "$b\n";exit($b=~/^ERROR/?1:0)}next}
  $p=~s/\?.*//;my($e)=$p=~/\.(\w+)$/;if($p=~m{^/[\w/.-]+$}&&$p!~/\.\./&&open(my $f,'<:raw',".$p")){local $/;my $d=<$f>;print $c "HTTP/1.1 200 OK\r\nContent-Type: ".($t{$e}||'application/octet-stream')."\r\nContent-Length: ".length($d)."\r\nCache-Control: no-store\r\nConnection: close\r\n\r\n",$d}
  else{print $c "HTTP/1.1 404 No\r\nContent-Length: 0\r\nConnection: close\r\n\r\n"}close $c}

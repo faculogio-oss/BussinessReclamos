@@ -1,33 +1,34 @@
 {"nota":"Ejemplo ilustrativo","escenas":[
-{"tipo":"dibujo","voz":"Agarrá el resumen de tu tarjeta y buscá esta palabra: seguro.","aire":1.0,"objetos":[
- {"d":"papel","y":900,"r":-0.03,"entra":"ya","texto":"SEGURO","monto":"$9.400","ev":{"marca":"seguro"}},
- {"d":"lupa","x":330,"y":560,"entra":"ya","quieto":true,"mov":[{"en":0.3,"x":720,"y":640,"dur":0.8},{"en":1.2,"x":360,"y":800,"dur":0.9},{"en":"esta palabra","x":800,"y":1180,"dur":0.8}]}]},
+{"tipo":"dibujo","voz":"Soy tu plata, y me están sacando de tu cuenta.","aire":0.35,"objetos":[
+ {"d":"billetera","x":330,"y":1230,"s":1.05,"entra":"ya","ev":{"vacia":"me están"}},
+ {"d":"plata","x":500,"y":800,"s":1.15,"entra":"ya","mira":0,"ev":{"sorpresa":"me están"},"mov":[{"en":"sacando","x":640,"r":0.16,"dur":0.9}]},
+ {"d":"mano","x":1500,"y":830,"s":1.0,"entra":"ya","quieto":true,"mov":[{"en":0.9,"x":950,"dur":0.6},{"en":"sacando","x":1060,"y":860,"dur":0.9}]}]},
+{"tipo":"dibujo","voz":"Buscame en el resumen de tu tarjeta. Estoy acá: seguro.","aire":0.9,"objetos":[
+ {"d":"papel","x":560,"y":760,"s":1.05,"r":-0.03,"entra":"sube","en":0,"texto":"SEGURO","monto":"$9.400","ev":{"marca":"acá"}},
+ {"d":"plata","x":270,"y":1290,"s":0.72,"entra":"izq","en":0.2,"ev":{"senala":"estoy"}},
+ {"d":"lupa","x":820,"y":420,"s":0.8,"en":0.5,"quieto":true,"mov":[{"en":"resumen","x":380,"y":620,"dur":0.8},{"en":"estoy","x":850,"y":1000,"dur":0.6}]}]},
 {"tipo":"dibujo","voz":"¿Vos lo pediste?","aire":0.7,"objetos":[
  {"d":"cara","y":1000,"s":1.5,"entra":"ya","ev":{"sorpresa":"pediste"}},
  {"d":"signo","x":250,"y":520,"r":-0.2,"en":"pediste","tam":380},{"d":"signo","x":830,"y":500,"en":1.1,"tam":300}]},
-{"tipo":"dibujo","fondo":"azul","voz":"Son nueve mil cuatrocientos pesos por mes.","objetos":[
- {"d":"billetera","y":1120,"s":1.25,"entra":"ya","ev":{"vacia":"por mes"}},
- {"d":"billete","y":940,"s":0.9,"alas":true,"en":0.4,"mov":[{"en":"pesos","x":900,"y":-250,"r":0.3,"dur":1.6}]},
- {"d":"texto","t":"$9.400","y":440,"tam":170,"en":"nueve"}]},
-{"tipo":"dibujo","fondo":"azul","voz":"En nueve meses te sacaron ochenta y cuatro mil seiscientos.","aire":0.45,"objetos":[
- {"d":"calendario","y":1090,"s":1.25,"entra":"ya","hasta":9,"dur":1.5,"ev":{"cuenta":0.3}},
- {"d":"billete","x":300,"y":1060,"s":0.7,"alas":true,"en":0.5,"mov":[{"en":0.6,"x":-250,"y":500,"dur":1.4}]},
- {"d":"billete","x":780,"y":1060,"s":0.7,"alas":true,"en":0.9,"mov":[{"en":1.0,"x":1350,"y":420,"dur":1.4}]},
- {"d":"billete","x":300,"y":1060,"s":0.7,"alas":true,"en":1.4,"mov":[{"en":1.5,"x":-250,"y":700,"dur":1.4}]},
- {"d":"billete","x":780,"y":1060,"s":0.7,"alas":true,"en":1.8,"mov":[{"en":1.9,"x":1350,"y":640,"dur":1.4}]},
- {"d":"numero","y":480,"hasta":84600,"en":"te sacaron","dur":1.4,"ev":{"cuenta":"te sacaron"}}]},
+{"tipo":"dibujo","fondo":"azul","voz":"Son nueve mil cuatrocientos por mes. En nueve meses, ochenta y cuatro mil seiscientos.","aire":0.6,"objetos":[
+ {"d":"texto","t":"$9.400","y":440,"tam":170,"en":"nueve","fin":"ochenta"},
+ {"d":"calendario","x":650,"y":1010,"s":1.2,"entra":"ya","hasta":9,"dur":1.3,"ev":{"cuenta":"en nueve"}},
+ {"d":"plata","x":290,"y":1290,"s":0.75,"mira":1,"entra":"ya","ev":{"triste":"en nueve"}},
+ {"d":"numero","y":450,"hasta":84600,"en":"ochenta","dur":1.4,"ev":{"cuenta":"ochenta"}}]},
 {"tipo":"dibujo","voz":"El que tiene que demostrar que lo aceptaste es el banco. No vos.","objetos":[
- {"d":"banco","y":860,"s":1.35,"entra":"ya","ev":{"nervioso":"demostrar"},"mov":[{"en":"demostrar","x":400,"y":720,"s":1.0}]},
- {"d":"contrato","x":720,"y":1160,"s":0.95,"r":0.06,"en":"aceptaste","entra":"der"}]},
+ {"d":"banco","y":860,"s":1.35,"entra":"ya","ev":{"nervioso":"demostrar"},"mov":[{"en":"demostrar","x":400,"y":640,"s":1.0}]},
+ {"d":"contrato","x":740,"y":1070,"s":0.95,"r":0.06,"en":"aceptaste","entra":"der"},
+ {"d":"plata","x":290,"y":1240,"s":0.75,"mira":1,"en":"demostrar","entra":"izq","gesto":"enojo","ev":{"senala":"banco"}}]},
 {"tipo":"dibujo","fondo":"blanco","voz":"Pedile la baja y la devolución, por escrito. Y guardá el número de reclamo.","objetos":[
- {"d":"banco","x":740,"y":560,"s":0.8,"entra":"ya"},
- {"d":"sobre","x":260,"y":1180,"s":1.0,"estela":"#8A88A3","r":-0.35,"entra":"izq","en":0.2,"fin":2.6,"mov":[{"en":"devolución","x":700,"y":640,"s":0.35,"dur":0.9,"arco":120}]},
- {"d":"ticket","y":1130,"s":1.25,"r":-0.05,"texto":"N.º 48213","en":"guardá"}]},
+ {"d":"banco","x":740,"y":520,"s":0.8,"entra":"ya"},
+ {"d":"sobre","x":300,"y":1000,"s":1.0,"estela":"#8A88A3","r":-0.35,"en":0.2,"fin":2.6,"mov":[{"en":"devolución","x":700,"y":600,"s":0.35,"dur":0.9,"arco":120}]},
+ {"d":"plata","x":270,"y":1290,"s":0.75,"mira":1,"entra":"ya","ev":{"senala":"baja","feliz":"guardá"}},
+ {"d":"ticket","x":590,"y":950,"s":1.15,"r":-0.05,"texto":"N.º 48213","en":"guardá"}]},
 {"tipo":"dibujo","fondo":"blanco","voz":"¿Diez días hábiles sin solución? Reclamá gratis en el Banco Central.","objetos":[
- {"d":"dias","y":860,"entra":"ya","s":1.2,"dur":1.5,"ev":{"cuenta":0.25},"fin":"reclamá"},
- {"d":"banco","y":860,"s":1.4,"rotulo":"BCRA","serio":true,"color":"#FFD02E","en":"reclamá","entra":"sube"},
- {"d":"texto","t":"GRATIS","y":1370,"tam":150,"color":"n","en":"gratis"}]},
-{"tipo":"dibujo","voz":"Si lo encontrás, comentá seguro, y te digo cómo reclamarlo.","aire":0.7,"objetos":[
- {"d":"papel","x":330,"y":700,"s":0.68,"r":-0.08,"entra":"ya","texto":"SEGURO","monto":"$9.400","ev":{"marca":0.5}},
- {"d":"cara","x":760,"y":820,"s":0.95,"mira":-1,"entra":"ya","ev":{"sorpresa":0.5,"feliz":"y te digo"}},
- {"d":"comentario","y":1300,"t":"SEGURO","en":"comentá","ev":{"escribe":"seguro"}}]}]}
+ {"d":"dias","y":800,"s":1.2,"entra":"ya","dur":1.5,"ev":{"cuenta":0.25},"fin":"reclamá"},
+ {"d":"banco","y":740,"s":1.25,"rotulo":"BCRA","serio":true,"color":"#FFD02E","en":"reclamá","entra":"sube"},
+ {"d":"plata","x":240,"y":1290,"s":0.66,"mira":1,"entra":"ya","ev":{"senala":"reclamá","feliz":"reclamá"}},
+ {"d":"texto","t":"GRATIS","x":720,"y":1230,"tam":130,"color":"n","en":"gratis"}]},
+{"tipo":"dibujo","voz":"Comentá banco, y te envío más información.","aire":0.9,"objetos":[
+ {"d":"plata","x":500,"y":780,"s":1.25,"entra":"ya","gesto":"feliz","ev":{"senala":"te envío","alegria":"te envío"}},
+ {"d":"comentario","y":1330,"t":"BANCO","en":0.15,"ev":{"escribe":"banco"}}]}]}
