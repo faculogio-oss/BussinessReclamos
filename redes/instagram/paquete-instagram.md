@@ -26,9 +26,9 @@ ARCA conviene subirlo **antes del 1 de enero**.
 
 | Orden | Video | Portada | Estado |
 | --- | --- | --- | --- |
-| 1, fijado | Qué hacemos | [portada](portada-que-hacemos.jpg) | Falta producir y grabar |
+| 1, fijado | Qué hacemos | [portada](portada-que-hacemos.jpg) | Falta producir |
 | 2 | ARCA | [portada](portada-arca-30.jpg) | Producido, falta la voz |
-| 3 | Boleta carísima | [portada](portada-boleta-luz.jpg) | Falta rehacerlo con el héroe y grabar |
+| 3 | Boleta carísima | [portada](portada-boleta-luz.jpg) | Falta rehacerlo con el héroe |
 | 4 | El seguro que no pediste | [portada](portada-seguro-banco.jpg) | Producido, falta la voz |
 
 ### 1. Qué hacemos

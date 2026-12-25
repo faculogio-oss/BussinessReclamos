@@ -60,23 +60,16 @@ El usuario no aparece en cámara. El protagonista es **un papel que la persona t
 
 **Decidido (24/12/2026):** la voz es la del usuario. La voz de Windows ya no se escucha en ningún video: solo mide los tiempos mientras no hay grabación.
 
-Hay dos maneras de usarla:
+**Decidido (25/12/2026):** el usuario graba **una sola muestra** de uno o dos minutos y con esa voz clonada se hacen todos los guiones. No graba video por video.
 
-| Manera | Qué hay que hacer | A favor | En contra |
-| --- | --- | --- | --- |
-| **Grabar cada guion (recomendada)** | Un minuto de grabación por video | Gratis y con emoción de verdad | Hay que grabar siempre |
-| Clonar la voz una sola vez | Uno o dos minutos de audio limpio y una cuenta paga, como ElevenLabs (unos 6 dólares por mes) | Después Claude solo necesita el texto | Suena menos natural y puede llevar etiqueta de IA |
-
-### Cómo grabar
-
-1. En un lugar silencioso, con el celular a un palmo de la boca. Sirve la grabadora o un audio de WhatsApp.
-2. **Leer las frases en orden, con dos segundos de silencio entre una y otra** y sin pausas largas adentro de cada frase.
-3. Hablar como si se lo contaras a un amigo. Si te equivocás, empezá de nuevo la grabación.
-4. Mandarle el archivo a Claude. El generador corta las frases, empareja el volumen y acomoda los dibujos a tu ritmo.
+- **Servicio propuesto:** ElevenLabs, plan Starter (unos 6 dólares por mes, con licencia comercial). La cuenta y el pago los hace el usuario. Falta que lo confirme.
+- **La muestra:** lugar silencioso, celular a un palmo, sin música, hablando con ganas, como a un amigo. El clon copia el tono de la muestra.
+- **Al subir:** marcar el video como contenido con IA; TikTok lo pide cuando la voz es realista.
+- La muestra y los audios no se suben al repo, que es público.
 
 ## Las locuciones
 
-Cada renglón es una frase para grabar. Entre paréntesis, lo que se ve. Los videos 1 y 3 están producidos y esperan la voz; el 2 existe en la versión anterior, con texto.
+Cada renglón es una frase de la locución. Entre paréntesis, lo que se ve. Los videos 1 y 3 están producidos y esperan la voz; el 2 existe en la versión anterior, con texto.
 
 ### 1. El seguro que no pediste (bancos)
 1. Capaz hay plata tuya que se va todos los meses. Vamos a buscarla. *(el billete se vuela y el héroe sale detrás)*
@@ -197,7 +190,7 @@ Primero se dejan bien los primeros videos; después el usuario crea las cuentas 
 ## Cómo se produce un video
 
 1. El guion se escribe en `redes/maquina/guiones/nombre.json`: cada escena tiene su frase (`voz`) y sus dibujos. Los movimientos se atan a una palabra de la frase, así siguen a la voz.
-2. La grabación se guarda como `redes/maquina/voces/nombre.m4a` (también sirve ogg, opus, mp3 o wav). Si no hay, `voz-provisoria.ps1` mide los tiempos y el video sale sin voz.
+2. El audio con la voz clonada se guarda como `redes/maquina/voces/nombre.m4a` (también sirve ogg, opus, mp3 o wav). Si no hay, `voz-provisoria.ps1` mide los tiempos y el video sale sin voz.
 3. Se produce con:
 
 ```
