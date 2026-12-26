@@ -1,0 +1,31 @@
+# Dónde quedamos
+
+26 de diciembre de 2026. Leer esto al retomar en cualquier PC y actualizarlo al terminar cada sesión.
+
+## Lo próximo
+
+1. **El usuario busca una voz en ElevenLabs.** Las ocho voces gratis que probamos en la PC no le gustaron: no volver a ofrecerlas.
+2. **Poner esa voz** en los videos de ARCA y del banco. ARCA tiene que estar **antes del 1 de enero de 2027**.
+3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Después, los otros seis guiones.
+4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
+5. **El 1 de enero,** comprobar que el servicio de ARCA funcione como dice el manual, antes de mandar los pasos a quien comente DÓLAR.
+
+## La voz con ElevenLabs
+
+- El plan gratis sirve para **probar voces**, pero no incluye licencia comercial. Para los videos del negocio hace falta el plan pago más barato (figuraba a 1 dólar el primer mes y después 6). Revisarlo en su página antes de publicar.
+- Alcanza con **un solo audio por video**, con dos segundos de silencio entre frase y frase. Se guarda como `redes/maquina/voces/arca-30.mp3` o `seguro-banco.mp3` y el generador corta las frases solo.
+- La carpeta `voces` no se sube al repo. Si el audio se baja en una PC, hay que copiarlo a la otra.
+
+## Estado de los videos
+
+| Video | Dibujos | Voz |
+| --- | --- | --- |
+| ARCA (`arca-30`) | Listos, con el héroe de la lupa | Falta |
+| Seguro no pedido (`seguro-banco`) | Listos, con el héroe de la lupa | Falta |
+| Boleta carísima (`boleta-luz`) | Versión vieja, con texto y sin héroe | Falta |
+| Los otros siete | Solo el guion | Falta |
+
+## Qué no está en el repo
+
+- **Los MP4** (unos 30 MB cada uno, todavía sin voz). Se rehacen en cualquier PC con `bash redes/maquina/producir.sh arca-30`. Si no hay audio, antes hay que correr `voz-provisoria.ps1 arca-30`, que solo mide los tiempos.
+- **Las conversaciones de Claude.** Cada PC tiene las suyas: lo importante queda en este archivo y en `CLAUDE.md`.

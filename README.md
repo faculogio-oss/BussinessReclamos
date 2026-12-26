@@ -6,6 +6,7 @@ Negocio de recuperación de reclamos de dinero contra empresas en Argentina, sin
 
 | Archivo | Qué contiene |
 | --- | --- |
+| [donde-quedamos.md](donde-quedamos.md) | **Por acá se retoma:** estado del proyecto y próximos pasos. |
 | [manual-reclamos-sin-abogado.md](manual-reclamos-sin-abogado.md) | **El documento principal.** La escalera de reclamo, el ranking de nichos y el paso a paso de cada uno (ARCA, bancos, luz, compras, prepagas, vuelos, telefonía), con pruebas, plazos y fuentes. |
 | [mapa-reclamos.html](mapa-reclamos.html) | **La versión visual del manual**, como mapa conceptual: cada tema se toca y abre su ficha con pasos, plazos, pruebas y errores, y se puede marcar como aprendido. Se abre con doble clic en el navegador. También está en Claude: https://claude.ai/artifact/F5c6vvUFG3GLBHwYuubqUU |
 | [simulacion-caso.md](simulacion-caso.md) | Un caso ficticio completo, de la consulta por WhatsApp al cobro de la comisión: seguro bancario no contratado, reclamo al banco y al BCRA. |

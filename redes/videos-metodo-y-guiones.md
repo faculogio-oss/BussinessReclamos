@@ -60,7 +60,7 @@ El usuario no aparece en cámara. El protagonista es **un papel que la persona t
 
 **Decidido (24/12/2026):** la voz es la del usuario. La voz de Windows ya no se escucha en ningún video: solo mide los tiempos mientras no hay grabación.
 
-**Actualizado (25/12/2026):** el usuario no graba los guiones ni quiere pagar un servicio. Se prueban voces gratis que corren en la PC y permiten uso comercial: Supertonic 3, Kokoro y Claude (Piper). Tienen español neutro, no argentino. Falta elegir una entre ocho muestras; clonar la voz del usuario queda como opción.
+**Actualizado (26/12/2026):** el usuario no graba los guiones. Las ocho voces gratis que corren en la PC no le gustaron. Va a elegir una en ElevenLabs; el plan gratis sirve para probar, pero no incluye uso comercial.
 
 - **Al subir:** marcar el video como contenido con IA; TikTok lo pide cuando la voz es realista.
 - La muestra y los audios no se suben al repo, que es público.
