@@ -60,10 +60,8 @@ El usuario no aparece en cámara. El protagonista es **un papel que la persona t
 
 **Decidido (24/12/2026):** la voz es la del usuario. La voz de Windows ya no se escucha en ningún video: solo mide los tiempos mientras no hay grabación.
 
-**Decidido (25/12/2026):** el usuario graba **una sola muestra** de uno o dos minutos y con esa voz clonada se hacen todos los guiones. No graba video por video.
+**Actualizado (25/12/2026):** el usuario no graba los guiones ni quiere pagar un servicio. Se prueban voces gratis que corren en la PC y permiten uso comercial: Supertonic 3, Kokoro y Claude (Piper). Tienen español neutro, no argentino. Falta elegir una entre ocho muestras; clonar la voz del usuario queda como opción.
 
-- **Servicio propuesto:** ElevenLabs, plan Starter (unos 6 dólares por mes, con licencia comercial). La cuenta y el pago los hace el usuario. Falta que lo confirme.
-- **La muestra:** lugar silencioso, celular a un palmo, sin música, hablando con ganas, como a un amigo. El clon copia el tono de la muestra.
 - **Al subir:** marcar el video como contenido con IA; TikTok lo pide cuando la voz es realista.
 - La muestra y los audios no se suben al repo, que es público.
 
@@ -190,7 +188,7 @@ Primero se dejan bien los primeros videos; después el usuario crea las cuentas 
 ## Cómo se produce un video
 
 1. El guion se escribe en `redes/maquina/guiones/nombre.json`: cada escena tiene su frase (`voz`) y sus dibujos. Los movimientos se atan a una palabra de la frase, así siguen a la voz.
-2. El audio con la voz clonada se guarda como `redes/maquina/voces/nombre.m4a` (también sirve ogg, opus, mp3 o wav). Si no hay, `voz-provisoria.ps1` mide los tiempos y el video sale sin voz.
+2. El audio con la voz elegida se guarda como `redes/maquina/voces/nombre.m4a` (también sirve ogg, opus, mp3 o wav). Si no hay, `voz-provisoria.ps1` mide los tiempos y el video sale sin voz.
 3. Se produce con:
 
 ```
