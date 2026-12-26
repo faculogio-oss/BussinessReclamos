@@ -6,7 +6,7 @@ set -e
 A=$(cd "$(dirname "$0")" && pwd); D=$(cygpath -m "$HOME")/voz-argentina; mkdir -p "$D"/{uv,ref,refs,m,out}; cd "$D"
 curl -sSfL -o uv.zip https://github.com/astral-sh/uv/releases/latest/download/uv-x86_64-pc-windows-msvc.zip; /c/Windows/System32/tar.exe -xf uv.zip -C uv
 export UV_PYTHON_INSTALL_DIR=$D/py UV_CACHE_DIR=$D/cache UV_NO_CONFIG=1
-[ -d env ] || uv/uv.exe venv --python 3.11 env; uv/uv.exe pip install --python env/Scripts/python.exe chatterbox-tts==0.1.7
+[ -d env ] || uv/uv.exe venv --python 3.11 env; uv/uv.exe pip install --python env/Scripts/python.exe chatterbox-tts==0.1.7 'setuptools<81'
 L=https://huggingface.co/ResembleAI/Chatterbox-Multilingual-es-mx-latam/resolve/main; B=https://huggingface.co/ResembleAI/chatterbox/resolve/main
 curl -SfL -C - --retry 5 -o m/t3_mtl23ls_v2.safetensors $L/t3_es_mx_latam.safetensors
 curl -SfL -C - --retry 5 -o m/s3gen.pt $L/s3gen_v3.pt
