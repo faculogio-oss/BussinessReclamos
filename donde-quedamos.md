@@ -4,8 +4,8 @@
 
 ## Lo próximo
 
-1. **Que el usuario vea los dos videos de prueba de ARCA (Santo y Cande)** y elija una voz o diga qué cambiar.
-2. **Dejar listo ARCA** y poner la voz en el del banco. ARCA tiene que estar **antes del 1 de enero de 2027**.
+1. **Que el usuario diga qué cambiar del video de ARCA en 3D** (`arca-3d`, voz de Santo). Pidió más calidad, mejores transiciones e imaginación. Se itera **solo este video** hasta aprobar estilo, animación, voz y forma de vender.
+2. **Recién después,** hacer los demás con esa calidad, variando los nichos. ARCA tiene que estar **antes del 1 de enero de 2027**.
 3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Después, los otros seis guiones.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
 5. **El 1 de enero,** comprobar que el servicio de ARCA funcione como dice el manual, antes de mandar los pasos a quien comente DÓLAR.
@@ -18,11 +18,20 @@
 - **En Windows, sin el .json:** alcanza con **un solo audio por video**, con dos segundos de silencio entre frase y frase. Se guarda como `redes/maquina/voces/arca-30.mp3` o `seguro-banco.mp3` y el generador corta las frases solo.
 - La carpeta `voces` no se sube al repo. Si el audio se baja en una PC, hay que copiarlo a la otra.
 
+## El video en 3D
+
+- **Idea:** una historia sola, "la plata que se fue y vuelve": las compras, el 30 % que cae, el héroe adentro del resumen, la cuenta hecha con monedas, el edificio de ARCA, la carrera con los requisitos, la bóveda del 1 de enero, la llave, los pasos y el comentario. La cámara no para; se pasa de escena por la lupa del héroe, con su capa o por la luz de la bóveda.
+- **Cómo se hace** (Linux o nube): bajar three con `npm pack three@0.170.0`, descomprimirlo y correr `TRES=carpeta/package node redes/maquina/producir-3d.js arca`. Con `FOTOS=1,5.5` saca solo esos segundos; con `SONIDO=1`, solo el audio.
+- `redes/maquina/3d/motor3d.js` tiene el héroe y los objetos, para reusar en los demás videos. `arca.js` es la película y `arca.json`, los tiempos de cada palabra y las pausas.
+- **Audio, no está en el repo:** `voces/arca-3d.mp3` (locución) y `voces/musica-heist.mp3` (música, sirve para todos). Están en la cuenta de ElevenLabs del usuario. Los efectos se hacen por código, sin gastar créditos.
+- **El guion cambió** respecto del método y del mapa. Cuando el usuario apruebe el video, actualizar los dos.
+
 ## Estado de los videos
 
 | Video | Dibujos | Voz |
 | --- | --- | --- |
-| ARCA (`arca-30`) | Listos, con el héroe de la lupa | De prueba, con Santo y con Cande |
+| ARCA en 3D (`arca-3d`) | Primera versión, falta que la vea el usuario | De prueba, Santo |
+| ARCA plano (`arca-30`) | Reemplazado por el 3D | Santo y Cande |
 | Seguro no pedido (`seguro-banco`) | Listos, con el héroe de la lupa | Falta |
 | Boleta carísima (`boleta-luz`) | Versión vieja, con texto y sin héroe | Falta |
 | Los otros siete | Solo el guion | Falta |
