@@ -64,10 +64,15 @@ const avisos=[];
 async function preparar(g,n){const voces=g.escenas.filter(s=>s.voz);if(!voces.length)return;
   const ac=new OfflineAudioContext(1,1,48000),mono=(b,i,f)=>{const d=b.getChannelData(0).slice(i,f);let q=0,k=0;for(const x of d)if(Math.abs(x)>.01){q+=x*x;k++}const pk=d.reduce((a,x)=>Math.max(a,Math.abs(x)),0),v=Math.min(.16/Math.sqrt(q/Math.max(1,k)),.95/pk);for(let j=0;j<d.length;j++)d[j]*=v;return d};
   let prop=null,ext;for(ext of['m4a','ogg','opus','mp3','wav'])if(prop=await bajar(`voces/${n}.${ext}`))break;
-  if(prop){const b=await ac.decodeAudioData(prop);cortar(b,voces.length).forEach((r,i)=>voces[i]._a=mono(b,...r));g._voz='grabada'}
+  // Con voces/NOMBRE.json (instante en que empieza cada palabra) los cortes y los dibujos siguen a la voz real
+  const tj=prop&&await bajar(`voces/${n}.json`),tp=tj&&JSON.parse(new TextDecoder().decode(tj));
+  if(tp){const b=await ac.decodeAudioData(prop),cs=voces.map(s=>s.voz.split(/\s+/).length);if(cs.reduce((a,x)=>a+x,0)!==tp.length)throw new Error(`el guion tiene ${cs.reduce((a,x)=>a+x,0)} palabras y los tiempos ${tp.length}`);
+    let k=0;voces.forEach((s,i)=>{const w=tp.slice(k,k+=cs[i]),ini=Math.max(0,w[0]-.05),d=b.getChannelData(0),sr=b.sampleRate;let fin=Math.min(d.length,Math.round((k<tp.length?tp[k]-.05:b.duration)*sr));
+      while(fin>w.at(-1)*sr&&Math.abs(d[fin-1])<.012)fin--;fin=Math.min(d.length,fin+Math.round(.05*sr));s._a=mono(b,Math.round(ini*sr),fin);const f=Math.min(480,s._a.length);for(let j=0;j<f;j++){s._a[j]*=j/f;s._a[s._a.length-1-j]*=j/f}s._pal=w.map(x=>x-ini)});g._voz='grabada'}
+  else if(prop){const b=await ac.decodeAudioData(prop);cortar(b,voces.length).forEach((r,i)=>voces[i]._a=mono(b,...r));g._voz='grabada'}
   else for(let i=0;i<voces.length;i++){const w=await bajar(`voces/${n}/${i+1}.wav`);if(!w)continue;const b=await ac.decodeAudioData(w),[r]=cortar(b,1);voces[i]._a=mono(b,...r);g._voz='provisoria'}
   for(const s of g.escenas){if(!s.voz)continue;const lead=.18,vd=s._a?s._a.length/48000:s.voz.length/14.5;s._lead=lead;s.dur=lead+vd+(s.aire??.22);
-    const m=x=>{if(typeof x!=='string')return x;const i=s.voz.toLowerCase().indexOf(x.toLowerCase());if(i<0)throw new Error(`"${x}" no está en la voz: ${s.voz}`);return lead+vd*i/s.voz.length};
+    const m=x=>{if(typeof x!=='string')return x;const i=s.voz.toLowerCase().indexOf(x.toLowerCase());if(i<0)throw new Error(`"${x}" no está en la voz: ${s.voz}`);if(s._pal){const antes=s.voz.slice(0,i),k=antes.split(/\s+/).length-1;return lead+s._pal[k]}return lead+vd*i/s.voz.length};
     for(const o of s.objetos||[]){o._en=o.en==null?-1:m(o.en);if(o.fin!=null)o._fin=m(o.fin);o._ev={};for(const k in o.ev||{})o._ev[k]=m(o.ev[k]);for(const v of o.mov||[])v._en=m(v.en)}}}
 // El héroe que ayuda a recuperar la plata. Mueve la boca con el volumen de la voz.
 // v: 'capa' (persona), 'perro' (el que trae de vuelta) o 'lupa' (el que encuentra)
