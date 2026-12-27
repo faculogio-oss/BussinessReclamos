@@ -82,7 +82,7 @@ Seguros y boletas excesivas se sumaron al final el 22 de diciembre de 2026: el n
 
 Quien pagó en pesos compras en dólares durante 2026 y no está inscripto en Ganancias ni en Bienes Personales puede pedir que ARCA le devuelva la percepción del 30 %, a partir del 1 de enero de 2027 ([Infobae](https://www.infobae.com/economia/2026/12/10/compras-con-tarjeta-en-el-exterior-como-es-el-tramite-para-pedir-a-arca-la-devolucion-del-30-retenido/), [MDZ](https://www.mdzol.com/sociedad/2026/12/10/arca-como-recuperar-el-30-de-las-compras-en-dolares-hechas-en-2026-2001304.html)).
 
-**Qué es, en criollo:** un adelanto de impuestos. El 30 % se cobra a cuenta de Ganancias o de Bienes Personales ([Resolución General 5617/2024](https://www.argentina.gob.ar/normativa/nacional/norma-407430/texto)). Quien no paga esos impuestos adelantó algo que no debía. En el resumen de la tarjeta figura como **percepción**.
+**Qué es, en criollo:** un adelanto de impuestos. El 30 % se cobra a cuenta de Ganancias o de Bienes Personales (Resolución General 5617/2024, según [iProfesional](https://www.iprofesional.com/impuestos/419311-dolar-arca-ex-afip-mantuvo-30-por-ciento-percepcion-ganancias)). Quien no paga esos impuestos adelantó algo que no debía. En el resumen de la tarjeta figura como **percepción**.
 
 ### Quién puede pedirla
 

@@ -44,6 +44,7 @@ Estos .md son copias de documentos de Claude Docs (los links están al principio
 ## Pendientes de verificar
 
 - Pasos y plazo de acreditación de la devolución de ARCA en 2027.
+- Texto oficial de la RG 5617/2024: que la percepción es a cuenta de Ganancias o Bienes Personales (hoy sale de notas periodísticas).
 - Cuánto tarda AESA en resolver un reclamo.
 - Si hay un plazo máximo para denunciar ante la Superintendencia de Servicios de Salud.
 - Texto oficial del reglamento nuevo de AySA (Resolución ERAS 46/2026).
