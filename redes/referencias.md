@@ -22,6 +22,20 @@ Cifras de ese día. Es una muestra chica y elegida a mano: sirve para tener idea
 
 Las cifras de TikTok y YouTube no se comparan de igual a igual: son plataformas y cuentas distintas.
 
+## Segunda búsqueda: calidad de imagen (27/12/2026)
+
+El usuario pidió buscar en Instagram algo de mejor calidad. **Instagram y Vimeo no dejan ver nada sin iniciar sesión**, y desde la nube YouTube muestra la búsqueda y las miniaturas, pero no reproduce. Se miraron hasta cuatro cuadros por video: sirve para luz, materiales y encuadre, no para ritmo ni sonido.
+
+| Video | Qué enseña |
+| --- | --- |
+| ASN Bank, serie de bichos: [Het Overheersbeestje](https://www.youtube.com/watch?v=LfsCOrV7PB0), [De Eendagsvlieg](https://www.youtube.com/watch?v=Z7UkSXojNoA), [Creature of Habit](https://www.youtube.com/watch?v=-3AM15GoocI) | La más parecida a lo nuestro: un banco que cuenta temas de plata con animales y bichos. Fieltro, lana y costuras a la vista, fondo desenfocado, luz de atrás |
+| [Green Intentions](https://www.youtube.com/watch?v=HhkJnKRF4pQ), de Ambassadors | Luz cálida que entra desde el fondo y recorta al personaje |
+| [Avocado Man](https://www.youtube.com/watch?v=RMYRkUAI3CY), de Blue Zoo | Personaje muy simple; la calidad la dan la luz y los colores de cada escena |
+| [Día de los Muertos](https://www.youtube.com/watch?v=jCQnUuq-TEE) | Contraste de luz cálida y fría sobre las caras |
+| [TaxSlayer, la calculadora Calvin](https://www.youtube.com/watch?v=qURsZa3oRHQ) | Un objeto con ojos y manos alcanza para hacer simpático un trámite de impuestos |
+
+**Qué tomamos:** materiales que parecen hechos a mano, fondo desenfocado, luz con dirección, sombras de contacto y estela en los movimientos rápidos. Los personajes y la historia siguen siendo propios.
+
 ## Qué tomamos
 
 1. **Un personaje propio y fijo.** Los muñecos genéricos son todos iguales.
