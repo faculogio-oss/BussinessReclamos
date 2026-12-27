@@ -6,20 +6,20 @@
 
 | Momento | Qué pasa | Qué deja |
 | --- | --- | --- |
-| 1. La llamada | Suena el teléfono rojo. Alguien grita su problema en una frase | El que mira dice "a mí también" |
+| 1. La llamada | Suena el teléfono rojo. Alguien cuenta su problema **con números**: gasté tanto, me cobraron tanto | El que mira dice "a mí también" |
 | 2. La carpeta | Cae en el escritorio: CASO y una palabra | Marca de serie |
-| 3. Los sospechosos | Tres cosas en la rueda, con patitas que asoman | Intriga |
-| 4. Visión lupa | La lupa muestra al bicho escondido | El poder del héroe |
-| 5. La cuenta | Cuánto se llevó, con "Ejemplo ilustrativo" | Que duela |
-| 6. La puerta | Tres trabas, que son tres preguntas. La clienta contesta | El que mira sabe si le corresponde |
-| 7. La ayuda | Escalera de pasos. Lo personal lo hace siempre el cliente | Qué hacemos y qué no |
-| 8. El cartel | SE BUSCA, con el bicho adentro. Vuelve a sonar el teléfono | "¿Te falta plata? ¡Llamá al detective!" |
+| 3. La prueba | La persona llega con el **papel donde se ve el problema** (resumen, boleta, póliza). Tres renglones y un total que no cierra | El que mira sabe qué papel mirar en su casa |
+| 4. Visión lupa | La lupa recorre los renglones y en cada uno muestra al bicho disfrazado y cuánto se llevó. Después los renglones quedan escritos en el papel | El poder del héroe |
+| 5. Qué es | El nombre del cobro y **qué significa, en una frase**. Quién tiene la plata. Montos con "Ejemplo ilustrativo" | Que se entienda |
+| 6. La puerta | Tres trabas, que son tres preguntas. Al contestar, el cartel pasa a decir la respuesta ("SIN GANANCIAS") con un tilde | El que mira sabe si le corresponde |
+| 7. La ayuda | Tres tarjetas en el corcho, cada una con **su dibujo**: qué juntar, dónde entrar, qué pedir. Lo personal lo hace siempre el cliente | Qué hacemos y qué no |
+| 8. El cartel | SE BUSCA, con el bicho adentro y **la palabra para buscar en el papel**. Un solo pedido: guardar, mandar o comentar. Vuelve a sonar el teléfono | "¿Te falta plata? ¡Llamá al detective!" |
 
 **Personajes.** El detective es el héroe de la lupa con sombrero (voz: Santo). Quien llama es un monedero con cierre dorado (voz: Cande); con otro color es otra persona. Los bichos son una familia: cambian el color, el disfraz y lo que dice la panza.
 
 ## Lo que cambia en cada caso
 
-Quién llama y su primera frase, la palabra de la carpeta, los tres sospechosos con sus disfraces, el monto, las tres trabas, lo que dice la puerta al abrirse y el cierre. El escenario, los personajes, la música y los sonidos se reusan.
+Quién llama y su primera frase, la palabra de la carpeta, los tres sospechosos con sus disfraces, el monto, las tres trabas, lo que dice la puerta al abrirse y el cierre. El escenario, los personajes, la música y los sonidos se reusan: la oficina, la carpeta, el cartel y el corcho de pasos están en `maquina/3d/serie.js`; la clienta, en `monedero.js`.
 
 ## Reglas
 
@@ -29,13 +29,14 @@ Quién llama y su primera frase, la palabra de la carpeta, los tres sospechosos 
 4. Una traba puede dar mal. Mostrar un caso que **no** corresponde también genera confianza.
 5. Nunca se pide una clave.
 6. Los clientes son personajes, no testimonios.
-7. Los datos salen de [manual-reclamos-sin-abogado.md](../manual-reclamos-sin-abogado.md).
+7. **Prueba de claridad:** quien no sabe nada del tema tiene que poder contestar al final qué le cobraron, dónde se ve, quién tiene la plata, si le corresponde y qué hacer. Si no, se corrige.
+8. Los datos salen de [manual-reclamos-sin-abogado.md](../manual-reclamos-sin-abogado.md).
 
 ## Varios casos del mismo nicho: ARCA
 
 | Caso | Quién llama | Sospechosos | Qué cambia |
 | --- | --- | --- | --- |
-| **DÓLAR** (hecho, `arca2`) | "¡Me falta plata!" | Vuelo, serie, zapatillas | La puerta abre: puede pedirla desde el 1 de enero |
+| **DÓLAR** (hecho, `caso-dolar`) | "Gasté doscientos mil, ¡y me cobraron doscientos sesenta!" | Vuelo, serie, zapatillas | La puerta abre: puede pedirla desde el 1 de enero |
 | **VIAJE** | Un jubilado que volvió de viaje | Hotel, comida, cajero automático | Las extracciones en el exterior también cuentan |
 | **ABONOS** | Una monotributista | Música, juegos, programas | Montos chicos que se juntan durante todo el año |
 | **SUELDO** | Un empleado al que le retienen Ganancias | Los mismos | La traba de Ganancias no salta: hay otra puerta, SIRADIG, por medio del empleador |
