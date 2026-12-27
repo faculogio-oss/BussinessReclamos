@@ -4,7 +4,7 @@
 
 ## Lo próximo
 
-1. **Que el usuario elija entre las cuatro voces argentinas gratis** (ver más abajo). ElevenLabs queda como alternativa. Las ocho voces gratis que probamos en la PC no le gustaron: no volver a ofrecerlas.
+1. **Que el usuario elija dos voces de ElevenLabs, una de hombre y una de mujer** (ver más abajo), y hacer un video de prueba con cada una. ElevenLabs queda como alternativa. Las ocho voces gratis que probamos en la PC no le gustaron: no volver a ofrecerlas.
 2. **Poner esa voz** en los videos de ARCA y del banco. ARCA tiene que estar **antes del 1 de enero de 2027**.
 3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Después, los otros seis guiones.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
@@ -22,6 +22,7 @@
 
 ## La voz con ElevenLabs
 
+- **27/12/2026:** el usuario conectó su cuenta gratis (10.000 créditos por mes; **no gastar plata real**). Se le mandaron cuatro muestras, modelo `eleven_v4`: Santo (`CNBiCLtxaJJKQwl4Hq2q`), Juanchi (`CzkPDbeaChfMe9viILX7`), Cande (`yFykvY9iSJewrANOC0cU`) y Carolina (`0LdgqX7HWxqwl7GGMBS4`). **Falta que elija una de hombre y una de mujer.**
 - El plan gratis sirve para **probar voces**, pero no incluye licencia comercial. Para los videos del negocio hace falta el plan pago más barato (figuraba a 1 dólar el primer mes y después 6). Revisarlo en su página antes de publicar.
 - Alcanza con **un solo audio por video**, con dos segundos de silencio entre frase y frase. Se guarda como `redes/maquina/voces/arca-30.mp3` o `seguro-banco.mp3` y el generador corta las frases solo.
 - La carpeta `voces` no se sube al repo. Si el audio se baja en una PC, hay que copiarlo a la otra.
