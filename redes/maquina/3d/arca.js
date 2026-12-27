@@ -43,13 +43,13 @@ export default function(p,boca,dur){
   const e2=()=>{const s=escenario('#8B7BFF','#D9D1FF','#F7F4FF',{niebla:'#D9D1FF',cerca:26,lejos:60,contra:'#FFC9E0'}),h=new Heroe(s),cam=camara(),b=new Bicho(s);const en=p('Percepción:')-.02,tr=p('treinta'),qn=p('quinientos'),se=p('se'),ci=p('ciento',0),cn=p('cincuenta'),yq=p('¿Y');
     // Letras impresas gigantes, como edificios de tinta
     const ti=mat('#2B2560',{roughness:.5}),ti2=mat('#A79DE8');[['CUOTA 3 DE 12',-10,0],['KIOSCO',-16,1],['SUPERMERCADO',-22,0]].forEach(([w,z,k])=>{const m=texto3d(w,2.6,.9,k?ti2:mat('#C3BBF3'));m.position.set(k?-2:1.5,1.25,z);s.add(m)});for(let i=0;i<9;i++)s.add(caja(60,.03,.1,.01,mat('#C9C1F6'),0,.02,4-i*3));
-    const le=[...'PERCEPCIÓN'].map((l,i)=>{const m=texto3d(l,.86,.4,mat('#E8243F',{roughness:.3}));m.position.set((i-4.5)*.655-(i>8?.0:0)+(i>7?-.14:0),0,-2.4);s.add(m);return m});
+    const le=[...'PERCEPCIÓN'].map((l,i)=>{const m=texto3d(l,.57,.3,mat('#E8243F',{roughness:.3}));m.position.z=-1.6;s.add(m);return m});{const an=le.map(m=>m.geometry.boundingBox.max.x-m.geometry.boundingBox.min.x+.05);let x=-an.reduce((a,b)=>a+b)/2;le.forEach((m,i)=>{m.position.x=x+an[i]/2;x+=an[i]})}
     const lin=new T.Group();s.add(lin);const so=mat('#E9B36B');const bi=[...Array(10)].map((_,i)=>{const g=new T.Group(),m=billete(false,.6);m.position.y=-.32;g.add(m,caja(.07,.3,.12,.02,so,-.3,.1,.03),caja(.07,.3,.12,.02,so,.3,.1,.03));g.position.set(-2.2+(i%5)*1.1,i<5?7.35:6.1,-1);lin.add(g);g.m=m;return g});for(const y of[7.4,6.15]){const c=malla(new T.CylinderGeometry(.03,.03,30,6),mat('#fff'),0,y,-1);c.rotation.z=Math.PI/2;lin.add(c)}
     const m5=texto3d('$500.000',.84,.28,mat(C.n)),n1=texto3d('$150.000',.84,.28,mat(C.r,{roughness:.3})),cf=confeti(s,40,[C.g,'#BFF3D6',C.w]);s.add(m5,n1);
     const den=[0,1,2].map(i=>{const m=billete(false,.95);s.add(m);return m}),pol=confeti(s,30,['#C3BBF3',C.w]);
     const co=[7,8,9],tm=i=>se+.02+i*.2;
     return{s,en,tr:{tipo:'lupa',d:.5},nota:qn,notaFin:1e9,yNota:150,lente:()=>h.lente(cam),pintar(t){
-      le.forEach((m,i)=>{const q=E.rebote(seg(t,en-.3+i*.035,.5)),f=E.in(seg(t,qn-.5+i*.012,.3));m.position.y=lerp(12,5.1,q)+f*7+(m.geometry.boundingBox?0:0)+(i===8?.09:0);m.rotation.z=(1-q)*(i%2?1:-1);m.visible=f<1});
+      le.forEach((m,i)=>{const q=E.rebote(seg(t,en-.3+i*.035,.5)),f=E.in(seg(t,qn-.5+i*.012,.3));m.position.y=lerp(12,5.1,q)+f*7+(i===8?.065:0);m.rotation.z=(1-q)*(i%2?1:-1);m.visible=f<1});
       const lq=E.back(seg(t,qn-.38,.45));lin.position.y=lerp(7,0,lq);lin.visible=lq>0;
       sale(m5,t,qn-.05);m5.position.set(0,8.65,-1);const cam5=t>ci-.03;m5.visible=m5.visible&&!cam5;n1.visible=cam5;n1.position.set(0,8.65,-1);n1.scale.setScalar(E.back(seg(t,ci-.05,.3))*(1+Math.max(0,Math.sin(seg(t,cn,.3)*3.14))*.12)+.001);n1.rotation.y=m5.rotation.y=Math.sin(t*2.4)*.12;
       bi.forEach((g,i)=>{const k=co.indexOf(i);g.rotation.z=Math.sin(t*4+i)*.07;const c=k>=0&&t>tm(k)+.09;g.m.visible=!c;if(k===0)cf.tirar(t-tm(2)-.1,1.6,6,0,.55)});
