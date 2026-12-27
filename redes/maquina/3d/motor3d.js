@@ -202,14 +202,19 @@ let expo=1;const dib=(e,t)=>{const n=expo,rr=n>1?rN:rA;let cam;if(n>1){R.setRend
 let soloMedir=false;const huella=(e,t)=>{soloMedir=true;const c=e.pintar(t);soloMedir=false;const l=e.lente(),p=new T.Vector3(0,0,-14).applyMatrix4(c.matrixWorld),v=new T.Vector3(Math.sin(1)*0,4,-5).project(c);return[l.x,l.y,l.r,c.position.x,c.position.y,c.position.z,p.x,p.y,v.x*W/2,v.y*H/2]};
 export function pintar(peli,t,vivo=true){const es=peli.escenas;let i=es.length-1;while(i>0&&t<es[i].en)i--;let n=1;if(vivo){const e=es[i],a=huella(e,t),b=huella(e,t+1/60),d=Math.max(Math.hypot(a[0]-b[0],a[1]-b[1]),Math.abs(a[2]-b[2])*1.3,Math.hypot(a[8]-b[8],a[9]-b[9]));n=Math.max(Math.min(12,Math.round(d/5)),e.min?.(t)||1)}
   expo=n;unCuadro(peli,t);expo=1}
+// Cierre redondo de dibujo animado, y destello de foto policial
+const telon=(l,r)=>{c2.fillStyle='#17153B';c2.beginPath();c2.rect(0,0,W,H);c2.moveTo(l.x+Math.max(0,r),l.y);c2.arc(l.x,l.y,Math.max(0,r),0,Math.PI*2,true);c2.closePath();c2.fill();if(r>2&&r<1450){c2.lineWidth=16;c2.strokeStyle='#FFC21A';c2.beginPath();c2.arc(l.x,l.y,r,0,7);c2.stroke()}};
 function unCuadro(peli,t){const es=peli.escenas;let i=es.length-1;while(i>0&&t<es[i].en)i--;c2.globalAlpha=1;const sig=es[i+1],act=es[i];
   const ent=sig&&sig.tr&&t>=sig.en-sig.tr.d?sig:null;
   if(ent){const q=(t-(ent.en-ent.tr.d))/ent.tr.d,tp=ent.tr.tipo;
     c2.drawImage(dib(act,t),0,0,W,H);
     if(tp==='lupa'){const l=act.lente(),r=l.r*.99,b=dib(ent,t),z=Math.max(lerp(.86,1,E.io(q)),Math.min(1,(r+Math.hypot(l.x-W/2,l.y-H/2)*.6)/(W/2)));c2.save();c2.beginPath();c2.arc(l.x,l.y,r,0,7);c2.clip();c2.globalAlpha=E.io(cl(q*2.1));const e=E.io(cl(q*1.15));c2.translate(lerp(l.x,W/2,e),lerp(l.y,H/2,e));c2.scale(z,z);c2.drawImage(b,-W/2,-H/2,W,H);c2.restore();c2.globalAlpha=1;const s=c2.createRadialGradient(l.x,l.y,r*.8,l.x,l.y,r);s.addColorStop(0,'rgba(30,14,80,0)');s.addColorStop(1,'rgba(30,14,80,.42)');c2.fillStyle=s;c2.beginPath();c2.arc(l.x,l.y,r,0,7);c2.fill()}
     else if(tp==='latigo'){const f=x=>E.io(cl(x)),A=document.createElement('canvas');A.width=W*2;A.height=H;const a=A.getContext('2d');a.drawImage(lienzo,0,0);a.drawImage(dib(ent,t),W,0,W,H);const n=26,d=.55/FPS/ent.tr.d;for(let i=0;i<n;i++){c2.globalAlpha=1/(i+1);c2.drawImage(A,-f(q+(i/(n-1)-.5)*d*1.6)*W,0)}c2.globalAlpha=1}
+    else if(tp==='iris'){const l=act.lente(),r=lerp(1500,0,E.io(cl(q)));telon(l,r)}
   }else{c2.drawImage(dib(act,t),0,0,W,H);
+    if(act.tr?.tipo==='iris'&&t<act.en+.4)telon(act.lente(),1500*E.io((t-act.en)/.4));
     if(act.nota&&t>act.nota&&t<act.notaFin){const y=act.yNota||AY;c2.globalAlpha=.85*cl((t-act.nota)*4);c2.font='700 34px Barlow';c2.textAlign='left';c2.fillStyle='#17153B';c2.beginPath();c2.roundRect(56,y-40,c2.measureText('Ejemplo ilustrativo').width+48,58,29);c2.fill();c2.fillStyle='#fff';c2.fillText('Ejemplo ilustrativo',80,y);c2.globalAlpha=1}}
+  if(act.flash){let k=0;for(const x of act.flash)k=Math.max(k,t<x?0:Math.pow(1-seg(t,x,.24),2)*.8);if(k>.01){c2.fillStyle=`rgba(255,255,255,${k})`;c2.fillRect(0,0,W,H)}}
   const v=c2.createRadialGradient(W/2,H*.46,H*.36,W/2,H*.5,H*.74);v.addColorStop(0,'rgba(20,8,50,0)');v.addColorStop(1,'rgba(20,8,50,.3)');c2.fillStyle=v;c2.fillRect(0,0,W,H)}
 // Pone un objeto pegado a la cámara, a distancia d (sirve para tapar el cuadro y pasar de una escena a otra)
 export const pegar=(o,cam,d,x,y,rx,ry,rz)=>{o.position.copy(cam.localToWorld(new T.Vector3(x,y,-d)));o.quaternion.copy(cam.quaternion).multiply(new T.Quaternion().setFromEuler(new T.Euler(rx,ry,rz)))};
