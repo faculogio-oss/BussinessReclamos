@@ -1,0 +1,61 @@
+# La serie: el detective que busca tu plata
+
+27 de diciembre de 2026. **Formato elegido por el usuario** para todos los reels: un detective te ayuda a recuperar la plata que los bichos te sacan. Cada episodio es un caso. El mismo nicho puede tener varios casos con pocas diferencias, y los demás nichos siguen la misma modalidad.
+
+## Lo que nunca cambia
+
+| Momento | Qué pasa | Qué deja |
+| --- | --- | --- |
+| 1. La llamada | Suena el teléfono rojo. Alguien grita su problema en una frase | El que mira dice "a mí también" |
+| 2. La carpeta | Cae en el escritorio: CASO y una palabra | Marca de serie |
+| 3. Los sospechosos | Tres cosas en la rueda, con patitas que asoman | Intriga |
+| 4. Visión lupa | La lupa muestra al bicho escondido | El poder del héroe |
+| 5. La cuenta | Cuánto se llevó, con "Ejemplo ilustrativo" | Que duela |
+| 6. La puerta | Tres trabas, que son tres preguntas. La clienta contesta | El que mira sabe si le corresponde |
+| 7. La ayuda | Escalera de pasos. Lo personal lo hace siempre el cliente | Qué hacemos y qué no |
+| 8. El cartel | SE BUSCA, con el bicho adentro. Vuelve a sonar el teléfono | "¿Te falta plata? ¡Llamá al detective!" |
+
+**Personajes.** El detective es el héroe de la lupa con sombrero (voz: Santo). Quien llama es un monedero con cierre dorado (voz: Cande); con otro color es otra persona. Los bichos son una familia: cambian el color, el disfraz y lo que dice la panza.
+
+## Lo que cambia en cada caso
+
+Quién llama y su primera frase, la palabra de la carpeta, los tres sospechosos con sus disfraces, el monto, las tres trabas, lo que dice la puerta al abrirse y el cierre. El escenario, los personajes, la música y los sonidos se reusan.
+
+## Reglas
+
+1. El detective **ayuda a reclamar, no promete ganar**: "podés pedir", nunca "te van a devolver".
+2. El cartel dice **SE BUSCA**, no "atrapado".
+3. Los bichos son los **cobros**, no las personas ni las empresas. Sin logos ni marcas, sin decir "robo" ni "estafa".
+4. Una traba puede dar mal. Mostrar un caso que **no** corresponde también genera confianza.
+5. Nunca se pide una clave.
+6. Los clientes son personajes, no testimonios.
+7. Los datos salen de [manual-reclamos-sin-abogado.md](../manual-reclamos-sin-abogado.md).
+
+## Varios casos del mismo nicho: ARCA
+
+| Caso | Quién llama | Sospechosos | Qué cambia |
+| --- | --- | --- | --- |
+| **DÓLAR** (hecho, `arca2`) | "¡Me falta plata!" | Vuelo, serie, zapatillas | La puerta abre: puede pedirla desde el 1 de enero |
+| **VIAJE** | Un jubilado que volvió de viaje | Hotel, comida, cajero automático | Las extracciones en el exterior también cuentan |
+| **ABONOS** | Una monotributista | Música, juegos, programas | Montos chicos que se juntan durante todo el año |
+| **SUELDO** | Un empleado al que le retienen Ganancias | Los mismos | La traba de Ganancias no salta: hay otra puerta, SIRADIG, por medio del empleador |
+| **DÓLARES PROPIOS** | Alguien que pagó la tarjeta con sus dólares | La lupa no encuentra ningún bicho | No hubo percepción: no hay nada que pedir |
+
+## Un caso por cada nicho
+
+| Nicho | Carpeta | Primera frase | El bicho | Las tres trabas | La puerta |
+| --- | --- | --- | --- | --- | --- |
+| Bancos | SEGURO | "¡Pago un seguro que no pedí!" | Disfrazado de paraguas en el resumen | ¿Lo pediste? · ¿Reclamaste al banco? · ¿Pasaron 10 días hábiles? | Banco Central, gratis |
+| Luz | HELADERA | "¡Volvió la luz y murió la heladera!" | Chispa, escondido en el enchufe | ¿La guardaste? · ¿Hay informe técnico? · ¿Hay número de reclamo? | La distribuidora, y después el ente |
+| Boletas | BOLETA | "¡Me vino el triple!" | Gordo, adentro del medidor | ¿Subió el consumo o la tarifa? · ¿Pasó el 75 %? · ¿Sacaste la foto? | La empresa tiene que probarlo |
+| Compras | CAJA | "¡No me aceptan la devolución!" | Con gorra de vendedor | ¿Fue por internet? · ¿Hace menos de 10 días? · ¿Está en las excepciones? | Botón de arrepentimiento |
+| Prepagas | REINTEGRO | "¡Me devolvieron de menos!" | Con guardapolvo, mordiendo el reintegro | ¿Qué dice tu plan? · ¿Tenés la factura? · ¿Lo pediste por escrito? | Superintendencia de Servicios de Salud |
+| Vuelos | VOUCHER | "¡Me cancelaron y me dan un voucher!" | Con gorra de piloto, envuelto para regalo | ¿Canceló la aerolínea? · ¿Volaste igual? · ¿Tenés los tickets? | El reembolso, por el mismo medio de pago |
+| Internet | INTERNET | "¡Once días sin internet y pagué todo!" | Mordiendo el cable | ¿Anotaste los días? · ¿Reclamaste? · ¿Tenés el número? | ENACOM, gratis |
+| Seguros | SILENCIO | "¡El seguro no me contesta!" | Dormido arriba del mail | ¿Es tu propio seguro? · ¿Mandaste todo? · ¿Pasaron 30 días corridos? | La ley lo toma como aceptado. Avisar el plazo de un año para ir a juicio |
+
+Los guiones completos se escriben cuando el usuario apruebe el episodio modelo. Las locuciones viejas de [videos-metodo-y-guiones.md](videos-metodo-y-guiones.md) sirven como fuente de datos.
+
+## Cierres
+
+Uno de cada dos o tres episodios pide comentar la palabra de la carpeta; los demás, guardar o mandárselo a alguien. El lema va siempre al final.

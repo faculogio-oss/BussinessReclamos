@@ -8,6 +8,10 @@
    "archivo": "arca2-cande.mp3",
    "filtro": "highpass=f=320,lowpass=f=4200",
    "palabras": "¡Detective!|.07 ¡Me|.96 falta|1.12 plata!|1.45 Un|2.24 vuelo,|2.4 una|2.96 serie,|3.2 y|3.76 unas|3.84 zapatillas.|4.1 ¡Todo|5.08 en|5.36 dólares!|5.48 ¿Y|6.56 la|6.6 perdí?|6.78 Sí.|7.63 No.|8.3 Tampoco.|9.06 ¿Y|10.01 me|10.08 ayudás?|10.16"
+  },
+  "L": {
+   "archivo": "arca2-lema.mp3",
+   "palabras": "¿Te|.07 falta|.2 plata?|.45 ¡Llamá|1.2 al|1.55 detective!|1.68"
   }
  },
  "segunda": "C",
@@ -41,7 +45,7 @@
    "S",
    4.32,
    5.12,
-   0.6
+   0.42
   ],
   [
    "S",
@@ -155,7 +159,7 @@
    "S",
    25.43,
    26.62,
-   0.9
+   0.75
   ],
   [
    "C",
@@ -179,11 +183,17 @@
    "S",
    30.36,
    34.16,
+   0.25
+  ],
+  [
+   "L",
+   0.03,
+   2.45,
    0
   ]
  ],
  "musica": "musica-heist.mp3",
- "cola": 1.3,
+ "cola": 1.1,
  "musicaRepite": [
   12.857,
   8.571
