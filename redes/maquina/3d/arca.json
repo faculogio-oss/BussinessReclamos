@@ -1,11 +1,48 @@
 {
-"voz": "arca-lupa.mp3",
+"voz": "arca-v4.mp3",
 "musica": "musica-heist.mp3",
-"cola": 3.6,
-"pausas": [],
-"palabras": "¿Compraste|.07 en|.5 dólares|.62 con|1.0 la|1.12 tarjeta|1.24 en|1.6 2026?|1.7 Te|2.95 mordieron|3.05 el|3.5 treinta|3.6 por|3.95 ciento...|4.1 y|4.9 ni|5.0 te|5.1 enteraste.|5.2 Mirá|6.1 tu|6.35 resumen.|6.5 ¿No|7.2 ves|7.35 nada?|7.5 Yo|8.1 sí.|8.3 ¡Visión|8.9 lupa!|9.25 Supermercado...|10.1 cuotas...|11.4 ¡Te|12.5 encontré!|12.6 Se|13.4 llama|13.5 percepción.|13.8 Gastaste|14.9 quinientos|15.4 mil,|15.9 se|16.4 comió|16.5 ciento|16.85 cincuenta|17.2 mil.|17.7 ¿Y|18.4 dónde|18.5 los|18.8 escondió?|18.95 En|19.8 ARCA.|19.95 Pero|20.8 esa|21 plata|21.15 se|21.5 puede|21.6 pedir|21.9 de|22.2 vuelta.|22.3 Si|23.1 pagaste|23.2 en|23.6 pesos,|23.7 y|24.3 no|24.4 estás|24.5 inscripto|24.7 en|25.2 Ganancias,|25.3 ni|26 en|26.1 Bienes|26.2 Personales,|26.5 podés|27.3 reclamarla.|27.6 ¡Se|28.5 abre|28.6 el|28.9 primero|29 de|29.35 enero!|29.5 La|30.3 clave|30.4 la|30.7 ponés|30.8 vos,|31.1 yo|31.5 ni|31.65 miro.|31.75 El|32.5 paso|32.6 a|32.9 paso,|33 te|33.4 lo|33.5 doy|33.6 yo.|33.8 Comentá|34.6 la|35 palabra...|35.1 dólar.|35.9 Y|36.7 en|36.8 enero|36.9 te|37.2 lo|37.3 mando.|37.4",
+"cola": 1.3,
+"pausas": [
+[
+10.6,
+0.15
+],
+[
+13.06,
+0.15
+],
+[
+13.98,
+0.1
+],
+[
+18.93,
+0.5
+],
+[
+21.3,
+0.45
+],
+[
+28.28,
+0.1
+],
+[
+29.87,
+0.65
+],
+[
+33.95,
+0.1
+],
+[
+35.13,
+0.12
+]
+],
+"palabras": "¿Compraste|.08 en|.56 dólares|.72 con|1.08 la|1.2 tarjeta|1.28 en|1.64 2026?|1.76 Te|3.08 mordieron|3.28 el|3.76 treinta|3.92 por|4.32 ciento...|4.56 y|5.21 ni|5.44 te|5.6 enteraste.|5.8 Mirá|6.74 tu|6.92 resumen.|7.08 ¿No|7.82 ves|7.95 nada?|8.08 Yo|8.74 sí.|8.96 ¡Visión|9.48 lupa!|10.0 Supermercado...|10.75 cuotas...|12.24 ¡Te|13.155 encontré!|13.28 Se|14.14 llama|14.28 percepción.|14.64 Gastaste|15.75 quinientos|16.24 mil,|16.72 se|17.12 comió|17.28 ciento|17.76 cincuenta|18.16 mil.|18.6 ¿Y|19.09 dónde|19.2 los|19.52 escondió?|19.68 En|20.41 ARCA.|20.72 Pero|21.46 esa|21.6 plata|21.84 se|22.16 puede|22.32 pedir|22.56 de|22.8 vuelta.|22.92 Si|23.54 pagaste|23.68 en|24.04 pesos,|24.16 y|24.68 no|24.8 estás|24.88 inscripto|25.2 en|25.57 Ganancias,|25.64 ni|26.24 en|26.36 Bienes|26.44 Personales,|26.72 podés|27.41 reclamarla.|27.64 ¡Se|28.39 abre|28.64 el|28.8 primero|29.0 de|29.28 enero!|29.36 La|29.99 clave|30.16 la|30.48 ponés|30.64 vos,|30.92 yo|31.28 ni|31.6 miro.|31.76 El|32.31 paso|32.48 a|32.68 paso,|32.8 te|33.27 lo|33.36 doy|33.48 yo.|33.68 Comentá|34.09 la|34.48 palabra...|34.64 dólar.|35.23 Y|36.0 en|36.08 enero|36.28 te|36.67 lo|36.76 mando.|36.88",
 "musicaRepite": [
 12.857,
-4.286
+8.571
 ]
 }

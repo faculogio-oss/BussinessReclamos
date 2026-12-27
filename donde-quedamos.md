@@ -4,7 +4,7 @@
 
 ## Lo próximo
 
-1. **Que el usuario diga qué cambiar de la tercera versión del video de ARCA en 3D** (`arca-3d`, voz de Santo). El 3D ya le gusta. Pidió que el héroe use la lupa como un poder, más dinamismo y dibujos menos genéricos. Se itera **solo este video** hasta aprobar estilo, animación, voz y forma de vender.
+1. **Que el usuario diga qué cambiar de la cuarta versión del video de ARCA en 3D** (`arca-3d`, voz de Santo). El 3D ya le gusta. Pidió que el héroe use la lupa como un poder, más dinamismo y dibujos menos genéricos. Se itera **solo este video** hasta aprobar estilo, animación, voz y forma de vender.
 2. **Recién después,** hacer los demás con esa calidad, variando los nichos. ARCA tiene que estar **antes del 1 de enero de 2027**.
 3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Después, los otros seis guiones.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
@@ -23,6 +23,8 @@
 - **Regla:** la cabeza del héroe es su poder, la **visión lupa**. Amplía de verdad lo que tiene atrás y muestra cosas que a simple vista no se ven. Todo video tiene que usarla para encontrar algo.
 - **Idea del de ARCA:** en una mesa de cocina con mate, el héroe revisa el resumen y encuentra a la percepción: un bicho con visera de contador y un 30 % en la panza. Se come tres de cada diez billetes, el héroe sigue sus huellas hasta el archivero de ARCA, lee la letra chica con la lupa y el cajón se abre el 1 de enero. Cuando el cliente pone la clave, se tapa los ojos.
 - **Look:** como un muñeco hecho a mano (fieltro, capa tejida, bicho peludo), con fondo desenfocado y luz de cine. Sale de las referencias de [referencias.md](redes/referencias.md).
+- **Movimiento:** `3d/fisica.js` simula peso e inercia de cada parte del cuerpo, de la cámara y del bicho; las escenas solo dicen a dónde va cada cosa. Las pausas de la voz tienen que caer en un silencio: si cortan una palabra, el programa frena.
+- **Permiso de red:** el entorno de la nube `BussinessReclamos` permite bajar los audios de ElevenLabs (`storage.googleapis.com`).
 - **Cómo se hace** (Linux o nube): bajar three con `npm pack three@0.170.0`, descomprimirlo y correr `TRES=carpeta/package node redes/maquina/producir-3d.js arca`. Con `FOTOS=1,5.5` saca solo esos segundos; con `SONIDO=1`, solo el audio. El render completo tarda de 30 a 45 minutos; con `CUADROS=carpeta` se puede cortar y retomar.
 - `redes/maquina/3d/motor3d.js` tiene el héroe y los objetos, para reusar en los demás videos. `arca.js` es la película y `arca.json`, los tiempos de cada palabra y las pausas.
 - **Audio, no está en el repo:** `voces/arca-lupa.mp3` (locución) y `voces/musica-heist.mp3` (música, sirve para todos). Están en la cuenta de ElevenLabs del usuario. Los efectos se hacen por código, sin gastar créditos.
@@ -32,7 +34,7 @@
 
 | Video | Dibujos | Voz |
 | --- | --- | --- |
-| ARCA en 3D (`arca-3d`) | Tercera versión, falta que la vea el usuario | De prueba, Santo |
+| ARCA en 3D (`arca-3d`) | Cuarta versión, falta que la vea el usuario | De prueba, Santo |
 | ARCA plano (`arca-30`) | Reemplazado por el 3D | Santo y Cande |
 | Seguro no pedido (`seguro-banco`) | Listos, con el héroe de la lupa | Falta |
 | Boleta carísima (`boleta-luz`) | Versión vieja, con texto y sin héroe | Falta |
