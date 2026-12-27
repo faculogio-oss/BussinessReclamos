@@ -14,7 +14,9 @@ const dv=v0.length/SR+pau.reduce((a,x)=>a+x[1],0),dur=dv+g.cola,N=Math.round(dur
 {let i=0,o=0;for(const[c,d]of[...pau,[v0.length/SR,0]]){const f=Math.min(v0.length,Math.round(c*SR));for(let k=i;k<f;k++){const b=Math.min(1,(k-i)/200,(f-k)/200);voz[o++]=v0[k]*b}i=f;o+=Math.round(d*SR)}}
 {let q=0,k=0;for(const x of voz)if(Math.abs(x)>.01){q+=x*x;k++}const m=.15/Math.sqrt(q/k);for(let i=0;i<L;i++)voz[i]*=m}
 const boca=[...Array(N)].map((_,i)=>{const a=Math.floor(i/FPS*SR);let q=0;for(let j=a;j<Math.min(a+1900,L);j++)q+=voz[j]**2;return+Math.min(1,Math.sqrt(q/1900)*4.3).toFixed(3)});
-async function banda(){const s=(await import(`${D}/3d/sonidos.mjs`)).mezclar({ev:(await cargarSonidos())(p),voz,L,SR,dur,mus:leer(`${D}/voces/${g.musica}`,2)});const f=path.join(tmp,'a.f32');fs.writeFileSync(f,Buffer.from(s.buffer));return f}
+async function banda(){const s=(await import(`${D}/3d/sonidos.mjs`)).mezclar({ev:(await cargarSonidos())(p),voz,L,SR,dur,mus:musica()});const f=path.join(tmp,'a.f32');fs.writeFileSync(f,Buffer.from(s.buffer));return f}
+// La música se alarga repitiendo compases: musicaRepite = [segundo, duración]
+function musica(){const m=leer(`${D}/voces/${g.musica}`,2);if(!g.musicaRepite)return m;const[c,d]=g.musicaRepite.map(x=>Math.round(x*SR)*2),o=new Float32Array(m.length+d),X=SR*.04*2;for(let i=0;i<o.length;i++){const q=Math.min(1,Math.max(0,(i-c)/X));o[i]=(q<1?m[i]*(1-q):0)+(q>0?m[i-d]*q:0)}return o}
 async function cargarSonidos(){const s=fs.readFileSync(`${D}/3d/${n}.js`,'utf8'),i=s.indexOf('export const sonidos=');return(await import('data:text/javascript,'+encodeURIComponent(s.slice(i)))).sonidos}
 const af=f=>['-f','f32le','-ar',''+SR,'-ac','2','-i',f],fil=['-af','loudnorm=I=-14:TP=-1.5:LRA=11','-ar',''+SR,'-c:a','aac','-b:a','192k'];
 const srv=http.createServer((q,r)=>{const u=decodeURIComponent(q.url.split('?')[0]);if(u==='/'){r.setHeader('Content-Type','text/html; charset=utf-8');return r.end('<!DOCTYPE html><meta charset="utf-8"><canvas id="c" width="1080" height="1920"></canvas><script type="importmap">{"imports":{"three":"/tres/build/three.module.js","three/addons/":"/tres/examples/jsm/"}}</script>')}

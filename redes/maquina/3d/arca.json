@@ -1,3 +1,52 @@
-{"voz":"arca-3d.mp3","musica":"musica-heist.mp3","cola":1.3,
-"pausas":[[2.9,0.15],[5.36,0.35],[6.32,0.3],[7.4,0.45],[9.18,0.5],[12.46,0.6],[14.06,0.5],[14.78,0.55],[16.28,0.35],[20.3,0.2],[22.5,0.8],[23.84,0.15],[25.54,0.3]],
-"palabras":"¿Compraste|0.067 en|0.56 dólares|0.68 con|1.08 la|1.2 tarjeta|1.28 en|1.64 2026|1.76 Te|3.1 cobraron|3.2 un|3.68 treinta|3.84 por|4.24 ciento|4.4 extra.|4.72 ¿No|5.44 me|5.6 creés?|5.76 Abrí|6.4 tu|6.6 resumen.|6.72 Ahí|7.52 está:|7.76 percepción.|8.24 Si|9.2 gastaste|9.32 quinientos|9.76 mil|10.16 pesos,|10.4 son|11.04 ciento|11.2 cincuenta|11.52 mil.|11.92 ¿Y|12.544 quién|12.8 tiene|13.04 esa|13.28 plata?|13.44 ARCA.|14.16 Pero|14.914 la|15 podés|15.12 pedir|15.36 de|15.56 vuelta.|15.68 Si|16.293 pagaste|16.4 en|16.72 pesos,|16.92 y|17.413 no|17.52 estás|17.6 inscripto|17.92 en|18.293 Ganancias|18.36 ni|18.92 en|19 Bienes|19.08 Personales.|19.36 La|20.32 puerta|20.48 se|20.96 abre|21.08 el|21.28 primero|21.48 de|21.8 enero.|21.96 La|22.55 clave|22.64 la|22.88 ponés|23.04 vos.|23.48 Los|23.867 pasos,|24 te|24.613 los|24.72 paso|24.84 yo.|25.28 Comentá|25.6 dólar,|26 y|26.48 en|26.56 enero|26.76 te|26.96 los|27.12 mando.|27.36"}
+{
+"voz": "arca-lupa.mp3",
+"musica": "musica-heist.mp3",
+"cola": 1.5,
+"pausas": [
+[
+7.75,
+0.1
+],
+[
+8.8,
+0.35
+],
+[
+12.44,
+0.3
+],
+[
+17.93,
+0.55
+],
+[
+19.22,
+0.5
+],
+[
+20.06,
+0.3
+],
+[
+27.44,
+0.3
+],
+[
+29.08,
+0.25
+],
+[
+31.4,
+0.1
+],
+[
+33.09,
+0.15
+]
+],
+"palabras": "¿Compraste|.067 en|.56 dólares|.68 con|1.04 la|1.16 tarjeta|1.28 en|1.64 2026?|1.72 En|3.12 tu|3.24 resumen|3.4 puede|3.813 haber|3.96 plata|4.16 tuya,|4.44 escondida.|5.04 ¿No|6.027 la|6.12 ves?|6.24 Yo|6.88 sí.|7.04 ¡Visión|7.771 lupa!|8.08 Supermercado...|9.133 cuotas...|10.48 ¡Te|11.58 encontré!|11.64 Percepción:|12.48 treinta|13.24 por|13.52 ciento.|13.68 De|14.467 quinientos|14.56 mil|15.04 pesos,|15.28 se|15.92 comió|16.08 ciento|16.4 cincuenta|16.72 mil.|17.28 ¿Y|17.947 a|18.027 dónde|18.08 los|18.32 llevó?|18.48 A|19.24 ARCA.|19.36 Pero|20.12 los|20.24 podés|20.36 pedir|20.6 de|20.8 vuelta.|20.92 Ojo|21.68 con|21.92 la|22.04 letra|22.12 chica:|22.4 que|23 hayas|23.12 pagado|23.36 en|23.68 pesos,|23.88 y|24.28 no|24.4 estés|24.56 inscripto|24.8 en|25.173 Ganancias,|25.28 ni|25.96 en|26.08 Bienes|26.16 Personales.|26.48 ¡Se|27.48 abre|27.6 el|27.8 primero|27.92 de|28.28 enero!|28.44 La|29.107 clave|29.2 la|29.44 ponés|29.6 vos,|29.88 yo|30.32 ni|30.64 miro.|30.8 Los|31.44 pasos,|31.6 te|32.12 los|32.24 paso|32.4 yo.|32.64 Comentá|33.097 dólar,|33.36 y|33.867 en|33.92 enero|34.12 te|34.32 los|34.44 mando.|34.56",
+"musicaRepite": [
+12.857,
+4.286
+]
+}
