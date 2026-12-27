@@ -19,7 +19,7 @@ export default function(p,boca,dur){
     const bs=[0,1,2,3].map(()=>{const m=billete(false,.8);s.add(m);return m});
     const sol=new T.Mesh(new T.PlaneGeometry(26,26),new T.MeshBasicMaterial({transparent:true,depthWrite:false,fog:false,toneMapped:false,map:tex(1024,1024,c=>{c.translate(512,512);for(let i=0;i<18;i++){c.rotate(Math.PI/9);c.beginPath();c.moveTo(0,0);c.arc(0,0,720,-.085,.085);c.closePath();c.fillStyle='#7B6BF2';c.fill()}c.beginPath();c.arc(0,0,900,0,7);c.globalCompositeOperation='destination-over';c.fillStyle='#4A3BC4';c.fill()})}));s.add(sol);
     const cam0=new T.QuadraticBezierCurve3(V(-13,.25,-3.4),V(5,.25,-6),V(0,.25,1.6)),lug=u=>cam0.getPoint(cl(u));
-    return{s,en:0,min:t=>t<1.4?5:1,nota:sp-.1,notaFin:1e9,yNota:150,lente:()=>h.lente(cam),foco:()=>h.dist(cam),pintar(t){
+    return{s,en:0,min:t=>t<1.4?4:1,nota:sp-.1,notaFin:1e9,yNota:150,lente:()=>h.lente(cam),foco:()=>h.dist(cam),pintar(t){
       const av=t=>E.out(cl((t+.35)/2.05)),u=av(t),q=lug(u),q2=lug(Math.min(1,u+.02)),an=u<.985?Math.atan2(q2.x-q.x,q2.z-q.z):0,sv=E.in(seg(t,R-.45,.5));
       tg.position.copy(q);tg.position.x+=sv*16;tg.position.y+=Math.sin(sv*3)*1.2;tg.rotation.set(0,u<.985?an:sv*1.4,Math.sin(t*9)*.06*(1-u));tg.scale.setScalar(.82);tg.visible=sv<1;
       tr.forEach((o,i)=>{const w=av(t-.13-i*.12),a=lug(w),fi=E.out(seg(t,1.25+i*.08,.5)),de=[[-1.95,0,.4],[1.6,2.9,-1.6],[1.85,0,.5],[-1.6,.95,.35]][i];o.position.set(lerp(a.x,de[0],fi)+sv*16,lerp(a.y+Math.abs(Math.sin(t*8+i))*.5,de[1],fi)+Math.sin(sv*3)*(1+i*.3),lerp(a.z,de[2],fi));o.rotation.y=i===1?lerp(2,.4,fi):lerp(t*4,[.4,0,-.4,.8][i],fi);if(i===1)o.position.y+=Math.sin(t*3)*.15;o.visible=t>.1&&sv<1});
@@ -48,7 +48,7 @@ export default function(p,boca,dur){
     const m5=texto3d('$500.000',.84,.28,mat(C.n)),n1=texto3d('$150.000',.84,.28,mat(C.r,{roughness:.3})),cf=confeti(s,40,[C.g,'#BFF3D6',C.w]);s.add(m5,n1);
     const den=[0,1,2].map(i=>{const m=billete(false,.95);s.add(m);return m}),pol=confeti(s,30,['#C3BBF3',C.w]);
     const co=[7,8,9],tm=i=>se+.02+i*.2;
-    return{s,en,tr:{tipo:'lupa',d:.5},nota:qn,notaFin:1e9,yNota:150,min:t=>t>se-.15&&t<tm(2)+.3?5:1,lente:()=>h.lente(cam),foco:()=>h.dist(cam),pintar(t){
+    return{s,en,tr:{tipo:'lupa',d:.5},nota:qn,notaFin:1e9,yNota:150,min:t=>t>se-.15&&t<tm(2)+.3?4:1,lente:()=>h.lente(cam),foco:()=>h.dist(cam),pintar(t){
       le.forEach((m,i)=>{const q=E.rebote(seg(t,en-.3+i*.035,.5)),f=E.in(seg(t,qn-.5+i*.012,.3));m.position.y=lerp(12,5.1,q)+f*7+(i===8?.065:0);m.rotation.z=(1-q)*(i%2?1:-1);m.visible=f<1});
       const lq=E.back(seg(t,qn-.38,.45));lin.position.y=lerp(7,0,lq);lin.visible=lq>0;
       sale(m5,t,qn-.05);m5.position.set(0,8.65,-1);const cam5=t>ci-.03;m5.visible=m5.visible&&!cam5;n1.visible=cam5;n1.position.set(0,8.65,-1);n1.scale.setScalar(E.back(seg(t,ci-.05,.3))*(1+Math.max(0,Math.sin(seg(t,cn,.3)*3.14))*.12)+.001);n1.rotation.y=m5.rotation.y=Math.sin(t*2.4)*.12;
@@ -85,7 +85,7 @@ export default function(p,boca,dur){
     // Almanaque
     const cal=new T.Group();cal.position.set(0,A.alto+1.45,-2.2);s.add(cal);cal.add(caja(3,2.7,.6,.16,mat('#fff')),caja(3.1,.4,.7,.1,mat(C.v),0,1.4,0));const hj=(d,m)=>{const r=rotulo(2.9,2.55,(c,w,ht)=>{c.fillStyle='#fff';c.fillRect(0,0,w,ht);c.fillStyle=C.r;c.fillRect(0,0,w,ht*.32);letra(c,m,w/2,ht*.17,120,'#fff');letra(c,d,w/2,ht*.68,330,C.n)},{mat:{side:2}});r.geometry.translate(0,-1.27,0);r.position.set(0,1.27,.32);cal.add(r);return r},hs=[hj('1','ENERO'),hj('31','DIC'),hj('30','DIC'),hj('29','DIC')];hs.forEach((q,i)=>q.position.z=.32+i*.012);
     const bs=[...Array(34)].map((_,i)=>{const m=billete(i%5===0,.8);s.add(m);return m}),mm=[...Array(10)].map(()=>{const m=moneda(.4,.15);s.add(m);return m}),cf=confeti(s,60),fg=[['#FFD23F',-3.2,14.5],['#FF5C86',3.1,15.6],['#5CF2B0',-.6,17],['#FFFFFF',2.6,12.2],['#A99BFF',-3.4,11.6],['#FFD23F',1.2,16.4]].map(([c,x,y])=>{const f=fuego(s,c);f.p=[x,y];return f}),pol=confeti(s,26,['#fff','#C3BBF3']);
-    return{s,en,nota:0,notaFin:en+1,yNota:200,min:t=>t<ar?7:t>e1-.1&&t<e1+1?4:1,lente:()=>h.lente(cam),foco:()=>h.dist(cam),pintar(t){
+    return{s,en,nota:0,notaFin:en+1,yNota:200,min:t=>t<ar?5:t>e1-.1&&t<e1+1?10:1,lente:()=>h.lente(cam),foco:()=>h.dist(cam),pintar(t){
       // Persecución
       const bx=kf(t,[[0,0,{x:-9.5}],[en-.1,ll+.1-en,{x:-.2},'lin']]).x,sa=seg(t,ll+.02,.42),cer=E.in(seg(t,ar-.12,.16)),fue=seg(t,e1+.02,1.1);
       let o={x:bx,y:0,z:2.1,ry:1.25,s:.8,panza:1.35,corre:1,boca:.4};if(sa>0){o.x=lerp(-.2,0,sa);o.z=lerp(2.1,-1.3,sa);o.y=Math.sin(sa*3.14)*2.6+sa*(Dy-.95);o.ry=lerp(1.25,3.1,sa);o.corre=0}if(cer>0){o={x:0,y:Dy-.62,z:-2.9,ry:0,s:.62,panza:1.25,susto:t>pe+.3?1:0,boca:.5+.3*Math.sin(t*14),mx:-.5}}
