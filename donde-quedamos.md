@@ -12,7 +12,7 @@
 
 ## La voz con ElevenLabs
 
-- **27/12/2026:** el usuario conectó su cuenta gratis (10.000 créditos por mes; **no gastar plata real**). Entre cuatro muestras eligió dos: **Santo** (`CNBiCLtxaJJKQwl4Hq2q`) y **Cande** (`yFykvY9iSJewrANOC0cU`), modelo `eleven_v4`. Una locución de 30 segundos cuesta unos 440 créditos. Al 27/12 van usados unos 4.930 créditos.
+- **27/12/2026:** el usuario conectó su cuenta gratis (10.000 créditos por mes; **no gastar plata real**). Entre cuatro muestras eligió dos: **Santo** (`CNBiCLtxaJJKQwl4Hq2q`) y **Cande** (`yFykvY9iSJewrANOC0cU`), modelo `eleven_v4`. Una locución de 30 segundos cuesta unos 440 créditos. Al 27/12 van usados unos 5.000 créditos.
 - **Cómo se hace en la nube:** se genera la locución entera de un tirón, sin pausas agregadas, y se guarda como `redes/maquina/voces/arca-30-santo.mp3`. Al lado va `arca-30-santo.json`: la lista de segundos en que empieza cada palabra, que ElevenLabs devuelve con el audio. Después, `node redes/maquina/producir-nube.js arca-30 santo`. Los dibujos siguen a la palabra exacta.
 - El plan gratis sirve para **probar voces**, pero no incluye licencia comercial. Para los videos del negocio hace falta el plan pago más barato (figuraba a 1 dólar el primer mes y después 6). Revisarlo en su página antes de publicar.
 - **En Windows, sin el .json:** alcanza con **un solo audio por video**, con dos segundos de silencio entre frase y frase. Se guarda como `redes/maquina/voces/arca-30.mp3` o `seguro-banco.mp3` y el generador corta las frases solo.
