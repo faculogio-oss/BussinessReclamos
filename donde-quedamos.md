@@ -5,7 +5,7 @@
 ## Lo próximo
 
 1. **Meta del usuario (28/12): diez videos terminados y recién ahí abrir Instagram.** Aprobó la calidad de `caso-dolar-3d` y `caso-viaje-3d`. Faltan ocho; la lista está en [serie-detective.md](redes/serie-detective.md).
-2. **En curso: Caso Seguro (bancos).** La película está armada en `redes/maquina/3d/caso-seguro.js` con tiempos provisorios. Falta grabar las dos voces (el guion está en la guía), poner los tiempos reales en `caso-seguro.json` y dibujarlo. El 28/12 ElevenLabs respondió que las generaciones gratis estaban ocupadas.
+2. **En curso: Caso Seguro (bancos).** La película está armada en `redes/maquina/3d/caso-seguro.js` con tiempos provisorios. La voz de Cande ya se grabó (28/12); falta la de Santo (el guion está en la guía), poner los tiempos reales en `caso-seguro.json` y dibujarlo. El 28/12 ElevenLabs respondió que las generaciones gratis estaban ocupadas.
 3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Después, los otros seis guiones.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
 5. **El 1 de enero,** comprobar que el servicio de ARCA funcione como dice el manual, antes de mandar los pasos a quien comente DÓLAR.
@@ -43,6 +43,7 @@
 | Caso Dólar, detective (`caso-dolar-3d`) | **Modelo de la serie.** Quinta versión, con luz de Blender. Enviada el 28/12 | De prueba, Santo y Cande |
 | Caso Viaje, detective (`caso-viaje-3d`) | Primera versión, con luz de Blender. Enviada el 28/12 | De prueba, Santo y Abuelo Ramon |
 | Caso Seguro, detective (`caso-seguro`) | Escenas armadas, sin dibujar con Blender | Falta grabar, Santo y Cande |
+| Caso Heladera, detective (`caso-heladera`) | Escenas armadas, sin dibujar con Blender | Falta grabar, Santo y Cande |
 | Versión anterior del detective (`arca2-3d`) | Reemplazada por `caso-dolar` | De prueba, Santo y Cande |
 | ARCA plano (`arca-30`) | Reemplazado por el 3D | Santo y Cande |
 | Seguro no pedido (`seguro-banco`) | Listos, con el héroe de la lupa | Falta |

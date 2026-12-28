@@ -73,7 +73,7 @@ Pedido del usuario del 28 de diciembre de 2026. Son los dos de ARCA y uno por ca
 | 1 | DÓLAR | ARCA | Terminado |
 | 2 | VIAJE | ARCA | Terminado |
 | 3 | SEGURO | Bancos | Escenas armadas. Falta grabar la voz y dibujar |
-| 4 | HELADERA | Luz | Falta |
+| 4 | HELADERA | Luz | Escenas armadas. Falta grabar la voz y dibujar |
 | 5 | CAJA | Compras | Falta |
 | 6 | BOLETA | Boletas | Falta |
 | 7 | REINTEGRO | Prepagas | Falta |
@@ -95,4 +95,18 @@ Metáfora: un paraguas que persigue a la clienta y le saca una moneda por mes. D
 - **Detective:** ¡Vamos al Banco Central! ¡Y es gratis!
 - **Clienta:** ¿Te paso la clave del banco?
 - **Detective:** ¡Jamás! ¡Esa no se la des a nadie! Yo te preparo el reclamo, y vos lo mandás. ¿Tu resumen dice seguro? Comentá banco, y te envío más información.
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+### Guion del Caso Heladera (`caso-heladera`)
+
+Metáfora: la heladera es una paciente desmayada y la lupa le ve el motor y la placa por dentro, como una radiografía. Datos del manual (luz y gas) y del caso simulado de Marta ($380.000 por motor y placa). El plazo de quince días hábiles es del AMBA: se dice y se muestra. Cierra pidiendo guardar.
+
+- **Clienta (Cande):** ¡Detective! ¡Volvió la luz, y se murió mi heladera! ¡Mi vecino dice que la tire!
+- **Detective (Santo):** ¿Tirarla? ¡Jamás! ¡Es la prueba! ¡Visión lupa! El motor, quemado. La placa, ¡frita! Arreglarla: trescientos ochenta mil.
+- **Clienta:** ¿Y la tengo que pagar yo?
+- **Detective:** ¡Reclamale a la distribuidora! Uno: el reclamo por daños. Dos: el informe del técnico. Tres: en el AMBA, tiene quince días hábiles para contestar.
+- **Clienta:** ¿Y si me dicen que no?
+- **Detective:** ¡Vamos al ente regulador! ¡Y es gratis!
+- **Clienta:** ¿Entonces no la tiro?
+- **Detective:** ¡Ni la tires, ni la arregles todavía! Yo te preparo el reclamo, y vos lo mandás. Guardá este video, para el próximo corte.
 - **Lema:** ¿Te falta plata? ¡Llamá al detective!
