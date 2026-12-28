@@ -1,0 +1,167 @@
+{
+ "voces": {
+  "S": {
+   "archivo": "caso-viaje-santo.mp3",
+   "palabras": "¿Un|0.06 polizón?|0.23 ¡Abrí|1.21 esa|1.47 valija!|1.60 ¡Visión|2.41 lupa!|2.67 En|3.28 el|3.39 hotel.|3.73 En|4.11 la|4.19 comida.|4.34 ¡Y|4.98 hasta|5.03 en|5.22 el|5.30 cajero!|5.41 Se|6.24 llama|6.32 percepción.|6.78 Un|7.72 treinta|7.85 por|8.15 ciento|8.27 de|8.57 más,|8.65 a|9.03 cuenta|9.14 de|9.40 impuestos.|9.45 ¡Justamente!|10.20 Si|11.16 no|11.24 estás|11.35 inscripto|11.58 en|11.94 Ganancias|12.00 ni|12.50 en|12.57 Bienes|12.65 Personales,|12.88 y|13.52 pagaste|13.64 en|13.98 pesos,|14.10 ¡se|14.59 la|14.70 podés|14.86 pedir|15.12 a|15.35 ARCA!|15.50 Desde|16.14 el|16.19 primero|16.30 de|16.57 enero.|16.69 Con|17.14 los|17.26 resúmenes|17.37 del|17.75 viaje,|17.90 y|18.31 tu|18.36 clave|18.51 fiscal.|18.74 Yo|19.39 te|19.50 guío.|19.62 Pero|20.08 la|20.27 clave,|20.42 ¡la|20.90 ponés|21.03 vos!|21.49 ¡Así|21.93 me|22.29 gusta!|22.40 ¿Conocés|23.13 a|23.35 alguien|23.43 que|23.66 viajó|23.77 este|24.03 año?|24.15 ¡Mandale|24.65 este|24.91 video!|25.07"
+  },
+  "R": {
+   "archivo": "caso-viaje-ramon.mp3",
+   "palabras": "¡Detective!|0.07 ¡Volví|0.91 de|1.18 viaje|1.30 con|1.60 un|1.71 polizón!|1.83 ¡En|2.64 la|2.74 tarjeta!|2.93 Gasté|3.73 cuatrocientos|4.00 mil...|4.65 ¡y|5.07 pagué|5.18 quinientos|5.41 veinte!|5.83 El|6.69 hotel,|6.78 la|7.47 comida...|7.62 y|8.36 lo|8.46 que|8.53 saqué|8.69 del|8.91 cajero.|9.03 ¡Pero|9.74 si|9.90 yo|10.06 soy|10.21 jubilado!|10.40 ¿Y|11.46 cuándo?|11.58 ¡Esa|12.41 no|12.80 se|12.95 la|13.07 doy|13.18 ni|13.37 a|13.45 mi|13.56 nieto!|13.68"
+  },
+  "L": {
+   "archivo": "arca2-lema.mp3",
+   "palabras": "¿Te|.07 falta|.2 plata?|.48 ¡Llamá|1.28 al|1.6 detective!|1.88"
+  }
+ },
+ "segunda": [
+  "R"
+ ],
+ "antes": 0.32,
+ "tramos": [
+  [
+   "R",
+   0.05,
+   2.34,
+   0.12
+  ],
+  [
+   "S",
+   0.04,
+   0.93,
+   0.1
+  ],
+  [
+   "R",
+   2.48,
+   6.36,
+   0.2
+  ],
+  [
+   "S",
+   1.17,
+   2.08,
+   0.72
+  ],
+  [
+   "R",
+   6.61,
+   9.5,
+   0.35
+  ],
+  [
+   "S",
+   2.24,
+   3.03,
+   0.42
+  ],
+  [
+   "S",
+   3.22,
+   3.83,
+   0.38
+  ],
+  [
+   "S",
+   4.03,
+   4.82,
+   0.38
+  ],
+  [
+   "S",
+   4.91,
+   5.93,
+   0.42
+  ],
+  [
+   "S",
+   6.12,
+   7.45,
+   0.12
+  ],
+  [
+   "S",
+   7.6,
+   10.0,
+   0.12
+  ],
+  [
+   "R",
+   9.71,
+   11.13,
+   0.12
+  ],
+  [
+   "S",
+   10.11,
+   10.97,
+   0.1
+  ],
+  [
+   "S",
+   11.09,
+   15.8,
+   0.12
+  ],
+  [
+   "R",
+   11.35,
+   12.06,
+   0.12
+  ],
+  [
+   "S",
+   15.94,
+   16.97,
+   1.2
+  ],
+  [
+   "S",
+   17.1,
+   18.24,
+   0.08
+  ],
+  [
+   "S",
+   18.27,
+   19.14,
+   0.12
+  ],
+  [
+   "S",
+   19.3,
+   21.72,
+   0.55
+  ],
+  [
+   "R",
+   12.26,
+   14.24,
+   0.08
+  ],
+  [
+   "S",
+   21.76,
+   22.85,
+   0.12
+  ],
+  [
+   "S",
+   22.99,
+   25.6,
+   0.2
+  ],
+  [
+   "L",
+   0.03,
+   2.56,
+   0
+  ]
+ ],
+ "musica": "musica-heist.mp3",
+ "cola": 0.9,
+ "musicaRepite": [
+  12.857,
+  8.571
+ ],
+ "musicaVeces": 3
+}
