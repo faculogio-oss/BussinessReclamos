@@ -4,7 +4,7 @@
 
 ## Lo próximo
 
-1. **Que el usuario apruebe los dos episodios nuevos:** `caso-dolar-3d` (quinta versión) y `caso-viaje-3d` (primera). El 28/12 pidió "un súper aumento de calidad" y un segundo video con el mismo nivel. Los dos son de ARCA y duran unos 46 segundos. Guía de la serie: [serie-detective.md](redes/serie-detective.md).
+1. **Que el usuario apruebe los dos episodios nuevos:** `caso-dolar-3d` (quinta versión) y `caso-viaje-3d` (primera). El 28/12 pidió "un súper aumento de calidad" y un segundo video con el mismo nivel. Los dos son de ARCA, duran unos 47 segundos y **se le mandaron terminados el 28/12: falta su respuesta**. Guía de la serie: [serie-detective.md](redes/serie-detective.md).
 2. **Recién después,** hacer los demás con esa calidad, variando los nichos. ARCA tiene que estar **antes del 1 de enero de 2027**.
 3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Después, los otros seis guiones.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
@@ -40,8 +40,8 @@
 | Video | Dibujos | Voz |
 | --- | --- | --- |
 | ARCA en 3D (`arca-3d`) | Séptima versión, queda como video suelto | De prueba, Santo |
-| Caso Dólar, detective (`caso-dolar-3d`) | **Modelo de la serie.** Quinta versión, con luz de Blender. Falta que la vea | De prueba, Santo y Cande |
-| Caso Viaje, detective (`caso-viaje-3d`) | Primera versión, con luz de Blender. Falta que la vea | De prueba, Santo y Abuelo Ramon |
+| Caso Dólar, detective (`caso-dolar-3d`) | **Modelo de la serie.** Quinta versión, con luz de Blender. Enviada el 28/12 | De prueba, Santo y Cande |
+| Caso Viaje, detective (`caso-viaje-3d`) | Primera versión, con luz de Blender. Enviada el 28/12 | De prueba, Santo y Abuelo Ramon |
 | Versión anterior del detective (`arca2-3d`) | Reemplazada por `caso-dolar` | De prueba, Santo y Cande |
 | ARCA plano (`arca-30`) | Reemplazado por el 3D | Santo y Cande |
 | Seguro no pedido (`seguro-banco`) | Listos, con el héroe de la lupa | Falta |

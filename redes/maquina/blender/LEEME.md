@@ -10,3 +10,5 @@ La película se mueve en Three.js (`3d/*.js`) y cada cuadro se ilumina en Blende
 **Blender 4.5 LTS** es gratis y se baja de `download.blender.org`, sin instalar. En la nube, que no tiene placa de video, un video de 46 segundos lleva unas cuatro horas; por eso, antes se prueban diez cuadros sueltos.
 
 Cada escena nueva tiene que devolver `heroe:h`, para que la visión lupa se dibuje bien.
+
+**Ojo:** `CUADROS` reutiliza los cuadros ya armados. Si se cambia el color (`3d/revelar.js`), usar una carpeta nueva; si no, el video sale igual que antes.
