@@ -1,12 +1,12 @@
 {
  "voces": {
   "S": {
-   "archivo": "caso-viaje-santo.mp3",
-   "palabras": "¿Tirarla?|0.05 ¡Jamás!|0.59 ¡Es|1.03 la|1.27 prueba!|1.46 ¡Visión|2.20 lupa!|2.64 El|3.28 motor,|3.47 quemado.|3.86 La|4.65 placa,|4.84 ¡frita!|5.23 Arreglarla:|5.97 trescientos|6.61 ochenta|7.25 mil.|7.69 ¡Reclamale|8.28 a|8.87 la|9.01 distribuidora!|9.20 Uno:|10.29 el|10.58 reclamo|10.77 por|11.21 daños.|11.45 Dos:|12.14 el|12.43 informe|12.62 del|13.06 técnico.|13.30 Tres:|14.09 en|14.43 el|14.62 AMBA,|14.81 tiene|15.15 quince|15.49 días|15.88 hábiles|16.17 para|16.61 contestar.|16.90 ¡Vamos|17.79 al|18.18 ente|18.37 regulador!|18.66 ¡Y|19.25 es|19.44 gratis!|19.63 ¡Ni|20.37 la|20.61 tires,|20.80 ni|21.19 la|21.38 arregles|21.57 todavía!|22.06 Yo|22.85 te|23.04 preparo|23.23 el|23.67 reclamo,|23.86 y|24.35 vos|24.49 lo|24.73 mandás.|24.92 Guardá|25.66 este|26.05 video,|26.34 para|26.73 el|27.02 próximo|27.21 corte.|27.65"
+   "archivo": "caso-heladera-santo.mp3",
+   "palabras": "¿Tirarla?|0.06 ¡Jamás!|0.84 ¡Es|1.52 la|1.68 prueba!|1.83 ¡Visión|2.58 lupa!|2.90 El|3.50 motor,|3.73 quemado.|4.11 La|4.80 placa,|4.95 ¡frita!|5.49 Arreglarla:|6.32 trescientos|7.24 ochenta|7.70 mil.|8.00 ¡Reclamale|8.59 a|8.94 la|8.99 distribuidora!|9.07 Uno:|10.06 el|10.51 reclamo|10.59 por|10.97 daños.|11.12 Dos:|11.94 el|12.19 informe|12.42 del|12.65 técnico.|12.80 Tres:|13.46 en|13.94 el|14.06 AMBA,|14.17 tiene|14.55 quince|14.86 días|15.16 hábiles|15.47 para|15.77 contestar.|16.00 ¡Vamos|16.59 al|16.84 ente|16.99 regulador!|17.14 ¡Y|17.78 es|17.83 gratis!|18.25 ¡Ni|18.66 la|18.82 tires,|19.01 ni|19.33 la|19.43 arregles|19.50 todavía!|19.96 Yo|20.64 te|20.72 preparo|20.88 el|21.08 reclamo,|21.18 y|21.83 vos|21.87 lo|22.02 mandás.|22.10 Guardá|22.84 este|23.01 video,|23.31 para|23.59 el|23.70 próximo|23.81 corte.|24.19"
   },
   "R": {
-   "archivo": "caso-dolar-cande-agil.mp3",
-   "palabras": "¡Detective!|0.05 ¡Volvió|0.69 la|1.13 luz,|1.32 y|1.61 se|1.75 murió|1.94 mi|2.28 heladera!|2.47 ¡Mi|3.31 vecino|3.55 dice|3.94 que|4.23 la|4.47 tire!|4.66 ¿Y|5.30 la|5.49 tengo|5.68 que|6.02 pagar|6.26 yo?|6.60 ¿Y|7.14 si|7.33 me|7.52 dicen|7.71 que|8.05 no?|8.29 ¿Entonces|8.83 no|9.37 la|9.56 tiro?|9.75"
+   "archivo": "caso-heladera-cande.mp3",
+   "palabras": "¡Detective!|0.07 ¡Volvió|0.91 la|1.26 luz,|1.37 y|1.75 se|1.83 murió|1.94 mi|2.17 heladera!|2.29 ¡Mi|3.19 vecino|3.39 dice|3.77 que|3.92 la|4.04 tire!|4.19 ¿Y|4.85 la|4.91 tengo|5.03 que|5.26 pagar|5.37 yo?|5.64 ¿Y|6.30 si|6.40 me|6.51 dicen|6.63 que|6.90 no?|7.01 ¿Entonces|7.77 no|8.15 la|8.30 tiro?|8.42"
   },
   "L": {
    "archivo": "arca2-lema.mp3",
@@ -20,111 +20,111 @@
  "tramos": [
   [
    "R",
-   0.05,
-   3.01,
-   0.12
-  ],
-  [
-   "R",
-   3.31,
-   5.0,
+   0.03,
+   2.88,
    0.15
   ],
   [
-   "S",
-   0.05,
-   1.9,
-   0.55
-  ],
-  [
-   "S",
-   2.2,
-   2.98,
-   0.45
-  ],
-  [
-   "S",
-   3.28,
-   4.35,
-   0.45
-  ],
-  [
-   "S",
-   4.65,
-   5.67,
-   0.35
-  ],
-  [
-   "S",
-   5.97,
-   7.98,
-   0.4
-  ],
-  [
    "R",
-   5.3,
-   6.84,
-   0.15
-  ],
-  [
-   "S",
-   8.28,
-   9.99,
-   0.2
-  ],
-  [
-   "S",
-   10.29,
-   11.84,
-   0.2
-  ],
-  [
-   "S",
-   12.14,
-   13.79,
-   0.2
-  ],
-  [
-   "S",
-   14.09,
-   17.49,
-   0.45
-  ],
-  [
-   "R",
-   7.14,
-   8.53,
-   0.12
-  ],
-  [
-   "S",
-   17.79,
-   20.07,
-   0.7
-  ],
-  [
-   "R",
-   8.83,
-   10.09,
+   3.17,
+   4.6,
    0.1
   ],
   [
    "S",
-   20.37,
-   22.55,
-   0.2
-  ],
-  [
-   "S",
-   22.85,
-   25.36,
+   0.07,
+   2.3,
    0.5
   ],
   [
    "S",
-   25.66,
-   28.04,
-   0.3
+   2.55,
+   3.28,
+   0.55
+  ],
+  [
+   "S",
+   3.5,
+   4.58,
+   0.4
+  ],
+  [
+   "S",
+   4.78,
+   5.97,
+   0.4
+  ],
+  [
+   "S",
+   6.3,
+   8.26,
+   0.15
+  ],
+  [
+   "R",
+   4.8,
+   5.97,
+   0.18
+  ],
+  [
+   "S",
+   8.52,
+   9.72,
+   0.2
+  ],
+  [
+   "S",
+   9.94,
+   11.73,
+   0.15
+  ],
+  [
+   "S",
+   11.85,
+   13.24,
+   0.15
+  ],
+  [
+   "S",
+   13.4,
+   16.33,
+   0.45
+  ],
+  [
+   "R",
+   6.27,
+   7.27,
+   0.1
+  ],
+  [
+   "S",
+   16.49,
+   18.45,
+   0.7
+  ],
+  [
+   "R",
+   7.62,
+   8.76,
+   0.08
+  ],
+  [
+   "S",
+   18.55,
+   20.41,
+   0.2
+  ],
+  [
+   "S",
+   20.55,
+   22.55,
+   0.55
+  ],
+  [
+   "S",
+   22.67,
+   24.66,
+   0.35
   ],
   [
    "L",

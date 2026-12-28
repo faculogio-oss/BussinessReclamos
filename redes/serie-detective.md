@@ -72,8 +72,8 @@ Pedido del usuario del 28 de diciembre de 2026. Son los dos de ARCA y uno por ca
 | --- | --- | --- | --- |
 | 1 | DÓLAR | ARCA | Terminado |
 | 2 | VIAJE | ARCA | Terminado |
-| 3 | SEGURO | Bancos | Escenas armadas. Falta grabar la voz y dibujar |
-| 4 | HELADERA | Luz | Escenas armadas. Falta grabar la voz y dibujar |
+| 3 | SEGURO | Bancos | Voz lista. Dibujo final en curso |
+| 4 | HELADERA | Luz | Voz lista. Dibujo final en espera |
 | 5 | CAJA | Compras | Falta |
 | 6 | BOLETA | Boletas | Falta |
 | 7 | REINTEGRO | Prepagas | Falta |
