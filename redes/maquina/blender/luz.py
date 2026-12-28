@@ -70,7 +70,7 @@ def pelos(ob,g,pelo,esc,din,semilla):
         cd=bpy.data.hair_curves.new('pelo'); cd.add_curves([NP]*n)
         rr=np.tile(np.array([1,.95,.8,.55,.15],np.float32)*GROSOR,n); cd.attributes.new('radius','FLOAT','POINT').data.foreach_set('value',rr/max(esc,.05)*min(1.6,max(.8,pelo['largo']*esc/.05)))
     cd.position_data.foreach_set('vector',pts.ravel()); cd.update_tag(); return cd
-DENS=float(os.environ.get('DENS','9000')); GROSOR=.0052
+DENS=float(os.environ.get('DENS','9000')); GROSOR=float(os.environ.get('GROSOR','.0052'))
 
 # ---- Materiales ----
 img={}
