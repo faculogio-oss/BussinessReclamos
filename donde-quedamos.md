@@ -1,18 +1,18 @@
 # Dónde quedamos
 
-27 de diciembre de 2026. Leer esto al retomar en cualquier PC y actualizarlo al terminar cada sesión.
+28 de diciembre de 2026. Leer esto al retomar en cualquier PC y actualizarlo al terminar cada sesión.
 
 ## Lo próximo
 
-1. **Que el usuario apruebe el episodio modelo del detective** (`caso-dolar-3d`, cuarta versión: al usuario le gustó la tercera y pidió una última mejora, más corta. Pasó de 57 a 47 segundos). El 27/12 eligió esta modalidad para toda la serie: ver [serie-detective.md](redes/serie-detective.md).
-2. **Recién después,** hacer los demás con esa calidad, variando los nichos. Primero, otro caso de ARCA con pocas diferencias. ARCA tiene que estar **antes del 1 de enero de 2027**.
+1. **Que el usuario apruebe los dos episodios nuevos:** `caso-dolar-3d` (quinta versión) y `caso-viaje-3d` (primera). El 28/12 pidió "un súper aumento de calidad" y un segundo video con el mismo nivel. Los dos son de ARCA y duran unos 46 segundos. Guía de la serie: [serie-detective.md](redes/serie-detective.md).
+2. **Recién después,** hacer los demás con esa calidad, variando los nichos. ARCA tiene que estar **antes del 1 de enero de 2027**.
 3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Después, los otros seis guiones.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
 5. **El 1 de enero,** comprobar que el servicio de ARCA funcione como dice el manual, antes de mandar los pasos a quien comente DÓLAR.
 
 ## La voz con ElevenLabs
 
-- **27/12/2026:** el usuario conectó su cuenta gratis (10.000 créditos por mes; **no gastar plata real**). Entre cuatro muestras eligió dos: **Santo** (`CNBiCLtxaJJKQwl4Hq2q`) y **Cande** (`yFykvY9iSJewrANOC0cU`), modelo `eleven_v4`. Una locución de 30 segundos cuesta unos 440 créditos. Al 27/12 van usados unos 6.600 créditos.
+- **27/12/2026:** el usuario conectó su cuenta gratis (10.000 créditos por mes; **no gastar plata real**). Entre cuatro muestras eligió dos: **Santo** (`CNBiCLtxaJJKQwl4Hq2q`) y **Cande** (`yFykvY9iSJewrANOC0cU`), modelo `eleven_v4`. Una locución de 30 segundos cuesta unos 440 créditos. Para el Caso Viaje se sumó **Abuelo Ramon** (`sRJO39TFBL0JSuZYwaTn`), que el usuario todavía no eligió ni descartó. Al 28/12 van usados unos 7.440 créditos.
 - **Cómo se hace en la nube:** se genera la locución entera de un tirón, sin pausas agregadas, y se guarda como `redes/maquina/voces/arca-30-santo.mp3`. Al lado va `arca-30-santo.json`: la lista de segundos en que empieza cada palabra, que ElevenLabs devuelve con el audio. Después, `node redes/maquina/producir-nube.js arca-30 santo`. Los dibujos siguen a la palabra exacta.
 - El plan gratis sirve para **probar voces**, pero no incluye licencia comercial. Para los videos del negocio hace falta el plan pago más barato (figuraba a 1 dólar el primer mes y después 6). Revisarlo en su página antes de publicar.
 - **En Windows, sin el .json:** alcanza con **un solo audio por video**, con dos segundos de silencio entre frase y frase. Se guarda como `redes/maquina/voces/arca-30.mp3` o `seguro-banco.mp3` y el generador corta las frases solo.
@@ -28,7 +28,9 @@
 - **Autocrítica antes de mandar** (el usuario la pidió grabando pantalla): que se vea lo que dice la voz (si dice "te mordieron", alguien muerde), nada quieto más de un segundo y medio, nadie de espaldas sin motivo, nada cortado en los bordes, manos que agarran de verdad y textos legibles de lejos.
 - **Versión detective (`caso-dolar`):** una clienta llama por teléfono (Cande): gastó 200.000 y le cobraron 260.000. El héroe con sombrero (Santo) le pide el resumen de la tarjeta, lo recorre con la lupa y en cada compra encuentra al mismo bicho disfrazado. Explica que es un adelanto de impuestos, la bóveda de ARCA hace las preguntas y un corcho muestra los tres pasos. Lo común a todos los casos está en `3d/serie.js`; la clienta es `3d/monedero.js` (con otro color es otra persona). En `caso-dolar.json`, `tramos` arma la charla: voz, desde, hasta y silencio después. La voz de Santo es `caso-dolar-santo-corto.mp3`, un guion de 28 segundos grabado de un tirón; la de Cande, `caso-dolar-cande-agil.mp3` (hecha con `atempo=1.06`); el lema, `arca2-lema.mp3`.
 - **Permiso de red:** el entorno de la nube `BussinessReclamos` permite bajar los audios de ElevenLabs (`storage.googleapis.com`).
-- **Cómo se hace** (Linux o nube): bajar three con `npm pack three@0.170.0`, descomprimirlo y correr `TRES=carpeta/package node redes/maquina/producir-3d.js arca`. Con `FOTOS=1,5.5` saca solo esos segundos; con `SONIDO=1`, solo el audio. El render completo tarda de 30 a 45 minutos; con `CUADROS=carpeta` se puede cortar y retomar.
+- **Luz de cine (28/12):** los cuadros se mueven en Three.js y se iluminan con Blender, gratis. Pasos en [LEEME.md](redes/maquina/blender/LEEME.md). En la nube tarda unas cuatro horas por video. El entorno permite `download.blender.org`.
+- **Versión viaje (`caso-viaje`):** un abuelo llega con una valija que salta sola: gastó 400.000 y pagó 520.000. Adentro hay tres pasajes (hotel, comida, cajero) con un bicho cada uno. Los objetos están en `3d/viaje.js`; las voces son `caso-viaje-ramon.mp3` y `caso-viaje-santo.mp3`.
+- **Cómo se hace sin Blender** (Linux o nube): bajar three con `npm pack three@0.170.0`, descomprimirlo y correr `TRES=carpeta/package node redes/maquina/producir-3d.js arca`. Con `FOTOS=1,5.5` saca solo esos segundos; con `SONIDO=1`, solo el audio. El render completo tarda de 30 a 45 minutos; con `CUADROS=carpeta` se puede cortar y retomar.
 - `redes/maquina/3d/motor3d.js` tiene el héroe y los objetos, para reusar en los demás videos. `arca.js` es la película y `arca.json`, los tiempos de cada palabra y las pausas.
 - **Audio, no está en el repo:** `voces/arca-lupa.mp3` (locución) y `voces/musica-heist.mp3` (música, sirve para todos). Están en la cuenta de ElevenLabs del usuario. Los efectos se hacen por código, sin gastar créditos.
 - **El guion cambió** respecto del método y del mapa. Cuando el usuario apruebe el video, actualizar los dos.
@@ -38,7 +40,8 @@
 | Video | Dibujos | Voz |
 | --- | --- | --- |
 | ARCA en 3D (`arca-3d`) | Séptima versión, queda como video suelto | De prueba, Santo |
-| Caso Dólar, detective (`caso-dolar-3d`) | **Modelo de la serie.** Cuarta versión, de 47 segundos: resumen de la tarjeta, qué es la percepción y pasos con dibujos. Falta que la vea |
+| Caso Dólar, detective (`caso-dolar-3d`) | **Modelo de la serie.** Quinta versión, con luz de Blender. Falta que la vea | De prueba, Santo y Cande |
+| Caso Viaje, detective (`caso-viaje-3d`) | Primera versión, con luz de Blender. Falta que la vea | De prueba, Santo y Abuelo Ramon |
 | Versión anterior del detective (`arca2-3d`) | Reemplazada por `caso-dolar` | De prueba, Santo y Cande |
 | ARCA plano (`arca-30`) | Reemplazado por el 3D | Santo y Cande |
 | Seguro no pedido (`seguro-banco`) | Listos, con el héroe de la lupa | Falta |

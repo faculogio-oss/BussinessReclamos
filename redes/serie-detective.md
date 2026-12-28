@@ -15,11 +15,13 @@
 | 7. La ayuda | Tres tarjetas en el corcho, cada una con **su dibujo**: qué juntar, dónde entrar, qué pedir. Lo personal lo hace siempre el cliente | Qué hacemos y qué no |
 | 8. El cartel | SE BUSCA, con el bicho adentro y **la palabra para buscar en el papel**. Un solo pedido: guardar, mandar o comentar. Vuelve a sonar el teléfono | "¿Te falta plata? ¡Llamá al detective!" |
 
-**Personajes.** El detective es el héroe de la lupa con sombrero (voz: Santo). Quien llama es un monedero con cierre dorado (voz: Cande); con otro color es otra persona. Los bichos son una familia: cambian el color, el disfraz y lo que dice la panza.
+**Personajes.** El detective es el héroe de la lupa con sombrero (voz: Santo). Quien llama es un monedero con cierre dorado (voz: Cande); con otro color es otra persona. El del Caso Viaje es un abuelo con bigote, anteojos y boina (voz: Abuelo Ramon). Los bichos son una familia: cambian el color, el disfraz y lo que dice la panza.
 
 ## Lo que cambia en cada caso
 
 Quién llama y su primera frase, la palabra de la carpeta, los tres sospechosos con sus disfraces, el monto, las tres trabas, lo que dice la puerta al abrirse y el cierre. El escenario, los personajes, la música y los sonidos se reusan: la oficina, la carpeta, el cartel y el corcho de pasos están en `maquina/3d/serie.js`; la clienta, en `monedero.js`.
+
+**Para que no parezca siempre el mismo video,** cada caso cambia la metáfora: en Dólar es un resumen gigante y una bóveda; en Viaje, una valija que salta sola, un pasaporte y un aeropuerto. La estructura de la historia es la misma.
 
 ## Reglas
 
@@ -38,7 +40,7 @@ Quién llama y su primera frase, la palabra de la carpeta, los tres sospechosos 
 | Caso | Quién llama | Sospechosos | Qué cambia |
 | --- | --- | --- | --- |
 | **DÓLAR** (hecho, `caso-dolar`) | "Gasté doscientos mil, ¡y me cobraron doscientos sesenta!" | Vuelo, serie, zapatillas | La puerta abre: puede pedirla desde el 1 de enero |
-| **VIAJE** | Un jubilado que volvió de viaje | Hotel, comida, cajero automático | Las extracciones en el exterior también cuentan |
+| **VIAJE** (hecho, `caso-viaje`) | Un abuelo que volvió de viaje: "¡Volví de viaje con un polizón! ¡En la tarjeta!" | Hotel, comida, cajero automático, en una valija gigante | Las extracciones en el exterior también cuentan. Las tres trabas son sellos en el pasaporte y la fecha sale en el tablero del aeropuerto. La clave la guarda él: "¡Esa no se la doy ni a mi nieto!" |
 | **ABONOS** | Una monotributista | Música, juegos, programas | Montos chicos que se juntan durante todo el año |
 | **SUELDO** | Un empleado al que le retienen Ganancias | Los mismos | La traba de Ganancias no salta: hay otra puerta, SIRADIG, por medio del empleador |
 | **DÓLARES PROPIOS** | Alguien que pagó la tarjeta con sus dólares | La lupa no encuentra ningún bicho | No hubo percepción: no hay nada que pedir |

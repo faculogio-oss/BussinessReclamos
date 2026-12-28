@@ -36,6 +36,8 @@ El usuario pidió buscar en Instagram algo de mejor calidad. **Instagram y Vimeo
 
 **Qué tomamos:** materiales que parecen hechos a mano, fondo desenfocado, luz con dirección, sombras de contacto y estela en los movimientos rápidos. Los personajes y la historia siguen siendo propios.
 
+**28/12/2026.** El usuario pidió otro salto de calidad. Lo que faltaba respecto de esas referencias no era otra idea sino la luz: ahora cada cuadro se ilumina con Blender (sombras suaves, pelo de verdad, metal con reflejos). No se sumaron videos nuevos.
+
 ## Qué tomamos
 
 1. **Un personaje propio y fijo.** Los muñecos genéricos son todos iguales.
