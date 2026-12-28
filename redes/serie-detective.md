@@ -203,4 +203,4 @@ Metáfora: un buzón que ronca, con el bicho dormido arriba de la carta. Datos d
 - **Detective:** ¡Vamos a la Superintendencia de Seguros! Los controla, pero no los obliga a pagar. Y ojo: ¡tenés un año para ir a juicio, y el reloj no frena! Guardá este video, junto a tu póliza.
 - **Lema:** ¿Te falta plata? ¡Llamá al detective!
 
-**Antes de grabar el Caso Caja:** el manual todavía no detalla las excepciones al arrepentimiento. Hay que sumarlas con su fuente oficial.
+**Excepciones del Caso Caja:** están en el manual (compras online). En pantalla, tres dibujos: algo a medida, comida y un archivo descargado.

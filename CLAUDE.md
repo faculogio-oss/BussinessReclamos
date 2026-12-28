@@ -48,6 +48,7 @@ Estos .md son copias de documentos de Claude Docs (los links están al principio
 - Texto oficial de la RG 5617/2024: que la percepción es a cuenta de Ganancias o Bienes Personales (hoy sale de notas periodísticas).
 - Cuánto tarda AESA en resolver un reclamo.
 - Si hay un plazo máximo para denunciar ante la Superintendencia de Servicios de Salud.
+- Texto oficial de los artículos 1115 y 1116 del Código Civil y Comercial (excepciones al arrepentimiento; hoy sale de sitios jurídicos).
 - Texto oficial del reglamento nuevo de AySA (Resolución ERAS 46/2026).
 
 ## Trabajo con git

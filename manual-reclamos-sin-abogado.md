@@ -221,6 +221,8 @@ Desde la disolución del COPREC en febrero de 2025, los reclamos de consumo se c
 | Baja de servicios | Dar de baja por el mismo medio por el que se contrató; después de la baja no pueden seguir cobrando | Inmediato | Ley 24.240, art. 10 ter ([abogados.com.ar](https://abogados.com.ar/disposicion-32026-derecho-de-arrepentimiento/38519)) |
 | Garantía legal | Reparación, cambio o devolución de un producto con fallas | 6 meses para productos nuevos y 3 para usados, desde la entrega | Ley 24.240, art. 11 |
 
+**Qué no se puede devolver por arrepentimiento** (salvo que el vendedor lo acepte): lo hecho a medida o personalizado, lo que se echa a perder rápido o por su naturaleza no se puede devolver, los programas, discos y archivos ya descargados o abiertos para uso permanente, y los diarios y revistas ([art. 1116 del Código Civil y Comercial](https://leyfacil.com.ar/codigo-civil-y-comercial/articulo-1116/)). Falta cotejarlo con el texto oficial. La devolución no tiene que costarle nada al cliente ([art. 1115](https://www.conceptosjuridicos.com/ar/articulos/codigo-civil-y-comercial-articulo-1115/)).
+
 ### Casos típicos
 
 - Compra pagada que nunca llegó o llegó distinta.

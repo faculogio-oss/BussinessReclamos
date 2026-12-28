@@ -6,7 +6,7 @@
 
 1. **Meta del usuario (28/12): diez videos terminados y recién ahí abrir Instagram.** Aprobó la calidad de `caso-dolar-3d` y `caso-viaje-3d`. Faltan ocho; la lista está en [serie-detective.md](redes/serie-detective.md).
 2. **En curso: Caso Seguro (bancos) y Caso Heladera (luz).** Las cuatro voces ya están grabadas y los tiempos puestos (28/12). El dibujo final corre en la nube, uno detrás del otro, unas cuatro horas cada uno. Quedan unos 920 créditos gratis de voz: alcanza para un video más antes del 26/1/2027.
-3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Después, los otros seis guiones.
+3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Los guiones de los seis casos que faltan de la serie ya están escritos en [serie-detective.md](redes/serie-detective.md) (28/12); faltan la voz y el dibujo. El próximo a grabar es el Caso Caja.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
 5. **El 1 de enero,** comprobar que el servicio de ARCA funcione como dice el manual, antes de mandar los pasos a quien comente DÓLAR.
 
