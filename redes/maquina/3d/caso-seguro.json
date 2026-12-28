@@ -1,12 +1,12 @@
 {
  "voces": {
   "S": {
-   "archivo": "caso-viaje-santo.mp3",
-   "palabras": "¿Un|0.05 paraguas?|0.29 ¡Mostrame|1.13 esos|1.67 resúmenes!|1.96 ¡Visión|2.85 lupa!|3.29 En|3.93 marzo.|4.12 En|4.81 abril.|5.00 ¡Y|5.69 hasta|5.88 en|6.22 noviembre!|6.41 Nueve|7.30 meses:|7.64 ochenta|8.03 y|8.47 cuatro|8.61 mil|9.00 seiscientos.|9.24 ¡Que|10.23 lo|10.52 demuestre|10.71 el|11.25 banco!|11.44 Si|11.83 no|12.02 puede,|12.21 reclamás|12.60 la|13.09 devolución.|13.28 Uno:|14.22 pedís|14.51 la|14.85 baja|15.04 y|15.33 la|15.47 plata,|15.66 por|16.05 escrito.|16.29 Dos:|17.08 guardás|17.37 el|17.81 número|18.00 de|18.39 reclamo.|18.58 Tres:|19.37 esperás|19.71 diez|20.15 días|20.44 hábiles.|20.73 ¡Vamos|21.52 al|21.91 Banco|22.10 Central!|22.44 ¡Y|22.93 es|23.12 gratis!|23.31 ¡Jamás!|24.05 ¡Esa|24.49 no|24.78 se|24.97 la|25.16 des|25.35 a|25.59 nadie!|25.73 Yo|26.42 te|26.61 preparo|26.80 el|27.24 reclamo,|27.43 y|27.92 vos|28.06 lo|28.30 mandás.|28.49 ¿Tu|29.23 resumen|29.47 dice|29.91 seguro?|30.20 Comentá|30.64 banco,|31.08 y|31.47 te|31.61 envío|31.80 más|32.14 información.|32.38"
+   "archivo": "caso-seguro-santo.mp3",
+   "palabras": "¿Un|0.11 paraguas?|0.23 ¡Mostrame|1.13 esos|1.52 resúmenes!|1.68 ¡Visión|2.70 lupa!|2.97 En|3.58 marzo.|3.73 En|4.34 abril.|4.50 ¡Y|5.07 hasta|5.14 en|5.37 noviembre!|5.49 Nueve|6.46 meses:|6.70 ochenta|7.39 y|7.73 cuatro|7.81 mil|8.08 seiscientos.|8.30 ¡Que|9.20 lo|9.30 demuestre|9.45 el|9.75 banco!|9.83 Si|10.41 no|10.51 puede,|10.67 reclamás|11.20 la|11.58 devolución.|11.66 Uno:|12.50 pedís|12.98 la|13.14 baja|13.26 y|13.49 la|13.56 plata,|13.68 por|14.20 escrito.|14.32 Dos:|14.93 guardás|15.50 el|15.77 número|15.89 de|16.15 reclamo.|16.23 Tres:|16.84 esperás|17.30 diez|17.75 días|17.94 hábiles.|18.21 ¡Vamos|18.87 al|19.09 Banco|19.20 Central!|19.43 ¡Y|19.96 es|20.11 gratis!|20.50 ¡Jamás!|21.16 ¡Esa|21.92 no|22.13 se|22.25 la|22.36 des|22.48 a|22.63 nadie!|22.70 Yo|23.31 te|23.43 preparo|23.54 el|23.81 reclamo,|23.92 y|24.53 vos|24.61 lo|24.76 mandás.|24.95 ¿Tu|25.51 resumen|25.64 dice|26.02 seguro?|26.25 Comentá|26.84 banco,|27.12 y|27.62 te|27.66 envío|27.81 más|28.08 información.|28.34"
   },
   "R": {
-   "archivo": "caso-dolar-cande-agil.mp3",
-   "palabras": "¡Detective!|0.05 ¡Me|0.74 persigue|1.00 un|1.53 paraguas!|1.73 ¡En|2.61 el|2.87 resumen|3.07 del|3.54 banco!|3.80 Nueve|4.22 mil|4.58 cuatrocientos|4.84 por|5.64 mes...|5.90 ¡de|6.32 un|6.57 seguro|6.77 que|7.19 no|7.45 pedí!|7.65 ¿Y|8.31 si|8.51 lo|8.71 acepté|8.91 sin|9.33 querer?|9.59 ¿Y|10.36 si|10.56 me|10.76 dicen|10.96 que|11.33 no?|11.58 ¿Te|12.14 paso|12.39 la|12.71 clave|12.90 del|13.27 banco?|13.53"
+   "archivo": "caso-seguro-cande.mp3",
+   "palabras": "¡Detective!|0.31 ¡Me|0.84 persigue|0.99 un|1.33 paraguas!|1.45 ¡En|2.26 el|2.32 resumen|2.44 del|2.82 banco!|2.97 Nueve|3.81 mil|4.04 cuatrocientos|4.19 por|4.88 mes...|5.03 ¡de|5.52 un|5.60 seguro|5.71 que|6.02 no|6.13 pedí!|6.25 ¿Y|7.06 si|7.16 lo|7.28 acepté|7.43 sin|7.77 querer?|7.92 ¿Y|8.68 si|8.76 me|8.91 dicen|8.99 que|9.30 no?|9.45 ¿Te|10.17 paso|10.26 la|10.44 clave|10.63 del|10.78 banco?|10.90"
   },
   "L": {
    "archivo": "arca2-lema.mp3",
@@ -20,123 +20,123 @@
  "tramos": [
   [
    "R",
-   0.05,
-   2.31,
+   0.26,
+   2.02,
    0.1
   ],
   [
    "S",
-   0.05,
-   0.83,
+   0.06,
+   0.86,
    0.12
   ],
   [
    "R",
-   2.61,
-   8.01,
+   2.2,
+   6.66,
    0.15
   ],
   [
    "S",
-   1.13,
-   2.55,
-   1.0
+   1.09,
+   2.34,
+   0.95
   ],
   [
    "S",
-   2.85,
-   3.63,
+   2.5,
+   3.39,
    0.4
   ],
   [
    "S",
-   3.93,
-   4.51,
-   0.35
+   3.52,
+   4.13,
+   0.3
   ],
   [
    "S",
-   4.81,
-   5.39,
+   4.29,
+   4.89,
+   0.45
+  ],
+  [
+   "S",
+   5.01,
+   6.1,
    0.4
   ],
   [
    "S",
-   5.69,
-   7.0,
-   0.4
-  ],
-  [
-   "S",
-   7.3,
-   9.93,
-   0.25
+   6.33,
+   9.02,
+   0.15
   ],
   [
    "R",
-   8.31,
-   10.06,
-   0.15
+   7.01,
+   8.3,
+   0.12
   ],
   [
    "S",
-   10.23,
-   13.92,
+   9.15,
+   12.19,
    0.2
   ],
   [
    "S",
-   14.22,
+   12.39,
+   14.73,
+   0.15
+  ],
+  [
+   "S",
+   14.81,
+   16.66,
+   0.15
+  ],
+  [
+   "S",
    16.78,
-   0.2
-  ],
-  [
-   "S",
-   17.08,
-   19.07,
-   0.2
-  ],
-  [
-   "S",
-   19.37,
-   21.22,
-   0.5
+   18.68,
+   0.35
   ],
   [
    "R",
-   10.36,
-   11.84,
-   0.12
-  ],
-  [
-   "S",
-   21.52,
-   23.75,
-   0.7
-  ],
-  [
-   "R",
-   12.14,
-   13.95,
+   8.65,
+   9.7,
    0.1
   ],
   [
    "S",
-   24.05,
-   26.12,
-   0.15
+   18.76,
+   20.77,
+   0.65
+  ],
+  [
+   "R",
+   10.08,
+   11.48,
+   0.08
   ],
   [
    "S",
-   26.42,
-   28.93,
+   20.81,
+   23.12,
+   0.12
+  ],
+  [
+   "S",
+   23.21,
+   25.29,
    0.35
   ],
   [
    "S",
-   29.23,
-   33.07,
-   0.25
+   25.42,
+   28.86,
+   0.22
   ],
   [
    "L",
