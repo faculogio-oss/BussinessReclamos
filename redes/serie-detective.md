@@ -110,3 +110,97 @@ Metáfora: la heladera es una paciente desmayada y la lupa le ve el motor y la p
 - **Clienta:** ¿Entonces no la tiro?
 - **Detective:** ¡Ni la tires, ni la arregles todavía! Yo te preparo el reclamo, y vos lo mandás. Guardá este video, para el próximo corte.
 - **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+## Guiones de los seis que faltan
+
+Borradores del 28 de diciembre de 2026, todavía sin voz ni dibujo. Los montos son los de los casos simulados y en pantalla llevan "Ejemplo ilustrativo". El orden es el de producción.
+
+### Guion del Caso Caja (`caso-caja`)
+
+Metáfora: una caja con patas que la clienta devuelve y vuelve sola, como un búmeran. Bicho con gorra de vendedor. Monto inventado para el ejemplo. Cierra pidiendo mandarlo.
+
+- **Clienta (Cande):** ¡Detective! ¡Esta caja no se quiere ir!
+- **Detective (Santo):** ¿Qué tiene adentro?
+- **Clienta:** ¡Zapatillas! Noventa mil, por internet. Me arrepentí, ¡y no me aceptan la devolución!
+- **Detective:** ¡Visión lupa! ¿Compra por internet? ¡Sí! ¿Cuándo llegó?
+- **Clienta:** Hace seis días.
+- **Detective:** ¡Estás a tiempo! Tenés diez días corridos para arrepentirte. ¡Y sin dar explicaciones!
+- **Clienta:** ¿Y cómo hago?
+- **Detective:** Uno: buscás el botón de arrepentimiento. Dos: lo pedís por escrito. Tres: guardás la captura. Ojo, que hay excepciones.
+- **Clienta:** ¿Y si no me contestan?
+- **Detective:** ¡Vamos a Defensa del Consumidor! Yo te preparo el reclamo, y vos lo mandás. Pasale este video al que compra todo por internet.
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+### Guion del Caso Boleta (`caso-boleta`)
+
+Metáfora: una boleta que se infla como un globo y un medidor por dentro, con el bicho empujando los números. Datos del caso simulado de Silvia (400 kWh habituales, 1.150 cobrados, $172.500). Cierra pidiendo comentar BOLETA.
+
+- **Cliente (Abuelo Ramon):** ¡Detective! ¡La boleta de luz me vino inflada!
+- **Detective:** ¿Cuánto pagabas?
+- **Cliente:** Sesenta mil. ¡Y ahora, ciento setenta y dos mil quinientos!
+- **Detective:** ¡No mires los pesos! ¡Mirá el consumo! ¡Visión lupa! Siempre, cuatrocientos. Ahora, ¡mil ciento cincuenta!
+- **Cliente:** ¡Si vivo solo, con el gato!
+- **Detective:** Si pasa el setenta y cinco por ciento de tu promedio, se presume un error. ¡Y la empresa tiene que probar que no! Uno: foto del medidor, hoy. Dos: la comparás con la boleta. Tres: reclamás, con número.
+- **Cliente:** ¿Y dejo de pagar?
+- **Detective:** ¡No! Seguís pagando lo que no se discute. ¿Subió la tarifa y no el consumo? Ahí no hay reclamo. ¿Te vino inflada? Comentá boleta, y te envío más información.
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+### Guion del Caso Reintegro (`caso-reintegro`)
+
+Metáfora: un reintegro mordido como una galletita; el bicho, con guardapolvo, tiene migas en la boca. Datos del caso simulado de Julián (20 sesiones, el plan promete $18.000 y pagaron $8.000). Muestra una parte que **no** corresponde: lo que supera el tope. Cierra pidiendo guardar.
+
+- **Clienta (Cande):** ¡Detective! ¡Alguien se comió mi reintegro!
+- **Detective:** ¿A ver? ¡Tiene un mordiscón!
+- **Clienta:** Pagué veinticinco mil por sesión, ¡y la prepaga me devolvió ocho!
+- **Detective:** ¡Visión lupa, a tu plan! Página catorce: hasta dieciocho mil. ¡Te faltan diez mil por sesión! Por veinte sesiones: ¡doscientos mil!
+- **Clienta:** ¿Y el resto?
+- **Detective:** El resto va por tu cuenta. ¡Se reclama lo que dice el plan! Uno: el plan. Dos: las facturas. Tres: el pedido, por escrito.
+- **Clienta:** ¿Y si me dicen que no?
+- **Detective:** ¡Vamos a la Superintendencia de Salud! ¡Y es gratis! Yo te preparo el reclamo, y vos lo mandás. Guardá este video, para tu próximo reintegro.
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+### Guion del Caso Voucher (`caso-voucher`)
+
+Metáfora: un regalo con moño que, visto con la lupa, tiene al bicho adentro con gorra de piloto. Datos del caso simulado de Paula ($320.000 de pasajes). Solo vale para un vuelo que canceló la aerolínea y que la persona no usó. Cierra pidiendo mandarlo.
+
+- **Clienta (Cande):** ¡Detective! ¡Me cancelaron el vuelo, y me hicieron un regalo!
+- **Detective:** ¿Un regalo? ¡No lo abras! ¡Visión lupa! ¡Es un voucher!
+- **Clienta:** ¿Y mis trescientos veinte mil?
+- **Detective:** ¿Quién canceló?
+- **Clienta:** ¡La aerolínea!
+- **Detective:** ¿Y viajaste igual?
+- **Clienta:** ¡No!
+- **Detective:** ¡Entonces podés pedir la plata! Por el mismo medio con el que pagaste. Uno: guardás el aviso. Dos: juntás los tickets. Tres: pedís el reembolso, por escrito. Tienen treinta días.
+- **Clienta:** ¿Y si no contestan?
+- **Detective:** ¡Hay una conciliación gratis, y por internet! Yo te preparo el reclamo, y vos lo mandás. Mandáselo al que está por viajar.
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+### Guion del Caso Internet (`caso-internet`)
+
+Metáfora: un módem dormido con telarañas y un almanaque que se va tachando; el bicho muerde el cable. Datos del caso simulado de Carla ($45.000 por mes, 11 días, $16.500). El monto final lo define la autoridad: se dice "pedís", no "te corresponden". Cierra pidiendo comentar INTERNET.
+
+- **Clienta (Cande):** ¡Detective! ¡Once días sin internet, y me cobraron el mes entero!
+- **Detective:** ¡Visión lupa, al cable! ¡Ahí está el que se lo come!
+- **Clienta:** ¿Y se puede hacer algo?
+- **Detective:** ¡La cuenta es fácil! Cuarenta y cinco mil por mes, son mil quinientos por día. Por once días: ¡dieciséis mil quinientos!
+- **Clienta:** Llamé cinco veces, ¡y nada!
+- **Detective:** ¿Anotaste el número de reclamo? ¡Sin número, no hay caso! Uno: anotás los días. Dos: pedís el número. Tres: esperás tres días hábiles.
+- **Clienta:** ¿Y si no me contestan?
+- **Detective:** ¡Vamos al ENACOM! ¡Y es gratis! Y revisá la factura: a veces hay otro bicho. ¿Te quedaste sin internet? Comentá internet, y te envío más información.
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+### Guion del Caso Silencio (`caso-silencio`)
+
+Metáfora: un buzón que ronca, con el bicho dormido arriba de la carta. Datos del caso simulado de Rubén. Dice los dos límites: la Superintendencia no obliga a pagar y el plazo de un año sigue corriendo. Cierra pidiendo guardar.
+
+- **Cliente (Abuelo Ramon):** ¡Detective! Me entraron a robar, ¡y el seguro no me contesta!
+- **Detective:** Shhh... ¿Escuchás? ¡Alguien ronca!
+- **Cliente:** ¡Les mandé todos los papeles!
+- **Detective:** ¡Visión lupa! ¿Hace cuánto?
+- **Cliente:** ¡Treinta y cuatro días!
+- **Detective:** ¡Pasaron los treinta! Si no contestan en ese plazo, la ley lo toma como aceptado. Uno: las fechas. Dos: la póliza, que dice hasta cuánto. Tres: el reclamo, por escrito.
+- **Cliente:** ¿Y si siguen durmiendo?
+- **Detective:** ¡Vamos a la Superintendencia de Seguros! Los controla, pero no los obliga a pagar. Y ojo: ¡tenés un año para ir a juicio, y el reloj no frena! Guardá este video, junto a tu póliza.
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+**Antes de grabar el Caso Caja:** el manual todavía no detalla las excepciones al arrepentimiento. Hay que sumarlas con su fuente oficial.
