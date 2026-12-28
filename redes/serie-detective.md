@@ -30,7 +30,8 @@ Quién llama y su primera frase, la palabra de la carpeta, los tres sospechosos 
 5. Nunca se pide una clave.
 6. Los clientes son personajes, no testimonios.
 7. **Prueba de claridad:** quien no sabe nada del tema tiene que poder contestar al final qué le cobraron, dónde se ve, quién tiene la plata, si le corresponde y qué hacer. Si no, se corrige.
-8. Los datos salen de [manual-reclamos-sin-abogado.md](../manual-reclamos-sin-abogado.md).
+8. **Duración: hasta 47 segundos** (el de 57 le pareció largo al usuario). La voz no cuenta lo que ya se ve: los renglones del resumen aparecen solos y se nombran una sola vez, con la lupa. La pregunta que se está haciendo se pinta de amarillo.
+9. Los datos salen de [manual-reclamos-sin-abogado.md](../manual-reclamos-sin-abogado.md).
 
 ## Varios casos del mismo nicho: ARCA
 
