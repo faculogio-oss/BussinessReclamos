@@ -63,3 +63,36 @@ Los guiones completos se escriben cuando el usuario apruebe el episodio modelo. 
 ## Cierres
 
 Uno de cada dos o tres episodios pide comentar la palabra de la carpeta; los demás, guardar o mandárselo a alguien. El lema va siempre al final.
+
+## La meta: diez videos antes de abrir Instagram
+
+Pedido del usuario del 28 de diciembre de 2026. Son los dos de ARCA y uno por cada nicho restante.
+
+| N.º | Caso | Nicho | Estado |
+| --- | --- | --- | --- |
+| 1 | DÓLAR | ARCA | Terminado |
+| 2 | VIAJE | ARCA | Terminado |
+| 3 | SEGURO | Bancos | Escenas armadas. Falta grabar la voz y dibujar |
+| 4 | HELADERA | Luz | Falta |
+| 5 | CAJA | Compras | Falta |
+| 6 | BOLETA | Boletas | Falta |
+| 7 | REINTEGRO | Prepagas | Falta |
+| 8 | VOUCHER | Vuelos | Falta |
+| 9 | INTERNET | Telefonía | Falta |
+| 10 | SILENCIO | Seguros | Falta |
+
+### Guion del Caso Seguro (`caso-seguro`)
+
+Metáfora: un paraguas que persigue a la clienta y le saca una moneda por mes. Datos del manual y del caso simulado de Laura ($9.400 por mes durante nueve meses, $84.600).
+
+- **Clienta (Cande):** ¡Detective! ¡Me persigue un paraguas!
+- **Detective (Santo):** ¿Un paraguas?
+- **Clienta:** ¡En el resumen del banco! Nueve mil cuatrocientos por mes... ¡de un seguro que no pedí!
+- **Detective:** ¡Mostrame esos resúmenes! ¡Visión lupa! En marzo. En abril. ¡Y hasta en noviembre! Nueve meses: ochenta y cuatro mil seiscientos.
+- **Clienta:** ¿Y si lo acepté sin querer?
+- **Detective:** ¡Que lo demuestre el banco! Si no puede, reclamás la devolución. Uno: pedís la baja y la plata, por escrito. Dos: guardás el número de reclamo. Tres: esperás diez días hábiles.
+- **Clienta:** ¿Y si me dicen que no?
+- **Detective:** ¡Vamos al Banco Central! ¡Y es gratis!
+- **Clienta:** ¿Te paso la clave del banco?
+- **Detective:** ¡Jamás! ¡Esa no se la des a nadie! Yo te preparo el reclamo, y vos lo mandás. ¿Tu resumen dice seguro? Comentá banco, y te envío más información.
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
