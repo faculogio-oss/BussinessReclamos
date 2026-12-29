@@ -1,0 +1,143 @@
+{
+ "voces": {
+  "S": {
+   "archivo": "caso-caja-santo.mp3",
+   "palabras": "¿Qué|0.11 tiene|0.20 adentro?|0.48 ¡Visión|1.25 lupa!|1.60 ¿Compra|2.16 por|2.44 internet?|2.56 ¡Sí!|3.20 ¿Cuándo|3.76 llegó?|4.00 ¡Estás|4.69 a|4.88 tiempo!|4.96 Tenés|5.63 diez|5.92 días|6.08 corridos|6.40 para|6.72 arrepentirte.|6.84 ¡Y|7.65 sin|7.84 dar|8.04 explicaciones!|8.16 Uno:|9.41 buscás|9.68 el|10.00 botón|10.16 de|10.35 arrepentimiento.|10.40 Dos:|11.52 lo|11.88 pedís|12.00 por|12.24 escrito.|12.40 Tres:|13.08 guardás|13.56 la|13.80 captura.|13.96 Ojo,|14.59 que|15.00 hay|15.08 excepciones.|15.20 ¡Vamos|16.06 a|16.32 Defensa|16.43 del|16.76 Consumidor!|16.88 Yo|17.65 te|17.76 preparo|17.92 el|18.13 reclamo,|18.24 y|18.84 vos|18.88 lo|19.04 mandás.|19.24 Pasale|19.90 este|20.12 video|20.36 al|20.52 que|20.64 compra|20.80 todo|21.24 por|21.40 internet.|21.52"
+  },
+  "R": {
+   "archivo": "caso-caja-cande.mp3",
+   "palabras": "¡Detective!|0.07 ¡Esta|0.96 caja|1.28 no|1.48 se|1.60 quiere|1.76 ir!|2.12 ¡Zapatillas!|2.77 Noventa|3.92 mil,|4.40 por|4.80 internet.|4.96 Me|5.84 arrepentí,|5.96 ¡y|6.72 no|6.88 me|7.00 aceptan|7.16 la|7.48 devolución!|7.60 Hace|8.48 seis|8.88 días.|9.20 ¿Y|9.98 cómo|10.16 hago?|10.48 ¿Y|11.19 si|11.28 no|11.40 me|11.52 contestan?|11.84"
+  },
+  "L": {
+   "archivo": "arca2-lema.mp3",
+   "palabras": "¿Te|.07 falta|.2 plata?|.48 ¡Llamá|1.28 al|1.6 detective!|1.88"
+  }
+ },
+ "segunda": [
+  "R"
+ ],
+ "antes": 0.32,
+ "tramos": [
+  [
+   "R",
+   0.03,
+   2.64,
+   0.12
+  ],
+  [
+   "S",
+   0.05,
+   1.08,
+   0.15
+  ],
+  [
+   "R",
+   2.73,
+   8.36,
+   0.45
+  ],
+  [
+   "S",
+   1.2,
+   3.66,
+   0.2
+  ],
+  [
+   "S",
+   3.72,
+   4.42,
+   0.12
+  ],
+  [
+   "R",
+   8.46,
+   9.8,
+   0.12
+  ],
+  [
+   "S",
+   4.62,
+   7.52,
+   0.2
+  ],
+  [
+   "S",
+   7.6,
+   9.05,
+   0.2
+  ],
+  [
+   "R",
+   9.97,
+   11.0,
+   0.25
+  ],
+  [
+   "S",
+   9.38,
+   11.2,
+   0.25
+  ],
+  [
+   "S",
+   11.4,
+   12.82,
+   0.25
+  ],
+  [
+   "S",
+   12.98,
+   14.38,
+   0.3
+  ],
+  [
+   "S",
+   14.52,
+   15.86,
+   0.2
+  ],
+  [
+   "R",
+   11.17,
+   12.42,
+   0.15
+  ],
+  [
+   "S",
+   15.97,
+   17.48,
+   0.65
+  ],
+  [
+   "S",
+   17.6,
+   18.74,
+   0.1
+  ],
+  [
+   "S",
+   18.8,
+   19.63,
+   0.5
+  ],
+  [
+   "S",
+   19.77,
+   22.05,
+   0.4
+  ],
+  [
+   "L",
+   0.03,
+   2.56,
+   0
+  ]
+ ],
+ "musica": "musica-heist.mp3",
+ "cola": 0.9,
+ "musicaRepite": [
+  12.857,
+  8.571
+ ],
+ "musicaVeces": 3
+}
