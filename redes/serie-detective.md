@@ -81,6 +81,38 @@ Pedido del usuario del 28 de diciembre de 2026. Son los dos de ARCA y uno por ca
 | 9 | INTERNET | Telefonía | Guion escrito. Faltan voz y dibujo |
 | 10 | SILENCIO | Seguros | Guion escrito. Faltan voz y dibujo |
 
+### Guion del Caso Dólar (`caso-dolar`)
+
+- **Clienta (Cande):** ¡Detective! Gasté doscientos mil con la tarjeta... ¡y me cobraron doscientos sesenta!
+- **Detective (Santo):** ¡Traeme el resumen!
+- **Clienta:** ¡Acá está! Un vuelo, una serie, y unas zapatillas.
+- **Detective:** ¡Visión lupa! En el vuelo. En la serie. ¡Y en las zapatillas! Se llama percepción. Un treinta por ciento de adelanto de impuestos.
+- **Clienta:** ¿Y quién tiene mi plata?
+- **Detective:** La tiene ARCA. Y capaz podés pedirla. ¿Pagaste en pesos?
+- **Clienta:** Sí.
+- **Detective:** ¿Estás inscripta en Ganancias o en Bienes Personales?
+- **Clienta:** No, en ninguno.
+- **Detective:** ¡Entonces podés pedirla! Desde el primero de enero.
+- **Clienta:** ¿Y cómo hago?
+- **Detective:** Juntás los resúmenes, entrás a ARCA, y hacés el pedido. Yo te guío. Pero tu clave, ¡ni a mí me la digas! Este bicho puede estar en tu resumen. ¡Guardá este video, y buscalo!
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+### Guion del Caso Viaje (`caso-viaje`)
+
+- **Cliente (Abuelo Ramon):** ¡Detective! ¡Volví de viaje con un polizón!
+- **Detective (Santo):** ¿Un polizón?
+- **Cliente:** ¡En la tarjeta! Gasté cuatrocientos mil... ¡y pagué quinientos veinte!
+- **Detective:** ¡Abrí esa valija!
+- **Cliente:** El hotel, la comida... y lo que saqué del cajero.
+- **Detective:** ¡Visión lupa! En el hotel. En la comida. ¡Y hasta en el cajero! Se llama percepción. Un treinta por ciento de más, a cuenta de impuestos.
+- **Cliente:** ¡Pero si yo soy jubilado!
+- **Detective:** ¡Justamente! Si no estás inscripto en Ganancias ni en Bienes Personales, y pagaste en pesos, ¡se la podés pedir a ARCA!
+- **Cliente:** ¿Y cuándo?
+- **Detective:** Desde el primero de enero. Con los resúmenes del viaje, y tu clave fiscal. Yo te guío. Pero la clave, ¡la ponés vos!
+- **Cliente:** ¡Esa no se la doy ni a mi nieto!
+- **Detective:** ¡Así me gusta! ¿Conocés a alguien que viajó este año? ¡Mandale este video!
+- **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
 ### Guion del Caso Seguro (`caso-seguro`)
 
 Metáfora: un paraguas que persigue a la clienta y le saca una moneda por mes. Datos del manual y del caso simulado de Laura ($9.400 por mes durante nueve meses, $84.600).
@@ -111,10 +143,6 @@ Metáfora: la heladera es una paciente desmayada y la lupa le ve el motor y la p
 - **Detective:** ¡Ni la tires, ni la arregles todavía! Yo te preparo el reclamo, y vos lo mandás. Guardá este video, para el próximo corte.
 - **Lema:** ¿Te falta plata? ¡Llamá al detective!
 
-## Guiones de los seis que faltan
-
-Borradores del 28 de diciembre de 2026, todavía sin voz ni dibujo. Los montos son los de los casos simulados y en pantalla llevan "Ejemplo ilustrativo". El orden es el de producción.
-
 ### Guion del Caso Caja (`caso-caja`)
 
 Metáfora: una caja con patas que la clienta devuelve y vuelve sola, como un búmeran. Bicho con gorra de vendedor. Monto inventado para el ejemplo. Cierra pidiendo mandarlo.
@@ -130,6 +158,10 @@ Metáfora: una caja con patas que la clienta devuelve y vuelve sola, como un bú
 - **Clienta:** ¿Y si no me contestan?
 - **Detective:** ¡Vamos a Defensa del Consumidor! Yo te preparo el reclamo, y vos lo mandás. Pasale este video al que compra todo por internet.
 - **Lema:** ¿Te falta plata? ¡Llamá al detective!
+
+## Guiones de los cinco que faltan
+
+Borradores del 28 de diciembre de 2026, todavía sin voz ni dibujo. Los montos son los de los casos simulados y en pantalla llevan "Ejemplo ilustrativo". El orden es el de producción.
 
 ### Guion del Caso Boleta (`caso-boleta`)
 

@@ -67,6 +67,8 @@ El usuario no aparece en cámara. El protagonista es **un papel que la persona t
 
 ## Las locuciones
 
+**Actualizado (29/12/2026):** los videos ahora son casos del detective y sus guiones definitivos están en [serie-detective.md](serie-detective.md). Los de abajo son anteriores: 1, 3, 4 y 5 ya fueron reemplazados por los casos Seguro, Dólar, Heladera y Caja. El orden de publicación también cambia: primero se terminan los diez casos.
+
 Cada renglón es una frase de la locución. Entre paréntesis, lo que se ve. Los videos 1 y 3 están producidos y esperan la voz; el 2 existe en la versión anterior, con texto.
 
 ### 1. El seguro que no pediste (bancos)
