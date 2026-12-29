@@ -75,7 +75,7 @@ Pedido del usuario del 28 de diciembre de 2026. Son los dos de ARCA y uno por ca
 | 3 | SEGURO | Bancos | Terminado |
 | 4 | HELADERA | Luz | Terminado |
 | 5 | CAJA | Compras | Terminado |
-| 6 | BOLETA | Boletas | Guion escrito. Faltan voz y dibujo |
+| 6 | BOLETA | Boletas | Guion y escenas listos. Faltan voz y dibujo final |
 | 7 | REINTEGRO | Prepagas | Guion escrito. Faltan voz y dibujo |
 | 8 | VOUCHER | Vuelos | Guion escrito. Faltan voz y dibujo |
 | 9 | INTERNET | Telefonía | Guion escrito. Faltan voz y dibujo |
@@ -172,7 +172,7 @@ Metáfora: una boleta que se infla como un globo y un medidor por dentro, con el
 - **Cliente:** Sesenta mil. ¡Y ahora, ciento setenta y dos mil quinientos!
 - **Detective:** ¡No mires los pesos! ¡Mirá el consumo! ¡Visión lupa! Siempre, cuatrocientos. Ahora, ¡mil ciento cincuenta!
 - **Cliente:** ¡Si vivo solo, con el gato!
-- **Detective:** Si pasa el setenta y cinco por ciento de tu promedio, se presume un error. ¡Y la empresa tiene que probar que no! Uno: foto del medidor, hoy. Dos: la comparás con la boleta. Tres: reclamás, con número.
+- **Detective:** Si supera tu promedio en más del setenta y cinco por ciento, se presume un error. ¡Y la empresa tiene que probar que no! Uno: foto del medidor, hoy. Dos: la comparás con la boleta. Tres: reclamás, con número.
 - **Cliente:** ¿Y dejo de pagar?
 - **Detective:** ¡No! Seguís pagando lo que no se discute. ¿Subió la tarifa y no el consumo? Ahí no hay reclamo. ¿Te vino inflada? Comentá boleta, y te envío más información.
 - **Lema:** ¿Te falta plata? ¡Llamá al detective!

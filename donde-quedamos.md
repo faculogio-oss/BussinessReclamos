@@ -5,7 +5,7 @@
 ## Lo próximo
 
 1. **Meta del usuario (28/12): diez videos terminados y recién ahí abrir Instagram.** Aprobó la calidad de `caso-dolar-3d` y `caso-viaje-3d`. Terminados: Dólar, Viaje, Seguro, Heladera y Caja. Faltan cinco; la lista está en [serie-detective.md](redes/serie-detective.md).
-2. **Caso Caja terminado (29/12); sigue Caso Boleta (boletas excesivas).** **Los créditos gratis de voz de este mes se terminaron** (quedan unos 200): las cinco voces que faltan se graban desde el 26/1/2027. Mientras tanto se preparan las escenas.
+2. **Caso Caja terminado (29/12); sigue Caso Boleta (boletas excesivas).** **Los créditos gratis de voz de este mes se terminaron** (quedan unos 200): las cinco voces que faltan se graban desde el 26/1/2027. Mientras tanto se preparan las escenas: **las de Boleta ya están** (`caso-boleta.js`), con tiempos estimados y un audio de relleno; al tener la voz hay que cambiar archivos, palabras y tramos en `caso-boleta.json`, revisar y recién ahí dibujar la versión final. Sigue Reintegro.
 3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Los guiones de los casos que faltan de la serie ya están escritos en [serie-detective.md](redes/serie-detective.md) (28/12). El próximo a grabar es el Caso Boleta.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
 5. **El 1 de enero,** comprobar que el servicio de ARCA funcione como dice el manual, antes de mandar los pasos a quien comente DÓLAR.
@@ -45,6 +45,7 @@
 | Caso Seguro, detective (`caso-seguro`) | Terminado (29/12), 46 segundos | Santo y Cande |
 | Caso Heladera, detective (`caso-heladera`) | Terminado (29/12), 39 segundos | Santo y Cande |
 | Caso Caja, detective (`caso-caja`) | Terminado, 40 segundos | Santo y Cande |
+| Caso Boleta, detective (`caso-boleta`) | Escenas listas (29/12), con tiempos estimados, unos 42 segundos | Falta (Santo y Abuelo Ramon) |
 | Versión anterior del detective (`arca2-3d`) | Reemplazada por `caso-dolar` | De prueba, Santo y Cande |
 | ARCA plano (`arca-30`) | Reemplazado por el 3D | Santo y Cande |
 | Seguro no pedido (`seguro-banco`) | Listos, con el héroe de la lupa | Falta |
