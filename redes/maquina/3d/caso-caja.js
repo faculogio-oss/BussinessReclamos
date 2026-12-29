@@ -48,7 +48,7 @@ export default function(p,boca,dur,tel){
     const w=[p('Uno:'),p('Dos:'),p('Tres:')],en=w[0]-.3,hz=[p('arrepentimiento.')+.35,p('escrito.')+.1,p('captura.')+.1],oj=p('Ojo,'),ec=p('excepciones.'),yy=p('¿Y',1),no=p('contestan?'),va=p('¡Vamos'),bc=p('Defensa'),gr=p('Consumidor!'),fin=p('Yo')-.32;
     const ba=edificio('TIENDA',{w:5.3,h:4,col:'#FFE9DC',te:'#E2557F',z:.8,le:'#FFFFFF'});s.add(ba);const td=toldo(3.1);td.position.set(0,2.82,.35);ba.add(td);const ce=edificio('DEFENSA',{w:5.7,h:4.6,col:'#FFF8EA',te:'#6A5BE2',z:.86,cara:0});s.add(ce);
     const bo=boton(),so2=sobre(),cp=captura(),pc=[bo,so2,cp].map((o,i)=>{const g=conTilde(o,['BOTÓN','ESCRITO','CAPTURA'][i]);s.add(g);return g}),cks=pc.map(()=>confeti(s,16,['#E7DDF8',C.y,C.w]));pc[2].children[1].position.y=-1.2;
-    const xs=excepciones();xs.forEach(x=>s.add(x));const xt=luce('EXCEPCIONES',.62,'#FFFFFF',.2);s.add(xt);const pu=[0,1,2].map(()=>{const m=caja(.78,.78,.5,.38,mat('#4B3BAE',{roughness:.3}),0,0,0);s.add(m);return m}),gt=luce('¡RECLAMÁ!',.9,'#FFC93A',.3);s.add(gt);const cf=confeti(s,60),ch=chispas(s,18);
+    const xs=excepciones();xs.forEach(x=>s.add(x));const xt=luce('EXCEPCIONES',.62,'#FFFFFF',.2);s.add(xt);const pu=[0,1,2].map(()=>{const m=caja(.78,.78,.78,.38,mat('#4B3BAE',{roughness:.3}),0,0,0);s.add(m);return m}),gt=luce('¡RECLAMÁ!',.9,'#FFC93A',.3);s.add(gt);const cf=confeti(s,60),ch=chispas(s,18);
     return{s,heroe:h,en,tr:{tipo:'latigo',d:.34},flash:[hz[2]-.12],min:t=>t<en+.5||(t>va-.1&&t<va+.6)?6:1,lente:()=>h.lente(cam),foco:()=>h.dist(cam)+2.4,pintar(t){
       const a=tel(t),B=-3.1,sal=E.io(seg(t,va-.12,.42)),dor=E.io(seg(t,yy-.1,.3));
       ba.visible=sal<1;ba.position.set(-sal*9,sal*.6,B);ba.rotation.set(0,0,sal*.3);ba.scale.setScalar(.98);
