@@ -74,7 +74,7 @@ Pedido del usuario del 28 de diciembre de 2026. Son los dos de ARCA y uno por ca
 | 2 | VIAJE | ARCA | Terminado |
 | 3 | SEGURO | Bancos | Terminado |
 | 4 | HELADERA | Luz | Terminado |
-| 5 | CAJA | Compras | Voz y escenas listas. Dibujo final en curso |
+| 5 | CAJA | Compras | Terminado |
 | 6 | BOLETA | Boletas | Guion escrito. Faltan voz y dibujo |
 | 7 | REINTEGRO | Prepagas | Guion escrito. Faltan voz y dibujo |
 | 8 | VOUCHER | Vuelos | Guion escrito. Faltan voz y dibujo |
