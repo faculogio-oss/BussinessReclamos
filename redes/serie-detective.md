@@ -72,14 +72,14 @@ Pedido del usuario del 28 de diciembre de 2026. Son los dos de ARCA y uno por ca
 | --- | --- | --- | --- |
 | 1 | DÓLAR | ARCA | Terminado |
 | 2 | VIAJE | ARCA | Terminado |
-| 3 | SEGURO | Bancos | Voz lista. Dibujo final en curso |
-| 4 | HELADERA | Luz | Voz lista. Dibujo final en espera |
-| 5 | CAJA | Compras | Falta |
-| 6 | BOLETA | Boletas | Falta |
-| 7 | REINTEGRO | Prepagas | Falta |
-| 8 | VOUCHER | Vuelos | Falta |
-| 9 | INTERNET | Telefonía | Falta |
-| 10 | SILENCIO | Seguros | Falta |
+| 3 | SEGURO | Bancos | Terminado |
+| 4 | HELADERA | Luz | Voz lista. Dibujo final en curso |
+| 5 | CAJA | Compras | Guion escrito. Faltan voz y dibujo |
+| 6 | BOLETA | Boletas | Guion escrito. Faltan voz y dibujo |
+| 7 | REINTEGRO | Prepagas | Guion escrito. Faltan voz y dibujo |
+| 8 | VOUCHER | Vuelos | Guion escrito. Faltan voz y dibujo |
+| 9 | INTERNET | Telefonía | Guion escrito. Faltan voz y dibujo |
+| 10 | SILENCIO | Seguros | Guion escrito. Faltan voz y dibujo |
 
 ### Guion del Caso Seguro (`caso-seguro`)
 
