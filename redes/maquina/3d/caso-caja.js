@@ -65,7 +65,7 @@ export default function(p,boca,dur,tel){
   // 4. El reclamo lo manda ella, la caja se va contenta y el video se pasa
   const e4=()=>{const s=escenario(...OF),h=new Heroe(s),cam=camara();oficina(s);gorro(h);const te=telefono();s.add(te);te.scale.setScalar(.8);te.tubo.hablar(0);const mo=clienta(s),cj=cajon();s.add(cj);
     const yo=p('Yo'),en=yo-.32,pr=p('preparo'),vs=p('vos'),mn=p('mandás.'),ps=p('Pasale'),vd=p('video'),co=p('compra'),to=p('todo'),it=p('internet.',1),lla=p('¡Llamá');
-    const ho=reclamo();s.add(ho);const av=avioncito();s.add(av);const fl=pasar();s.add(fl);const lt=luce('PASALO',.8,'#FFFFFF',.26);s.add(lt);const cd=confeti(s,30),cg=confeti(s,40),b=vendedor(s);
+    const ho=reclamo();s.add(ho);const av=avioncito();s.add(av);const fl=pasar();s.add(fl);const lt=new T.Group(),lx=luce('PASALO',.72,'#FFFFFF',.24);lx.position.z=.22;lt.add(caja(4.3,1.4,.3,.24,mat('#4B3BAE',{roughness:.35})),lx);s.add(lt);const cd=confeti(s,30),cg=confeti(s,40),b=vendedor(s);
     const pq=[...Array(9)].map((_,i)=>{const q=paquete();s.add(q);q.k=[[2.9,0,-1.6],[1.35,0,-2.0],[-.2,0,-2.2],[-2.9,0,-1.7],[2.15,1.3,-1.8],[.6,1.3,-2.1],[-2.5,1.3,-1.9],[3.1,1.3,-1.7],[1.4,2.6,-2]][i];return q});
     return{s,heroe:h,en,tr:{tipo:'iris',d:.32},lente:()=>h.lente(cam),foco:()=>h.dist(cam)+.6,min:t=>t<en+.3?5:1,pintar(t){
       const a=tel(t),MX=1.15,ri=t>lla+.1?1:0,lim=E.in(seg(t,lla-.85,.35));te.position.set(2.0,Math.abs(Math.sin(t*34))*.09*ri+lerp(9,0,E.rebote(seg(t,lla-.6,.45))),-2.2);te.visible=t>lla-.62;te.rotation.set(0,-.35,Math.sin(t*52)*.05*ri);te.tubo.position.y=2.35+ri*Math.abs(Math.sin(t*40))*.25;
