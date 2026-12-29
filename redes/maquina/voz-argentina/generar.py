@@ -8,6 +8,7 @@ def ref(v):
         a,_=librosa.load(f,sr=24000);a,_=librosa.effects.trim(a,top_db=35);p+=[a/np.abs(a).max()*.7,np.zeros(6000,dtype=np.float32)]
     a=np.concatenate(p);sf.write(f'refs/{v}.wav',a,24000);return f'refs/{v}.wav',len(a)/24000
 t=time.time()
+import parche
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS as M
 m=M.from_local('m','cpu');gc.collect();print('carga',round(time.time()-t),flush=True)
 import os;os.makedirs('out',exist_ok=True)

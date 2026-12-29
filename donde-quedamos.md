@@ -14,7 +14,7 @@
 
 - El usuario mencionó Voicebox y "VoiceStudioX" (seguramente VoiceStudio). Los dos copian una voz a partir de unos segundos de audio; no traen una argentina lista.
 - **Lo que se está probando:** Chatterbox en español latino (licencia MIT), uno de los motores de Voicebox, con grabaciones de argentinos de [OpenSLR 61](https://www.openslr.org/61/) como referencia (CC BY-SA 4.0: permite uso comercial y pide citar la fuente).
-- **Estado:** en la notebook se estaban bajando los modelos y **todavía no hay ningún audio**. No se sabe aún si suena bien ni cuánto tarda sin placa de video.
+- **Estado (29/12/2026):** funciona en la notebook. Ya hay dos voces, A (hombre, hablante 2484) y B (mujer, 6136), y se están generando C (hombre, 6136) y D (mujer, 7973). **Falta que el usuario elija.** Tarda unos 6 minutos cada 12 segundos de audio: calcular unos 15 minutos por video.
 - **Para hacerlo en otra PC:** `bash redes/maquina/voz-argentina/instalar.sh` y después `generar.py`. El instalador no se probó entero.
 - **Descartadas por licencia no comercial:** el LoRA argentino de Qwen3-TTS (`0xlean`) y OmniVoice.
 
