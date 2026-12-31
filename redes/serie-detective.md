@@ -1,5 +1,7 @@
 # La serie: el detective que busca tu plata
 
+> **Descartada por el usuario el 31/12/2026** (muchos colores, bichos incoherentes, poca explicación). El formato vigente está en la skill `video-realista`. Esto queda como fuente de temas y datos.
+
 27 de diciembre de 2026. **Formato elegido por el usuario** para todos los reels: un detective te ayuda a recuperar la plata que los bichos te sacan. Cada episodio es un caso. El mismo nicho puede tener varios casos con pocas diferencias, y los demás nichos siguen la misma modalidad.
 
 ## Lo que nunca cambia

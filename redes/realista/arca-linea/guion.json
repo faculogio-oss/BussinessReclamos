@@ -1,0 +1,115 @@
+{
+ "tomas": {
+  "A": {
+   "archivo": "../../maquina/voces/arca-3d.mp3",
+   "palabras": "¿Compraste|0.067 en|0.56 dólares|0.68 con|1.08 la|1.2 tarjeta|1.28 en|1.64 2026|1.76 Te|3.1 cobraron|3.2 un|3.68 treinta|3.84 por|4.24 ciento|4.4 extra.|4.72 ¿No|5.44 me|5.6 creés?|5.76 Abrí|6.4 tu|6.6 resumen.|6.72 Ahí|7.52 está:|7.76 percepción.|8.24 Si|9.2 gastaste|9.32 quinientos|9.76 mil|10.16 pesos,|10.4 son|11.04 ciento|11.2 cincuenta|11.52 mil.|11.92 ¿Y|12.544 quién|12.8 tiene|13.04 esa|13.28 plata?|13.44 ARCA.|14.16 Pero|14.914 la|15 podés|15.12 pedir|15.36 de|15.56 vuelta.|15.68 Si|16.293 pagaste|16.4 en|16.72 pesos,|16.92 y|17.413 no|17.52 estás|17.6 inscripto|17.92 en|18.293 Ganancias|18.36 ni|18.92 en|19 Bienes|19.08 Personales.|19.36 La|20.32 puerta|20.48 se|20.96 abre|21.08 el|21.28 primero|21.48 de|21.8 enero.|21.96 La|22.55 clave|22.64 la|22.88 ponés|23.04 vos.|23.48 Los|23.867 pasos,|24 te|24.613 los|24.72 paso|24.84 yo.|25.28 Comentá|25.6 dólar,|26 y|26.48 en|26.56 enero|26.76 te|26.96 los|27.12 mando.|27.36"
+  },
+  "N": {
+   "archivo": "../../maquina/voces/linea-santo.mp3",
+   "palabras": "Buscá|0.00 esta|0.44 línea:|0.64 \"DB,|1.52 RG,|2.56 cincuenta|3.28 y|3.76 seis|3.92 diecisiete\".|4.08 ARCA|5.32 ya|5.76 devolvió|5.92 más|6.28 de|6.44 doscientos|6.56 mil|7.20 millones|7.36 de|7.80 pesos.|7.92 Entrás|8.80 con|9.12 tu|9.24 clave|9.36 fiscal|9.60 a|10.08 \"Devolución|10.21 de|10.68 Percepciones\",|10.80 y|11.71 pedís|11.76 mes|12.32 por|12.56 mes.|12.72"
+  }
+ },
+ "velocidad": 1.06,
+ "antes": 0.25,
+ "cola": 1.3,
+ "tramos": [
+  [
+   "A",
+   0,
+   3.0,
+   0.05,
+   "gancho"
+  ],
+  [
+   "A",
+   3.04,
+   5.36,
+   0.1,
+   "treinta"
+  ],
+  [
+   "A",
+   6.33,
+   7.46,
+   0.1,
+   "abri"
+  ],
+  [
+   "N",
+   0,
+   5.26,
+   0.15,
+   "linea"
+  ],
+  [
+   "A",
+   7.46,
+   9.12,
+   0.15,
+   "percepcion"
+  ],
+  [
+   "A",
+   9.13,
+   12.48,
+   0.15,
+   "cuenta"
+  ],
+  [
+   "A",
+   12.48,
+   14.85,
+   0.12,
+   "quien"
+  ],
+  [
+   "N",
+   5.26,
+   8.72,
+   0.15,
+   "prueba"
+  ],
+  [
+   "A",
+   14.86,
+   20.25,
+   0.2,
+   "puede"
+  ],
+  [
+   "A",
+   20.26,
+   22.5,
+   0.12,
+   "fecha"
+  ],
+  [
+   "N",
+   8.72,
+   13.2,
+   0.2,
+   "pasos"
+  ],
+  [
+   "A",
+   22.5,
+   25.55,
+   0.12,
+   "clave"
+  ],
+  [
+   "A",
+   25.55,
+   26.44,
+   0.04,
+   "comenta"
+  ],
+  [
+   "A",
+   26.92,
+   27.72,
+   0,
+   "mando"
+  ]
+ ]
+}

@@ -1,12 +1,12 @@
 # Dónde quedamos
 
-28 de diciembre de 2026. Leer esto al retomar en cualquier PC y actualizarlo al terminar cada sesión.
+31 de diciembre de 2026. Leer esto al retomar en cualquier PC y actualizarlo al terminar cada sesión.
 
 ## Lo próximo
 
-1. **Meta del usuario (28/12): diez videos terminados y recién ahí abrir Instagram.** Aprobó la calidad de `caso-dolar-3d` y `caso-viaje-3d`. Terminados: Dólar, Viaje, Seguro, Heladera y Caja. Faltan cinco; la lista está en [serie-detective.md](redes/serie-detective.md).
-2. **Caso Caja terminado (29/12); sigue Caso Boleta (boletas excesivas).** **Los créditos gratis de voz de este mes se terminaron** (quedan unos 200): las cinco voces que faltan se graban desde el 26/1/2027. Mientras tanto se preparan las escenas: **las de Boleta ya están** (`caso-boleta.js`), con tiempos estimados y un audio de relleno; al tener la voz hay que cambiar archivos, palabras y tramos en `caso-boleta.json`, revisar y recién ahí dibujar la versión final. Sigue Reintegro.
-3. **Hacer con el héroe** "Qué hacemos" (va fijado) y la boleta carísima. Los guiones de los casos que faltan de la serie ya están escritos en [serie-detective.md](redes/serie-detective.md) (28/12). El próximo a grabar es el Caso Boleta.
+1. **Cambio de rumbo (31/12): videos realistas.** El usuario descartó toda la serie de dibujos. Se rehízo uno desde cero, **La línea** (ARCA, percepción del 30 %, 40 segundos), en `redes/realista/arca-linea/`. **Falta su opinión.** No producir otros hasta que la dé.
+2. **Skill `video-realista`** creada en `.claude/skills/`: guion, planos, luz, sonido, control y programas. Cada corrección del usuario se suma ahí.
+3. **Cuando apruebe:** hacer los demás nichos igual hasta llegar a diez, y actualizar la ficha de videos del mapa. **Créditos de voz agotados** hasta el 26/1/2027: antes solo se puede reusar tomas guardadas.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
 5. **El 1 de enero,** comprobar que el servicio de ARCA funcione como dice el manual, antes de mandar los pasos a quien comente DÓLAR.
 
@@ -18,7 +18,7 @@
 - **En Windows, sin el .json:** alcanza con **un solo audio por video**, con dos segundos de silencio entre frase y frase. Se guarda como `redes/maquina/voces/arca-30.mp3` o `seguro-banco.mp3` y el generador corta las frases solo.
 - La carpeta `voces` no se sube al repo. Si el audio se baja en una PC, hay que copiarlo a la otra.
 
-## El video en 3D
+## Los videos de dibujos (descartados el 31/12)
 
 - **Regla:** la cabeza del héroe es su poder, la **visión lupa**. Amplía de verdad lo que tiene atrás y muestra cosas que a simple vista no se ven. Todo video tiene que usarla para encontrar algo.
 - **Idea del de ARCA:** en una mesa de cocina con mate, el héroe revisa el resumen y encuentra a la percepción: un bicho con visera de contador y un 30 % en la panza. Se come tres de cada diez billetes, el héroe sigue sus huellas hasta el archivero de ARCA, lee la letra chica con la lupa y el cajón se abre el 1 de enero. Cuando el cliente pone la clave, se tapa los ojos.
@@ -37,8 +37,9 @@
 
 ## Estado de los videos
 
-| Video | Dibujos | Voz |
+| Video | Imagen | Voz |
 | --- | --- | --- |
+| **La línea, realista (`arca-linea`)** | Primera versión del formato nuevo | Santo, con tomas guardadas |
 | ARCA en 3D (`arca-3d`) | Séptima versión, queda como video suelto | De prueba, Santo |
 | Caso Dólar, detective (`caso-dolar-3d`) | **Modelo de la serie.** Quinta versión, con luz de Blender. Enviada el 28/12 | De prueba, Santo y Cande |
 | Caso Viaje, detective (`caso-viaje-3d`) | Primera versión, con luz de Blender. Enviada el 28/12 | De prueba, Santo y Abuelo Ramon |
