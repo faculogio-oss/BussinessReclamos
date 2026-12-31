@@ -4,7 +4,7 @@
 
 ## Lo próximo
 
-1. **Cambio de rumbo (31/12): videos realistas.** El usuario descartó toda la serie de dibujos. Se rehízo uno desde cero, **La línea** (ARCA, percepción del 30 %, 40 segundos), en `redes/realista/arca-linea/`. **Falta su opinión.** No producir otros hasta que la dé.
+1. **Cambio de rumbo (31/12): videos realistas.** El usuario descartó toda la serie de dibujos. Se rehízo uno desde cero, **La línea** (ARCA, percepción del 30 %, 40 segundos), en `redes/realista/arca-linea/`. Terminado y enviado el 31/12 (1080 x 1920, unas 5 horas de generación). **Falta su opinión.** No producir otros hasta que la dé.
 2. **Skill `video-realista`** creada en `.claude/skills/`: guion, planos, luz, sonido, control y programas. Cada corrección del usuario se suma ahí.
 3. **Cuando apruebe:** hacer los demás nichos igual hasta llegar a diez, y actualizar la ficha de videos del mapa. **Créditos de voz agotados** hasta el 26/1/2027: antes solo se puede reusar tomas guardadas.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).

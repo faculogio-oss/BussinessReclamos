@@ -1,137 +1,34 @@
-{
-"lineas": [
-[
-0.25,
-"¿Compraste en dólares"
-],
-[
-1.36,
-"con la tarjeta en 2026?"
-],
-[
-3.042,
-"Te cobraron un"
-],
-[
-3.88,
-"30 % extra."
-],
-[
-5.375,
-"Abrí tu resumen."
-],
-[
-6.6,
-"Buscá esta línea:"
-],
-[
-8.0,
-"DB. RG 5617"
-],
-[
-11.583,
-"Ahí está:"
-],
-[
-12.38,
-"percepción."
-],
-[
-13.333,
-"Si gastaste $ 500.000,"
-],
-[
-15.18,
-"son $ 150.000."
-],
-[
-16.625,
-"¿Y quién tiene esa plata?"
-],
-[
-18.28,
-"ARCA."
-],
-[
-18.958,
-"ARCA ya devolvió más de"
-],
-[
-20.28,
-"200.000 millones de pesos."
-],
-[
-22.417,
-"Pero la podés pedir de vuelta"
-],
-[
-23.85,
-"si pagaste en pesos"
-],
-[
-24.92,
-"y no estás inscripto"
-],
-[
-25.75,
-"en Ganancias"
-],
-[
-26.34,
-"ni en Bienes Personales."
-],
-[
-27.708,
-"La puerta se abre"
-],
-[
-28.76,
-"el 1.º de enero."
-],
-[
-29.958,
-"Entrás con tu clave fiscal a"
-],
-[
-31.38,
-"Devolución de Percepciones"
-],
-[
-32.8,
-"y pedís mes por mes."
-],
-[
-34.333,
-"La clave la ponés vos."
-],
-[
-35.75,
-"Los pasos te los paso yo."
-],
-[
-37.417,
-"Comentá DÓLAR"
-],
-[
-38.33,
-"y te los mando."
-]
-],
+{"lineas": [
+[0.25, "¿Compraste en dólares"],
+[1.36, "con la tarjeta en 2026?"],
+[3.042, "Te cobraron un"],
+[3.88, "30 % extra."],
+[5.375, "Abrí tu resumen."],
+[6.6, "Buscá esta línea:"],
+[8.0, "DB. RG 5617"],
+[11.583, "Ahí está:"],
+[12.38, "percepción."],
+[13.333, "Si gastaste $ 500.000,"],
+[15.18, "son $ 150.000."],
+[16.625, "¿Y quién tiene esa plata?"],
+[18.28, "ARCA."],
+[18.958, "ARCA ya devolvió más de", -42],
+[20.28, "200.000 millones de pesos.", -42],
+[22.417, "Pero la podés pedir de vuelta"],
+[23.85, "si pagaste en pesos"],
+[24.92, "y no estás inscripto"],
+[25.75, "en Ganancias"],
+[26.34, "ni en Bienes Personales."],
+[27.708, "La puerta se abre"],
+[28.76, "el 1.º de enero."],
+[29.958, "Entrás con tu clave fiscal a"],
+[31.38, "Devolución de Percepciones"],
+[32.8, "y pedís mes por mes."],
+[34.333, "La clave la ponés vos."],
+[35.75, "Los pasos te los paso yo."],
+[37.417, "Comentá DÓLAR"],
+[38.33, "y te los mando."]],
 "rotulos": [
-[
-5.36,
-13.32,
-"Resumen de ejemplo"
-],
-[
-13.32,
-16.61,
-"Ejemplo ilustrativo"
-],
-[
-29.95,
-37.41,
-"Pantalla recreada"
-]
-]
-}
+[5.36, 13.32, "Resumen de ejemplo"],
+[13.32, 16.61, "Ejemplo ilustrativo"],
+[29.95, 37.41, "Pantalla recreada"]]}

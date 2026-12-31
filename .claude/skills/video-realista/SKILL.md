@@ -64,6 +64,7 @@ Mirar cuadros a tamaño completo, no solo la tira de miniaturas.
 **Se ve bien en el teléfono**
 - Lo importante está entre el 10 % y el 68 % de la altura; subtítulos alrededor del 70 %. Debajo del 80 % tapa Instagram.
 - Subtítulos de una línea, hasta 28 letras, escritos como se leen ("$ 150.000", no "ciento cincuenta mil").
+- El subtítulo no puede tapar un dato ni su fuente. Si coincide con un renglón, correr solo esa línea: tercer valor en `subtitulos.json`, en píxeles (`[18.9, "ARCA ya devolvió más de", -42]`). No hace falta volver a generar la imagen.
 
 **Técnica**
 - 1080 × 1920, 24 cuadros por segundo, entre −15 y −14 LUFS, pico por debajo de −1 dB.

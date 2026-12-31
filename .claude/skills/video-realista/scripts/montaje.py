@@ -10,7 +10,7 @@ def texto(tx, f, y, a=1.):
     b = Image.new('L', (W, H)); q = f.size*.4; ImageDraw.Draw(b).rounded_rectangle([(W-w)/2-q, y-f.size*.1, (W+w)/2+q, y+f.size*1.35], f.size*.25, fill=255)
     return np.asarray(im, np.float32)[..., None]/255*a, np.asarray(b, np.float32)[..., None]/255*a
 Y = int(1335*k); L = g['lineas']; SU = []
-for i, (t, x) in enumerate(L): SU.append((t, L[i+1][0] if i+1 < len(L) else 1e9, texto(x, F, Y)))
+for i, (t, x, *dy) in enumerate(L): SU.append((t, L[i+1][0] if i+1 < len(L) else 1e9, texto(x, F, Y+int((dy or [0])[0]*k))))   # tercer valor opcional: corre el subtítulo en píxeles
 RO = [(a, b, texto(x, F2, int(1437*k), .85)) for a, b, x in g.get('rotulos', [])]
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); vi = (1-.30*np.clip((((xx/W-.5)/.62)**2+((yy/H-.47)/.68)**2)-.35, 0, 1))[..., None]
 R = np.random.default_rng(3); GR = [np.repeat(np.asarray(Image.fromarray(R.normal(128, 40, (H, W)).clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(.7*k)), np.float32)[..., None]/255-.5, 1, 2) for _ in range(6)]
