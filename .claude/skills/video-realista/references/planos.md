@@ -29,3 +29,7 @@ No usar todos en cada video. Dos videos seguidos no abren con el mismo plano.
 - Un movimiento principal por plano. Si se mueve la lupa, la cámara acompaña.
 - Lo escrito a mano se escribe trazo por trazo y con presión desigual.
 - El foco también cuenta: nítido solo lo que se está nombrando.
+
+## Encuadre
+
+Bajar la mira de la cámara unos 4 cm respecto del objeto lo sube al tercio de arriba y deja mesa vacía para el subtítulo. Si el dato queda detrás de la placa del subtítulo, se corrige la cámara, no se achica la letra. El subtítulo cambia en el mismo cuadro que el corte: si queda colgado del plano anterior, parece un error.

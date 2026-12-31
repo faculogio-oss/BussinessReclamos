@@ -107,9 +107,9 @@ def percepcion():
     c = camara(50, 2.4); rodar(c, 0, N, lambda u, f: dict(pos=(-8.8+2.2*u, -11.5+.8*u, 9.5-.4*u), mira=(-5.4+.3*u, -.5, 0), giro=.06), sem=6)
 def cuenta():
     base(1, .5, pos=(28, 30, 44)); resumen((8, 13, 0), -.3, curva=.02); f = hoja('ficha', 15, 9, papel('p_ficha', T('ficha')), curva=.2, sem=5, z=.16); f.rotation_euler[2] = .05
-    n1 = manuscrita('$500.000', -6.3, 1.35, 1.75, 1); n2 = manuscrita('x30%', -6.3, -1.1, 1.5, 2); n3 = manuscrita('=$150.000', -6.6, -3.75, 1.95, 3); g = plastico('grafito', '#23252A', .45)
+    n1 = manuscrita('$500.000', -6.3, 1.35, 1.75, 1); n2 = manuscrita('x30%', -6.3, -1.1, 1.5, 2); n3 = manuscrita('=$150.000', -6.6, -3.75, 1.95, 3); g = plastico('grafito', '#0A0B0D', .5)
     def tt(n, a, b): return [(a+(b-a)*i/len(n), a+(b-a)*(i+.85)/len(n)) for i in range(len(n))]
-    escribir(n1, tt(n1, C(13.95), C(14.95)), g, .055, f); escribir(n2, tt(n2, C(14.98), C(15.35)), g, .05, f); escribir(n3, tt(n3, C(15.4), C(16.25)), TINTA, .075, f)
+    escribir(n1, tt(n1, C(13.95), C(14.95)), g, .075, f); escribir(n2, tt(n2, C(14.98), C(15.35)), g, .07, f); escribir(n3, tt(n3, C(15.4), C(16.25)), TINTA, .075, f)
     l = lapicera(); l.rotation_euler = (math.pi/2, 0, 1.68); l.location = (-6.2, -7.0, .55)
     c = camara(36, 3.2); rodar(c, 0, N, lambda u, f: dict(pos=(-3+2.2*u, -19+1.5*u, 21-1.8*u), mira=(-.6, -.6, 0), giro=.04), sem=8)
 def quien():
@@ -133,7 +133,7 @@ def prueba():
 def puede():
     base(1, .5, pos=(28, 30, 44)); h = hoja('req', 16, 20, papel('p_req', T('requisitos')), curva=.22, sem=6, z=.16); g = lapicera(); g.rotation_euler = (math.pi/2, 0, 1.68); g.location = (-5.5, -12.0, .55); resumen((14, 17, 0), -.4, curva=.02)
     yy = [10-(64+30+16+3+58+26+4+150*i)/40 for i in range(3)]; t0 = [C(24.45), C(25.85), C(26.75)]; tz = [tilde(-5.95, q-.55, 1.5) for q in yy]; escribir(tz, [(a, a+7) for a in t0], TINTA, .085, h)
-    def cam(u, f): e = suave((f-C(23.6))/(C(26.9)-C(23.6))); q = yy[0]+1.0+(yy[2]-yy[0]-.4)*e; return dict(pos=(-4+3*u, q-15.5, 20), mira=(-.6, q, 0), foco=(-3, q, .2), giro=.03)
+    def cam(u, f): e = suave((f-C(23.6))/(C(26.9)-C(23.6))); q = yy[0]-5.2+(yy[2]-yy[0]+3.4)*e; return dict(pos=(-4+3*u, q-15.0, 20), mira=(-.6, q, 0), foco=(-3, q+4, .2), giro=.03)
     c = camara(38, 2.8); rodar(c, 0, N, cam, sem=14)
 def fecha():
     base(.95, .6, foco=(0, 3, 8), pos=(28, -6, 42)); ventana(95, .35); m = plastico('base', '#141416', .35); W, H = 12.6, 13.44; g = poner(D.objects.new('cal', None)); inc = 1.31
@@ -149,13 +149,13 @@ def fecha():
         for f in range(0, N+1): w = suave((f-a)/(bb-a))*K; q.value = max(0, 1-abs(w-k)); q.keyframe_insert('value', frame=f)
     d.hide_render = False; d.keyframe_insert('hide_render', frame=0); d.hide_render = True; d.keyframe_insert('hide_render', frame=int(bb)+1)
     g.rotation_euler = (-.17, 0, 0); g.location = (0, 0, .6); L = lupa(4.2); L.location = (13, 1, .75); L.rotation_euler = (0, 0, .5); sombrero((-20, 26, .1), .3)
-    c = camara(42, 2.8); rodar(c, 0, N, lambda u, f: dict(pos=(-9+5*u, -27+2.5*u, 11.5), mira=(0, 0, 7.0), foco=(0, 0, 7)), sem=16)
+    c = camara(42, 2.8); rodar(c, 0, N, lambda u, f: dict(pos=(-9+5*u, -27+2.5*u, 11.5), mira=(0, 0, 5.2), foco=(0, 0, 7)), sem=16)
 def pasos():
     base(.55, .5, pos=(30, 32, 46)); t = [C(32.5+i*.21) for i in range(8)]; telefono(['tel%d' % i for i in range(9)], t, (0, 0, 0), .1); resumen((-14, 11, 0), .3, curva=.03)
-    c = camara(42, 3.2); rodar(c, 0, N, lambda u, f: dict(pos=(-4.5+3.5*u, -16.5+1.5*u, 21-2.0*suave(u)), mira=(0, -.2+.4*u, .8), giro=.05), sem=18)
+    c = camara(42, 3.2); rodar(c, 0, N, lambda u, f: dict(pos=(-4.0+3.2*u, -19.5+1.5*u, 21.5-2.0*suave(u)), mira=(.4, -3.6+.4*u, .8), foco=(0, .5, .9), giro=.05), sem=18)
 def clave():
     base(.55, .5, pos=(30, 32, 46)); telefono(['telclave'], [], (0, 0, 0), .1); k = llave(); hornear(k, 'location', 0, N, lambda f: (-7.0+4.2*sale((f-2)/16), -10.6, .3)); hornear(k, 'rotation_euler', 0, N, lambda f: (0, 0, 1.95-.3*sale((f-2)/18)))
-    resumen((-14, 11, 0), .3, curva=.03); c = camara(38, 3.0); rodar(c, 0, N, lambda u, f: dict(pos=(4-3*u, -19+1*u, 18.5-.8*u), mira=(.2, -2.2, .8), foco=(0, .3, .9), giro=-.03), sem=20)
+    resumen((-14, 11, 0), .3, curva=.03); c = camara(38, 3.0); rodar(c, 0, N, lambda u, f: dict(pos=(4-3*u, -21+1*u, 19-.8*u), mira=(-.1, -5.4, .8), foco=(0, .3, .9), giro=-.03), sem=20)
 def llave():
     m = metal('laton', '#B8924C', .24); g = poner(D.objects.new('llave', None)); a = torno('anilla', [(1.05+.2*math.cos(i/12*6.283), .2*math.sin(i/12*6.283)) for i in range(12)], m, 72, True); a.scale = (1, 1.25, 1); c = torno('cana', [(0, 0), (.3, 0), (.34, .15), (.2, .4), (.19, 4.4), (.24, 4.5), (.19, 4.6), (.19, 5.1), (0, 5.15)], m, 40); c.rotation_euler = (math.pi/2, 0, 0); c.location = (0, -1.25, 0)
     for o in (a, c): o.parent = g
