@@ -151,7 +151,7 @@ def fecha():
     g.rotation_euler = (-.17, 0, 0); g.location = (0, 0, .6); L = lupa(4.2); L.location = (13, 1, .75); L.rotation_euler = (0, 0, .5); sombrero((-20, 26, .1), .3)
     c = camara(42, 2.8); rodar(c, 0, N, lambda u, f: dict(pos=(-9+5*u, -27+2.5*u, 11.5), mira=(0, 0, 5.2), foco=(0, 0, 7)), sem=16)
 def pasos():
-    base(.55, .5, pos=(30, 32, 46)); t = [C(32.5+i*.21) for i in range(8)]; telefono(['tel%d' % i for i in range(9)], t, (0, 0, 0), .1); resumen((-14, 11, 0), .3, curva=.03)
+    base(.55, .5, pos=(30, 32, 46)); t = [C(30.25+i*.21) for i in range(8)]; telefono(['tel%d' % i for i in range(9)], t, (0, 0, 0), .1); resumen((-14, 11, 0), .3, curva=.03)
     c = camara(42, 3.2); rodar(c, 0, N, lambda u, f: dict(pos=(-4.0+3.2*u, -19.5+1.5*u, 21.5-2.0*suave(u)), mira=(.4, -3.6+.4*u, .8), foco=(0, .5, .9), giro=.05), sem=18)
 def clave():
     base(.55, .5, pos=(30, 32, 46)); telefono(['telclave'], [], (0, 0, 0), .1); k = llave(); hornear(k, 'location', 0, N, lambda f: (-7.0+4.2*sale((f-2)/16), -10.6, .3)); hornear(k, 'rotation_euler', 0, N, lambda f: (0, 0, 1.95-.3*sale((f-2)/18)))

@@ -1,14 +1,16 @@
 # Dónde quedamos
 
-31 de diciembre de 2026. Leer esto al retomar en cualquier PC y actualizarlo al terminar cada sesión.
+2 de enero de 2027. Leer esto al retomar en cualquier PC y actualizarlo al terminar cada sesión.
 
 ## Lo próximo
 
-1. **Cambio de rumbo (31/12): videos realistas.** El usuario descartó toda la serie de dibujos. Se rehízo uno desde cero, **La línea** (ARCA, percepción del 30 %, 40 segundos), en `redes/realista/arca-linea/`. Terminado y enviado el 31/12 (1080 x 1920, unas 5 horas de generación). **Falta su opinión.** No producir otros hasta que la dé.
+1. **Cambio de rumbo (31/12): videos realistas.** El usuario descartó toda la serie de dibujos. Se rehízo uno desde cero, **La línea** (ARCA, percepción del 30 %, 40 segundos), en `redes/realista/arca-linea/`. Terminado y enviado el 31/12 (1080 x 1920, unas 5 horas de generación). **Opinión del 2/1:** pidió voz más misteriosa, música más baja y sacar "desde el 1 de enero". Segunda versión: 38 segundos, sin el almanaque, música un 40 % más baja y la voz de Santo agravada como solución provisoria.
+   - **Voz nueva:** se le mandaron muestras de Octavio (`YmwwQQdY9i3i0hBWn1SD`, la recomendada), Kadrath (`85ilFs2t5qHaaSGUtLFW`) y Juanma (`N6aRe3hk1YqaHDtQpTAH`). **Falta que elija.** Se graba cuando se renueven los créditos gratis, el 26/1; los planos hay que volver a ajustarlos a esa toma.
+   - Guion para grabar de un tirón: "¿Compraste en dólares con la tarjeta en 2026? Te cobraron un treinta por ciento extra. Abrí tu resumen. Buscá esta línea: DB, RG, cincuenta y seis diecisiete. Ahí está: percepción. Si gastaste quinientos mil pesos, son ciento cincuenta mil. ¿Y quién tiene esa plata? ARCA. Ya devolvió más de doscientos mil millones de pesos. La podés pedir de vuelta si pagaste en pesos, y no estás inscripto en Ganancias ni en Bienes Personales. Y ya se puede: entrás con tu clave fiscal a Devolución de Percepciones, y pedís mes por mes. La clave la ponés vos. Los pasos te los paso yo. Comentá dólar, y te los mando."
 2. **Skill `video-realista`** creada en `.claude/skills/`: guion, planos, luz, sonido, control y programas. Cada corrección del usuario se suma ahí.
 3. **Cuando apruebe:** hacer los demás nichos igual hasta llegar a diez, y actualizar la ficha de videos del mapa. **Créditos de voz agotados** hasta el 26/1/2027: antes solo se puede reusar tomas guardadas.
 4. **El usuario elige el nombre y crea Instagram.** Todo para cargar está en [paquete-instagram.md](redes/instagram/paquete-instagram.md).
-5. **El 1 de enero,** comprobar que el servicio de ARCA funcione como dice el manual, antes de mandar los pasos a quien comente DÓLAR.
+5. **El trámite por 2026 ya abrió**, según [iProfesional](https://www.iprofesional.com/impuestos/473935-compras-con-tarjeta-desde-hoy-se-puede-solicitar-la-devolucion-del-30-retenido-en-2026). Falta probarlo con una persona real y comprobar que el servicio de ARCA funcione como dice el manual, antes de mandar los pasos a quien comente DÓLAR.
 
 ## La voz con ElevenLabs
 

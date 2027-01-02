@@ -69,6 +69,8 @@ Mirar cuadros a tamaño completo, no solo la tira de miniaturas.
 **Técnica**
 - 1080 × 1920, 24 cuadros por segundo, entre −15 y −14 LUFS, pico por debajo de −1 dB.
 - `ffmpeg freezedetect` sin congelados y cantidad de cuadros igual a la duración de la voz.
+- La música acompaña por debajo: `"musica": 0.6` en `sonidos.json`. En 1 el dueño la sintió alta.
+- Ninguna frase ni objeto con una fecha que vaya a vencer.
 - Escuchar los empalmes de voz: sin palabras comidas ni saltos de volumen.
 
 ## Cambiar de negocio

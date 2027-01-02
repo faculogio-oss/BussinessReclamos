@@ -21,6 +21,11 @@
 - Un número grande por frase. Redondear en la voz y dejar el exacto en el papel.
 - Leerlo en voz alta: si sobra aire o falta, cortar palabras, no acelerar.
 
+## Voz y fechas
+
+- **Que no venza.** Un video se publica semanas después y circula meses: nada de "desde el 1 de enero", "mañana" o "este mes". Decir "ya se puede" solo si ya se puede. El dueño lo marcó cuando la fecha pasó y la frase quedó rara. Si hay un plazo real, va en la descripción, que se puede editar.
+- **Voz misteriosa:** grave, cercana y pausada, como quien cuenta un secreto. No de locutor ni de reel de tecnología. Con `"tono": -2.3` en `guion.json` se agrava una voz existente sin cambiar la duración; `"sala": 0.07` en `sonidos.json` le da un eco corto y oscuro.
+
 ## Cierre
 
 Uno de cada dos o tres videos pide un comentario con palabra clave. El resto pide guardar o compartir. Pedir siempre comentarios cansa y baja el alcance.

@@ -22,7 +22,7 @@
 
 ## Las primeras cuatro publicaciones
 
-ARCA conviene subirlo **antes del 1 de enero**.
+ARCA: el pedido por 2026 ya está abierto (desde el 1/1/2027), así que no usar textos que digan "desde enero".
 
 | Orden | Video | Portada | Estado |
 | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Te ayudamos con los textos, las pruebas y los plazos. Vos reclamás a tu nombre 
 ```
 ¿Compraste en dólares con la tarjeta en 2026? Puede corresponderte la devolución del 30 % de percepción.
 
-Es para quien pagó en pesos y no está inscripto en Ganancias ni en Bienes Personales. Se pide desde el 1 de enero, con tu propia clave fiscal.
+Es para quien pagó en pesos y no está inscripto en Ganancias ni en Bienes Personales. Ya se puede pedir, con tu propia clave fiscal.
 
 ⚠️ ARCA controla los datos y no fija una fecha de pago.
 
@@ -98,20 +98,20 @@ Comentá BANCO y te envío más información.
 
 ### DÓLAR
 
-Hasta el 31 de diciembre:
+Mientras no se hayan comprobado los pasos con una persona real:
 
 ```
-¡Hola! Gracias por escribir 🔎 El pedido se puede hacer desde el 1 de enero. Mientras tanto:
+¡Hola! Gracias por escribir 🔎 El pedido ya se puede hacer. Para empezar:
 1. Juntá los resúmenes de tarjeta de 2026.
 2. Fijate si sos quien puede pedirlo: pagaste en pesos y no estás inscripto en Ganancias ni en Bienes Personales. Si tu empleador te retiene Ganancias, va por otra vía.
 3. Tené a mano un CBU a tu nombre. No sirve el CVU de una billetera virtual.
 
 Ojo: ARCA cruza tus gastos con tus ingresos y no fija una fecha de pago. Si tenés ingresos sin declarar, hablá primero con un contador.
 
-En enero te mando los pasos. Nunca te voy a pedir tu clave fiscal.
+Cuando lo tengas, avisame y seguimos con los pasos. Nunca te voy a pedir tu clave fiscal.
 ```
 
-Los pasos de enero se mandan **recién después de comprobar**, el 1 de enero, que el servicio de ARCA funcione como dice el manual.
+Los pasos se mandan **recién después de comprobar** que el servicio de ARCA funcione como dice el manual.
 
 ## Orden para el día que se arme la cuenta
 

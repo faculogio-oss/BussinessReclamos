@@ -41,7 +41,8 @@ for i, (s, nm) in enumerate(ac):
 n = int(1.7*SR); ir = rui((n)).reshape(-1)*np.exp(-np.arange(n)/SR*3.6); ir = lp(ir, 3800); ir /= np.sqrt((ir**2).sum())
 for b, w in ((mu, .5), (fx, .16)):
     for c in (0, 1): b[:, c] += fftconvolve(b[:, c], np.roll(ir, c*331))[:N]*w
+sa = np.stack([fftconvolve(lp(v, 2600), np.roll(ir, c*331))[:N] for c in (0, 1)], 1)*g.get('sala', 0)   # eco oscuro y corto detrás de la voz
 am = np.stack([lp(R.standard_normal(N), 420), lp(R.standard_normal(N), 420)], 1)*.011
 e = np.sqrt(np.maximum(0, lp(v**2, 6, 1))); duck = 1-.45*np.clip(e/.08, 0, 1); fin = np.clip((N/SR-t)/1.3, 0, 1); ini = np.minimum(1, t/.05)
-mix = v[:, None]*1.0+fx*.85*(1-.25*np.clip(e/.08, 0, 1))[:, None]+(mu*g.get('musica', 1)*.9*duck[:, None]+am)*(fin*ini)[:, None]
+mix = v[:, None]*1.0+sa+fx*.85*(1-.25*np.clip(e/.08, 0, 1))[:, None]+(mu*g.get('musica', 1)*.9*duck[:, None]+am)*(fin*ini)[:, None]
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-af', 'acompressor=threshold=-20dB:ratio=2.2:attack=12:release=160:makeup=2,loudnorm=I=-14.5:TP=-1.6:LRA=9,aresample=48000', sys.argv[3]], input=mix.astype(np.float32).tobytes(), check=True)
